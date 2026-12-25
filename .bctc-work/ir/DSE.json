@@ -1,0 +1,235 @@
+{
+ "symbol": "DSE",
+ "start": "https://ir.dnse.com.vn/vi/ctype-finance_report",
+ "ir_url": "https://ir.dnse.com.vn/vi/ctype-finance_report",
+ "pages": 70,
+ "err": "",
+ "links": [
+  {
+   "title": "Báo cáo tài chính năm",
+   "url": "https://cdn.dnse.com.vn/dnse-assets/CBTT/BCTC%20DNSE%2031.12.25%20-%20FS%20VN.pdf",
+   "year": 2025,
+   "period": "CN",
+   "scope": "R"
+  },
+  {
+   "title": "Báo cáo tài chính Quý 3",
+   "url": "https://cdn.dnse.com.vn/dnse-assets/website-IR/VN-Bao-cao-tai-chinh-Quy-III.2025.pdf",
+   "year": 2025,
+   "period": "Q3",
+   "scope": "R"
+  },
+  {
+   "title": "Báo cáo tài chính Quý 2",
+   "url": "https://cdn.dnse.com.vn/dnse-assets/website-IR/VN-Bao-cao-tai-chinh-Quy-II.2025.pdf",
+   "year": 2025,
+   "period": "Q2",
+   "scope": "R"
+  },
+  {
+   "title": "Báo cáo tài chính Quý 1",
+   "url": "https://cdn.dnse.com.vn/dnse-assets/website-IR/20250417-DSE-Bao-cao-tai-chinh-Q1.2025.pdf",
+   "year": 2025,
+   "period": "Q1",
+   "scope": "R"
+  },
+  {
+   "title": "20261020 - DSE - CV CBTT BCTC Q3.2026",
+   "url": "https://cdn.dnse.com.vn/dnse-assets/CBTT/20261020%20-%20DSE%20-%20CV%20CBTT%20BCTC%20Q3.2026.pdf",
+   "ctx": "ình biến động lợi nhuận sau thuế thu nhập doanh nghiệp của báo cáo Q3/2026 thay đổi từ 10% trở lên so với báo cáo cùng kỳ năm 2025. Chi tiết theo file đính kèm.",
+   "page": "https://ir.dnse.com.vn/vi/post/bao-cao-tai-chinh-quy-3-nam-2026-872.htm"
+  },
+  {
+   "title": "VI_BaoCaoTaiChinh_Q3_2026",
+   "url": "https://cdn.dnse.com.vn/dnse-assets/CBTT/VI_BaoCaoTaiChinh_Q3_2026.pdf",
+   "ctx": "hập doanh nghiệp của báo cáo Q3/2026 thay đổi từ 10% trở lên so với báo cáo cùng kỳ năm 2025. Chi tiết theo file đính kèm. 20261020 - DSE - CV CBTT BCTC Q3.2026",
+   "page": "https://ir.dnse.com.vn/vi/post/bao-cao-tai-chinh-quy-3-nam-2026-872.htm"
+  },
+  {
+   "title": "GiaiTrinhLienQuanDenBCTC_Q3_2026",
+   "url": "https://cdn.dnse.com.vn/dnse-assets/CBTT/GiaiTrinhLienQuanDenBCTC_Q3_2026.pdf",
+   "ctx": "áo Q3/2026 thay đổi từ 10% trở lên so với báo cáo cùng kỳ năm 2025. Chi tiết theo file đính kèm. 20261020 - DSE - CV CBTT BCTC Q3.2026 VI_BaoCaoTaiChinh_Q3_2026",
+   "page": "https://ir.dnse.com.vn/vi/post/bao-cao-tai-chinh-quy-3-nam-2026-872.htm"
+  },
+  {
+   "title": "EN_FinancialStatements_Q3_2026",
+   "url": "https://cdn.dnse.com.vn/dnse-assets/CBTT/EN_FinancialStatements_Q3_2026.pdf",
+   "ctx": "Income Tax in Q3/2026, changing by 10% or more compared to the same period report in 2025 Details according to attachment. 20261020 - DSE - CV CBTT BCTC Q3.2026",
+   "page": "https://ir.dnse.com.vn/misc/language?id=3&title=ENG&redirect=%2Fen%2Fpost%2Fthe-third-quarter-2026-financial-statements-873.htm"
+  },
+  {
+   "title": "20260720 - DSE - CV CBTT BCTC Q2.2026",
+   "url": "https://cdn.dnse.com.vn/dnse-assets/CBTT/20260720%20-%20DSE%20-%20CV%20CBTT%20BCTC%20Q2.2026.pdf",
+   "ctx": " tăng 91% so với Q2/2025. Trong đó, mức tăng chủ yếu đến từ Chi phí nghiệp vụ môi giới chứng khoán tăng 44,7 tỷ tương ứng tăng 53%. Chi tiết theo file đính kèm.",
+   "page": "https://ir.dnse.com.vn/vi/post/bao-cao-tai-chinh-quy-2-nam-2026-830.htm"
+  },
+  {
+   "title": "VI_BaoCaoTaiChinh_Q2_2026",
+   "url": "https://cdn.dnse.com.vn/dnse-assets/CBTT/VI_BaoCaoTaiChinh_Q2_2026.pdf",
+   "ctx": "c tăng chủ yếu đến từ Chi phí nghiệp vụ môi giới chứng khoán tăng 44,7 tỷ tương ứng tăng 53%. Chi tiết theo file đính kèm. 20260720 - DSE - CV CBTT BCTC Q2.2026",
+   "page": "https://ir.dnse.com.vn/vi/post/bao-cao-tai-chinh-quy-2-nam-2026-830.htm"
+  },
+  {
+   "title": "EN_FinancialStatements_Q2_2026",
+   "url": "https://cdn.dnse.com.vn/dnse-assets/CBTT/EN_FinancialStatements_Q2_2026.pdf",
+   "ctx": "phí nghiệp vụ môi giới chứng khoán tăng 44,7 tỷ tương ứng tăng 53%. Chi tiết theo file đính kèm. 20260720 - DSE - CV CBTT BCTC Q2.2026 VI_BaoCaoTaiChinh_Q2_2026",
+   "page": "https://ir.dnse.com.vn/vi/post/bao-cao-tai-chinh-quy-2-nam-2026-830.htm"
+  },
+  {
+   "title": "VI_GiaiTrinhLienQuanDenBCTC_Q2_2026",
+   "url": "https://cdn.dnse.com.vn/dnse-assets/CBTT/VI_GiaiTrinhLienQuanDenBCTC_Q2_2026.pdf",
+   "ctx": "oán tăng 44,7 tỷ tương ứng tăng 53%. Chi tiết theo file đính kèm. 20260720 - DSE - CV CBTT BCTC Q2.2026 VI_BaoCaoTaiChinh_Q2_2026 EN_FinancialStatements_Q2_2026",
+   "page": "https://ir.dnse.com.vn/vi/post/bao-cao-tai-chinh-quy-2-nam-2026-830.htm"
+  },
+  {
+   "title": "20260814 - DSE - CV CBTT BCTC HY.2026",
+   "url": "https://ir.dnse.com.vn/ir-dnse-media/27/20260814---dse---cv-cbtt-bctc-hy-2026.pdf",
+   "ctx": "tài chính tại ngày 30 tháng 06 năm 2026 và Công văn giải trình biến động lợi nhuận sau thuế thu nhập doanh nghiệp Bán niên năm 2026. Chi tiết theo file đính kèm",
+   "page": "https://ir.dnse.com.vn/vi/post/dnse-cong-bo-bao-cao-tai-chinh-ban-nien-2026-va-bao-cao-ty-le-an-toan-tai-chinh-ban-nien-2026-846.htm"
+  },
+  {
+   "title": "20260814 - DSE - CV giai trinh bien dong LNST HY.2026",
+   "url": "https://ir.dnse.com.vn/ir-dnse-media/27/20260814---dse---cv-giai-trinh-bien-dong-lnst-hy-2026.pdf",
+   "ctx": "6 và Công văn giải trình biến động lợi nhuận sau thuế thu nhập doanh nghiệp Bán niên năm 2026. Chi tiết theo file đính kèm 20260814 - DSE - CV CBTT BCTC HY.2026",
+   "page": "https://ir.dnse.com.vn/vi/post/dnse-cong-bo-bao-cao-tai-chinh-ban-nien-2026-va-bao-cao-ty-le-an-toan-tai-chinh-ban-nien-2026-846.htm"
+  },
+  {
+   "title": "20260630 - DSE - FS - VIE H1.2026",
+   "url": "https://cdn.dnse.com.vn/dnse-assets/cbtt/20260630%20-%20DSE%20-%20FS%20-%20VIE%20H1.2026.pdf",
+   "ctx": "thu nhập doanh nghiệp Bán niên năm 2026. Chi tiết theo file đính kèm 20260814 - DSE - CV CBTT BCTC HY.2026 20260814 - DSE - CV giai trinh bien dong LNST HY.2026",
+   "page": "https://ir.dnse.com.vn/vi/post/dnse-cong-bo-bao-cao-tai-chinh-ban-nien-2026-va-bao-cao-ty-le-an-toan-tai-chinh-ban-nien-2026-846.htm"
+  },
+  {
+   "title": "20260630 - DSE - FSR - VIE",
+   "url": "https://cdn.dnse.com.vn/dnse-assets/cbtt/20260630%20-%20DSE%20-%20FSR%20-%20VIE.pdf",
+   "ctx": " 2026. Chi tiết theo file đính kèm 20260814 - DSE - CV CBTT BCTC HY.2026 20260814 - DSE - CV giai trinh bien dong LNST HY.2026 20260630 - DSE - FS - VIE H1.2026",
+   "page": "https://ir.dnse.com.vn/vi/post/dnse-cong-bo-bao-cao-tai-chinh-ban-nien-2026-va-bao-cao-ty-le-an-toan-tai-chinh-ban-nien-2026-846.htm"
+  },
+  {
+   "title": "20260630 - DSE - FS - ENG H1.2026",
+   "url": "https://cdn.dnse.com.vn/dnse-assets/cbtt/20260630%20-%20DSE%20-%20FS%20-%20ENG%20H1.2026.pdf",
+   "ctx": "ome Tax for the First Half of 2026. Details according to attachments 20260814 - DSE - CV CBTT BCTC HY.2026 20260814 - DSE - CV giai trinh bien dong LNST HY.2026",
+   "page": "https://ir.dnse.com.vn/misc/language?id=3&title=ENG&redirect=%2Fen%2Fpost%2Fsemi-annual-financial-report-for-2026-and-report-on-the-financial-safety-ratio-as-of-june-30--2026-847.htm"
+  },
+  {
+   "title": "20260630 - DSE - FSR - ENG",
+   "url": "https://cdn.dnse.com.vn/dnse-assets/cbtt/20260630%20-%20DSE%20-%20FSR%20-%20ENG.pdf",
+   "ctx": ". Details according to attachments 20260814 - DSE - CV CBTT BCTC HY.2026 20260814 - DSE - CV giai trinh bien dong LNST HY.2026 20260630 - DSE - FS - ENG H1.2026",
+   "page": "https://ir.dnse.com.vn/misc/language?id=3&title=ENG&redirect=%2Fen%2Fpost%2Fsemi-annual-financial-report-for-2026-and-report-on-the-financial-safety-ratio-as-of-june-30--2026-847.htm"
+  },
+  {
+   "title": "20260701 - DSE - CBTT ve viec ky Hop dong kiem toan",
+   "url": "https://cdn.dnse.com.vn/dnse-assets/CBTT/20260701%20-%20DSE%20-%20CBTT%20ve%20viec%20ky%20Hop%20dong%20kiem%20toan.pdf",
+   "ctx": "6 về việc: (i) KPMG soát xét báo cáo tài chính giữa niên độ 6 tháng năm 2026 và (ii) Kiểm toán báo cáo tài chính năm 2026 của DNSE. Chi tiết theo file đính kèm.",
+   "page": "https://ir.dnse.com.vn/vi/post/ky-hop-dong-kiem-toan-cho-nam-tai-chinh-2026-820.htm"
+  },
+  {
+   "title": "20260417 - DSE - CV CBTT BCTC Q1.2026",
+   "url": "https://cdn.dnse.com.vn/dnse-assets/CBTT/20260417%20-%20DSE%20-%20CV%20CBTT%20BCTC%20Q1.2026.pdf",
+   "ctx": "tăng 120% so với Q1/2025. Trong đó, mức tăng chủ yếu đến từ Chi phí nghiệp vụ môi giới chứng khoán tăng 76,7 tỷ tương ứng tăng 125%. Chi tiết theo tệp đính kèm.",
+   "page": "https://ir.dnse.com.vn/vi/post/bao-cao-tai-chinh-quy-1-nam-2026-790.htm"
+  },
+  {
+   "title": "VI_BaoCaoTaiChinh_Q1_2026",
+   "url": "https://cdn.dnse.com.vn/dnse-assets/CBTT/VI_BaoCaoTaiChinh_Q1_2026.pdf",
+   "ctx": "c tăng chủ yếu đến từ Chi phí nghiệp vụ môi giới chứng khoán tăng 76,7 tỷ tương ứng tăng 125%. Chi tiết theo tệp đính kèm. 20260417 - DSE - CV CBTT BCTC Q1.2026",
+   "page": "https://ir.dnse.com.vn/vi/post/bao-cao-tai-chinh-quy-1-nam-2026-790.htm"
+  },
+  {
+   "title": "EN_FinancialStatements_Q1_2026",
+   "url": "https://cdn.dnse.com.vn/dnse-assets/CBTT/EN_FinancialStatements_Q1_2026.pdf",
+   "ctx": "phí nghiệp vụ môi giới chứng khoán tăng 76,7 tỷ tương ứng tăng 125%. Chi tiết theo tệp đính kèm. 20260417 - DSE - CV CBTT BCTC Q1.2026 VI_BaoCaoTaiChinh_Q1_2026",
+   "page": "https://ir.dnse.com.vn/vi/post/bao-cao-tai-chinh-quy-1-nam-2026-790.htm"
+  },
+  {
+   "title": "VI_EN_GiaiTrinhLienQuanDenBCTC_Q1_2026",
+   "url": "https://cdn.dnse.com.vn/dnse-assets/CBTT/VI_EN_GiaiTrinhLienQuanDenBCTC_Q1_2026.pdf",
+   "ctx": "oán tăng 76,7 tỷ tương ứng tăng 125%. Chi tiết theo tệp đính kèm. 20260417 - DSE - CV CBTT BCTC Q1.2026 VI_BaoCaoTaiChinh_Q1_2026 EN_FinancialStatements_Q1_2026",
+   "page": "https://ir.dnse.com.vn/vi/post/bao-cao-tai-chinh-quy-1-nam-2026-790.htm"
+  },
+  {
+   "title": "20260527 - DSE - CV CBTT lua chon don vi kiem toan",
+   "url": "https://cdn.dnse.com.vn/dnse-assets/CBTT/20260527%20-%20DSE%20-%20CV%20CBTT%20lua%20chon%20don%20vi%20kiem%20toan.pdf",
+   "ctx": "ty TNHH KPMG Việt Nam là đơn vị thực hiện việc kiểm toán báo cáo tài chính năm 2026 và soát xét báo cáo tài chính bán niên năm 2026. Chi tiết tại file đính kèm.",
+   "page": "https://ir.dnse.com.vn/vi/post/nghi-quyet-ve-viec-lua-chon-don-vi-kiem-toan-bao-cao-tai-chinh-nam-2026-va-soat-xet-bao-cao-tai-chinh-ban-nien-nam-2026-805.htm"
+  },
+  {
+   "title": "20260527 - DSE - NQ HDQT so 15 lua chon don vi kiem toan BCTC",
+   "url": "https://cdn.dnse.com.vn/dnse-assets/CBTT/20260527%20-%20DNSE%20-%20NQ%20HDQT%20so%2015%20lua%20chon%20don%20vi%20kiem%20toan%20BCTC.pdf",
+   "ctx": " toán báo cáo tài chính năm 2026 và soát xét báo cáo tài chính bán niên năm 2026. Chi tiết tại file đính kèm. 20260527 - DSE - CV CBTT lua chon don vi kiem toan",
+   "page": "https://ir.dnse.com.vn/vi/post/nghi-quyet-ve-viec-lua-chon-don-vi-kiem-toan-bao-cao-tai-chinh-nam-2026-va-soat-xet-bao-cao-tai-chinh-ban-nien-nam-2026-805.htm"
+  },
+  {
+   "title": "20260303 - DSE - CV CBTT BCTC va BCTLATTC",
+   "url": "https://cdn.dnse.com.vn/dnse-assets/CBTT/20260303%20-%20DSE%20-%20CV%20CBTT%20BCTC%20va%20BCTLATTC.pdf",
+   "ctx": "tăng 290 tỷ tương ứng tăng 165,9%. Lợi nhuận sau thuế thu nhập doanh nghiệp tăng gần 91 tỷ đồng, tương ứng tăng 50% so với năm 2024. Chi tiết theo tệp đính kèm.",
+   "page": "https://ir.dnse.com.vn/vi/post/bao-cao-tai-chinh-nam-2025-va-bao-cao-ty-le-attc-tai-ngay-31-12-2025-da-duoc-kiem-toan-711.htm"
+  },
+  {
+   "title": "20260303 - DSE - CV giai trinh bien dong LNST 2025",
+   "url": "https://cdn.dnse.com.vn/dnse-assets/CBTT/20260303%20-%20DSE%20-%20CV%20giai%20trinh%20bien%20dong%20LNST%202025.pdf",
+   "ctx": "ận sau thuế thu nhập doanh nghiệp tăng gần 91 tỷ đồng, tương ứng tăng 50% so với năm 2024. Chi tiết theo tệp đính kèm. 20260303 - DSE - CV CBTT BCTC va BCTLATTC",
+   "page": "https://ir.dnse.com.vn/vi/post/bao-cao-tai-chinh-nam-2025-va-bao-cao-ty-le-attc-tai-ngay-31-12-2025-da-duoc-kiem-toan-711.htm"
+  },
+  {
+   "title": "FSR DNSE 31.12.25 - VN",
+   "url": "https://cdn.dnse.com.vn/dnse-assets/CBTT/FSR%20DNSE%2031.12.25%20-%20VN.pdf",
+   "ctx": "ới năm 2024. Chi tiết theo tệp đính kèm. 20260303 - DSE - CV CBTT BCTC va BCTLATTC 20260303 - DSE - CV giai trinh bien dong LNST 2025 BCTC DNSE 31.12.25 - FS VN",
+   "page": "https://ir.dnse.com.vn/vi/post/bao-cao-tai-chinh-nam-2025-va-bao-cao-ty-le-attc-tai-ngay-31-12-2025-da-duoc-kiem-toan-711.htm"
+  },
+  {
+   "title": "BCTC DNSE 31.12.25 - FS ENG",
+   "url": "https://cdn.dnse.com.vn/dnse-assets/CBTT/BCTC%20DNSE%2031.12.25%20-%20FS%20EN.pdf",
+   "ctx": "a%20BCTLATTC.pdf\">20260303 - DSE - CV CBTT BCTC va BCTLATTC 20260303 - DSE - CV giai trinh bien dong LNST 2025 BCTC DNSE 31.12.25 - FS VN FSR DNSE 31.12.25 - VN",
+   "page": "https://ir.dnse.com.vn/misc/language?id=3&title=ENG&redirect=%2Fen%2Fpost%2Faudited-2025-financial-statements-and-financial-safety-ratio-report-as-of-december-31--2025-712.htm"
+  },
+  {
+   "title": "FSR DNSE 31.12.25 - ENG",
+   "url": "https://cdn.dnse.com.vn/dnse-assets/CBTT/FSR%20DNSE%2031.12.25%20-%20ENG.pdf",
+   "ctx": "20bien%20dong%20LNST%202025.pdf\">20260303 - DSE - CV giai trinh bien dong LNST 2025 BCTC DNSE 31.12.25 - FS VN FSR DNSE 31.12.25 - VN BCTC DNSE 31.12.25 - FS EN",
+   "page": "https://ir.dnse.com.vn/vi/post/bao-cao-tai-chinh-nam-2025-va-bao-cao-ty-le-attc-tai-ngay-31-12-2025-da-duoc-kiem-toan-711.htm"
+  },
+  {
+   "title": "20260115 - DSE - CV CBTT BCTC Q4.2025",
+   "url": "https://cdn.dnse.com.vn/dnse-assets/CBTT/20260115%20-%20DSE%20-%20CV%20CBTT%20BCTC%20Q4.2025.pdf",
+   "ctx": "ăng 130% so với Q4/2024. Trong đó, mức tăng chủ yếu đến từ Chi phí nghiệp vụ môi giới chứng khoán tăng 99,5 tỷ tương ứng tăng 198%. Chi tiết theo file đính kèm.",
+   "page": "https://ir.dnse.com.vn/vi/post/bao-cao-tai-chinh-quy-iv-nam-2025-683.htm"
+  },
+  {
+   "title": "VI_BaoCaoTaiChinh_Q4_2025",
+   "url": "https://cdn.dnse.com.vn/dnse-assets/CBTT/VI_BaoCaoTaiChinh_Q4_2025.pdf",
+   "ctx": " tăng chủ yếu đến từ Chi phí nghiệp vụ môi giới chứng khoán tăng 99,5 tỷ tương ứng tăng 198%. Chi tiết theo file đính kèm. 20260115 - DSE - CV CBTT BCTC Q4.2025",
+   "page": "https://ir.dnse.com.vn/vi/post/bao-cao-tai-chinh-quy-iv-nam-2025-683.htm"
+  },
+  {
+   "title": "VI_GiaiTrinhLienQuanDenBCTC_Q4_2025",
+   "url": "https://cdn.dnse.com.vn/dnse-assets/CBTT/VI_GiaiTrinhLienQuanDenBCTC_Q4_2025.pdf",
+   "ctx": "hí nghiệp vụ môi giới chứng khoán tăng 99,5 tỷ tương ứng tăng 198%. Chi tiết theo file đính kèm. 20260115 - DSE - CV CBTT BCTC Q4.2025 VI_BaoCaoTaiChinh_Q4_2025",
+   "page": "https://ir.dnse.com.vn/vi/post/bao-cao-tai-chinh-quy-iv-nam-2025-683.htm"
+  },
+  {
+   "title": "EN_FinancialStatements_Q4_2025",
+   "url": "https://cdn.dnse.com.vn/dnse-assets/CBTT/EN_FinancialStatements_Q4_2025.pdf",
+   "ctx": "brokerage activities, which increased by 99,5 billion, equivalent to an increase of 198%. Detail according to attachments. 20260115 - DSE - CV CBTT BCTC Q4.2025",
+   "page": "https://ir.dnse.com.vn/misc/language?id=3&title=ENG&redirect=%2Fen%2Fpost%2Fthe-fourth-quarter-2025-financial-statements-684.htm"
+  },
+  {
+   "title": "20250630 - DSE - CBTT ve viec ky Hop dong kiem toan",
+   "url": "https://cdn.dnse.com.vn/dnse-news/2025/06/20250630-DSE-CBTT-ve-viec-ky-Hop-dong-kiem-toan-1.pdf",
+   "ctx": "ồng dịch vụ kiểm toán năm 2025 về việc: (i) KPMG soát xét báo cáo tài chính giữa niên độ 6 tháng năm 2025 và (ii) Kiểm toán báo cáo tài chính năm 2025 của DNSE.",
+   "page": "https://ir.dnse.com.vn/vi/post/ky-hop-dong-kiem-toan-cho-nam-tai-chinh-2025-458.htm"
+  },
+  {
+   "title": "Xem thêm",
+   "url": "https://cdn.dnse.com.vn/dnse-assets/website-IR/20260115%20-%20DSE%20-%20BCTC%20Q4.2025.pdf",
+   "ctx": "nh.jpg\" alt=\"hightlight\" width=\"48\" height=\"48\" /> Điểm nhấn tài chính Xem thêm Báo cáo tài chính",
+   "page": "https://ir.dnse.com.vn/"
+  },
+  {
+   "title": "20240808 - DSE - CBTT ve viec ky Hop dong kiem toan",
+   "url": "https://cdn.dnse.com.vn/dnse-news/2024/08/20240808-DSE-CBTT-ve-viec-ky-Hop-dong-kiem-toan.pdf",
+   "ctx": "án năm 2024 về việc: (i) KPMG soát xét báo cáo tài chính giữa niên độ 6 tháng năm 2024 và (ii) Kiểm toán báo cáo tài chính năm 2024 của DNSE. Tài liệu đính kèm:",
+   "page": "https://ir.dnse.com.vn/vi/post/ky-hop-dong-kiem-toan-cho-nam-tai-chinh-2024-53.htm"
+  }
+ ]
+}

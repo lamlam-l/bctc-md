@@ -1,0 +1,376 @@
+{
+ "symbol": "VGV",
+ "start": "https://vncc.vn/danh-muc-co-dong/bao-cao-tai-chinh/",
+ "ir_url": "https://vncc.vn/danh-muc-co-dong/bao-cao-tai-chinh/",
+ "pages": 10,
+ "err": "HTTP 404 https://vncc.vn/danh-muc-co-dong/bao-cao-tai-chinh/--",
+ "links": [
+  {
+   "title": "VI_BaoCaoTaiChinh_Q4_2025 (Hợp nhất)",
+   "url": "https://vncc.vn/wp-content/uploads/2026/01/VI_BaoCaoTaiChinh_Q4_2025-Hop-nhat.pdf",
+   "ctx": "",
+   "page": "https://vncc.vn/danh-muc-co-dong/bao-cao-tai-chinh/",
+   "manual": 1,
+   "year": 2025,
+   "period": "Q4",
+   "scope": "HN"
+  },
+  {
+   "title": "VI_BaoCaoTaiChinh_Q4_2025 (Công ty mẹ)",
+   "url": "https://vncc.vn/wp-content/uploads/2026/01/VI_BaoCaoTaiChinh_Q4_2025-Cong-ty-me.pdf",
+   "ctx": "",
+   "page": "https://vncc.vn/danh-muc-co-dong/bao-cao-tai-chinh/",
+   "manual": 1,
+   "year": 2025,
+   "period": "Q4",
+   "scope": "R"
+  },
+  {
+   "title": "VI_BaoCaoTaiChinh_Q1_2025-Cong-ty-me-2025",
+   "url": "https://vncc.vn/wp-content/uploads/2025/05/VI_BaoCaoTaiChinh_Q1_2025-Cong-ty-me-2025.pdf",
+   "ctx": "",
+   "page": "https://vncc.vn/danh-muc-co-dong/bao-cao-tai-chinh/",
+   "manual": 1,
+   "year": 2025,
+   "period": "Q1",
+   "scope": "R"
+  },
+  {
+   "title": "2026_ExplainationsRelatingToFSs_Q3_2026",
+   "url": "https://vncc.vn/wp-content/uploads/2026/11/EN_ExplainationsRelatingToFSs_Q3_2026-1.pdf"
+  },
+  {
+   "title": "2026_Giải trình liên quan đến BCTC Quý 3 2026",
+   "url": "https://vncc.vn/wp-content/uploads/2026/11/VI_GiaiTrinhLienQuanDenBCTC_Q3_2026-1.pdf"
+  },
+  {
+   "title": "2026_FinancialStatements_Q3_2026_Consolidated",
+   "url": "https://vncc.vn/wp-content/uploads/2026/10/EN_FinancialStatements_Q3_2026_Consolidated.pdf"
+  },
+  {
+   "title": "2026_Báo cáo tài chính Quý 3 Hợp nhất",
+   "url": "https://vncc.vn/wp-content/uploads/2026/10/VI_BaoCaoTaiChinh_Q3_2026_Hop_nhat.pdf"
+  },
+  {
+   "title": "2026_EN_FinancialStatements_Q3_2026_Interim_Saparate",
+   "url": "https://vncc.vn/wp-content/uploads/2026/10/EN_FinancialStatements_Q3_2026_Interim_Saparate.pdf"
+  },
+  {
+   "title": "2026_Báo cáo tài chính Quý 3 2026 Công ty mẹ",
+   "url": "https://vncc.vn/wp-content/uploads/2026/10/VI_BaoCaoTaiChinh_Q3_2026_Cong_ty_me.pdf"
+  },
+  {
+   "title": "2026_Explanation of the Parent Company&#8217;s and Consolidated Financial Statements for the First Half of 2026",
+   "url": "https://vncc.vn/wp-content/uploads/2026/09/Explanation-of-the-Parent-Companys-and-Consolidated-Financial-Statements-for-the-First-Half-of-2026.pdf"
+  },
+  {
+   "title": "2026_Công văn giải trình BCTC soát xét  2026 chênh lệch 10% cùng kỳ",
+   "url": "https://vncc.vn/wp-content/uploads/2026/09/Cong-van-giai-trinh-BCTC-soat-xet-2026-chenh-lech-10-cung-ky.pdf"
+  },
+  {
+   "title": "2026_Financial Statements 6 Months 2026 Consolidated",
+   "url": "https://vncc.vn/wp-content/uploads/2026/09/EN_FinancialStatements_6Months_2026-Consolidated.pdf"
+  },
+  {
+   "title": "2026_Bao cao tai chinh 6 thang 2026 Hop nhat",
+   "url": "https://vncc.vn/wp-content/uploads/2026/09/VI_BaoCaoTaiChinh_6Thang_2026-Hop-nhat.pdf"
+  },
+  {
+   "title": "2026_Financial Statements 6 Months 2026 Interim Separate",
+   "url": "https://vncc.vn/wp-content/uploads/2026/09/EN_FinancialStatements_6Months_2026-Interim-Separate.pdf"
+  },
+  {
+   "title": "2026_ Bao cao tai chính 6 thang 2026 cong ty me",
+   "url": "https://vncc.vn/wp-content/uploads/2026/09/VI_BaoCaoTaiChinh_6Thang_2026-Cong-ty-me.pdf"
+  },
+  {
+   "title": "2026_ExplanationsRelatingToFSs_SemiAnnual_2026",
+   "url": "https://vncc.vn/wp-content/uploads/2026/09/EN_ExplainationsRelatingToFSs_SemiAnnual_2026.pdf"
+  },
+  {
+   "title": "2026_Giai trình liên quan đến BCTC ban niên 2026",
+   "url": "https://vncc.vn/wp-content/uploads/2026/09/Giai-trinh-lien-quan-den-bao-cao-soat-xet-ban-nien-2026.pdf"
+  },
+  {
+   "title": "2026_Explanation of the delay in releasing the reviewed semi-annual financial statements for 2026",
+   "url": "https://vncc.vn/wp-content/uploads/2026/09/2026_EN_Explanation-of-the-delay-in-releasing-the-reviewed-semi-annual-financial-statements-for-2026.pdf"
+  },
+  {
+   "title": "2026_Giải trình chậm công bố BCTC bán niên năm 2026 đã được soát xét",
+   "url": "https://vncc.vn/wp-content/uploads/2026/09/2026_VI_Giai-trinh-cham-cong-bo-BCTC-ban-nien-nam-2026-da-duoc-soat-xet.pdf"
+  },
+  {
+   "title": "2026_Explanation-of-the-Financial-Statements-for-Q2.2026",
+   "url": "https://vncc.vn/wp-content/uploads/2026/07/Explanation-of-the-Financial-Statements-for-Q2.2026-2.pdf"
+  },
+  {
+   "title": "2026_FinancialStatements_Q2_2026-Consolidated",
+   "url": "https://vncc.vn/wp-content/uploads/2026/07/FinancialStatements_Q2_2026-Consolidated-2.pdf"
+  },
+  {
+   "title": "2026_FinancialStatements_Q2_2026 (Interim Saparate)",
+   "url": "https://vncc.vn/wp-content/uploads/2026/07/FinancialStatements_Q2_2026-Interim-Saparate.pdf"
+  },
+  {
+   "title": "2026_ Công văn giải trình BCTC quý 2.2026",
+   "url": "https://vncc.vn/wp-content/uploads/2026/07/CV-giai-trinh-BCTC-quy-2.2026-2.pdf"
+  },
+  {
+   "title": "2026_ Báo cáo tài chính hợp nhất Quý 2.2026",
+   "url": "https://vncc.vn/wp-content/uploads/2026/07/Bao-cao-tai-chinh-hop-nhat-Quy-2.2026.pdf"
+  },
+  {
+   "title": "2026_ Báo cáo tài chính riêng Quý 2.2026",
+   "url": "https://vncc.vn/wp-content/uploads/2026/07/Bao-cao-tai-chinh-rieng-Quy-2.2026.pdf"
+  },
+  {
+   "title": "2026_ CBTT_Ký hợp đồng kiểm toán năm 2026",
+   "url": "https://vncc.vn/wp-content/uploads/2026/07/CBTT-Ky-hop-dong-kiem-toan-nam-2026_1.pdf"
+  },
+  {
+   "title": "2026_EN_CBTT_Nghị quyết lựa chọn đơn vị kiểm toán BCTC 2026",
+   "url": "https://vncc.vn/wp-content/uploads/2026/07/EN_CBTT-Nghi-quyet-lua-chon-don-vi-kiem-toan-BCTC-2026_1.pdf"
+  },
+  {
+   "title": "2026_Nghị quyết lựa chọn đơn vị kiểm toán BCTC 2026",
+   "url": "https://vncc.vn/wp-content/uploads/2026/07/CBTT-NQ-lua-chon-don-vi-kiem-toan-BCTC-nam-2026.pdf"
+  },
+  {
+   "title": "2026_VI_Giai Trinh Lien Quan Den BCTC_Q1_2026",
+   "url": "https://vncc.vn/wp-content/uploads/2026/04/VI_GiaiTrinhLienQuanDenBCTC_Q1_2026-2.pdf"
+  },
+  {
+   "title": "2026_VI_Bao Cao Tai Chinh_Q1_2026 (Hợp nhất)",
+   "url": "https://vncc.vn/wp-content/uploads/2026/04/VI_BaoCaoTaiChinh_Q1_2026-Hop-nhat.pdf"
+  },
+  {
+   "title": "2026_VI_Bao Cao Tai Chinh_Q1_2026 (Công ty mẹ)",
+   "url": "https://vncc.vn/wp-content/uploads/2026/04/VI_BaoCaoTaiChinh_Q1_2026-Cong-ty-me.pdf"
+  },
+  {
+   "title": "2026_EN Financial Statements_Q1_2026 (Interim Saparate)",
+   "url": "https://vncc.vn/wp-content/uploads/2026/04/EN_FinancialStatements_Q1_2026-Interim-Saparate.pdf"
+  },
+  {
+   "title": "2026_EN Financial Statements_Q1_2026 (Consolidated)",
+   "url": "https://vncc.vn/wp-content/uploads/2026/04/EN_FinancialStatements_Q1_2026-Consolidated.pdf"
+  },
+  {
+   "title": "2026_EN Explainations Relating To FSs 2026",
+   "url": "https://vncc.vn/wp-content/uploads/2026/04/EN_ExplainationsRelatingToFSs_Q1_2026-2.pdf"
+  },
+  {
+   "title": "2026_Explanation for VGV stocks warning status of 2025 Audited",
+   "url": "https://vncc.vn/wp-content/uploads/2026/04/2026_Explanation-for-VGV-stocks-warning-status-of-2025-Audited.pdf"
+  },
+  {
+   "title": "2026_Giải trình về diện cảnh báo đối với CP VGV cho BCTC 2025 đã kiểm toán",
+   "url": "https://vncc.vn/wp-content/uploads/2026/04/2026_Giai-trinh-ve-dien-canh-bao-doi-voi-CP-VGV-cho-BCTC-2025-da-kiem-toan.pdf"
+  },
+  {
+   "title": "2026_EN ExplainationsRelatingToFSs 2025",
+   "url": "https://vncc.vn/wp-content/uploads/2026/03/EN_ExplainationsRelatingToFSs_2025.pdf"
+  },
+  {
+   "title": "2026_EN FinancialStatements 2025 (Consolidated)",
+   "url": "https://vncc.vn/wp-content/uploads/2026/03/EN_FinancialStatements_2025-Consolidated-1.pdf"
+  },
+  {
+   "title": "2026_ENFinancialS tatements 2025 (Interim Saparate)",
+   "url": "https://vncc.vn/wp-content/uploads/2026/03/EN_FinancialStatements_2025-Interim-Saparate.pdf"
+  },
+  {
+   "title": "2026_VI Giai trinh lien quan den BCTC 2025",
+   "url": "https://vncc.vn/wp-content/uploads/2026/03/VI_GiaiTrinhLienQuanDenBCTC_2025.pdf"
+  },
+  {
+   "title": "2026_VI Bao cao tai chinh 2025 Hop nhat",
+   "url": "https://vncc.vn/wp-content/uploads/2026/03/VI_BaoCaoTaiChinh_2025-Hop-nhat.pdf",
+   "year": 2025,
+   "period": "CN",
+   "scope": "HN"
+  },
+  {
+   "title": "2026_VI Bao cao Tai chinh 2025 Cong ty me",
+   "url": "https://vncc.vn/wp-content/uploads/2026/03/VI_BaoCaoTaiChinh_2025-Cong-ty-me.pdf",
+   "year": 2025,
+   "period": "CN",
+   "scope": "R"
+  },
+  {
+   "title": "2025_EN_ExplainationsRelatingToFSs_Q3_2025",
+   "url": "https://vncc.vn/wp-content/uploads/2025/10/EN_ExplainationsRelatingToFSs_Q3_2025.pdf"
+  },
+  {
+   "title": "2025_EN_FinancialStatements_Q3_2025 (Consolidated)",
+   "url": "https://vncc.vn/wp-content/uploads/2025/10/EN_FinancialStatements_Q3_2025-Consolidated.pdf"
+  },
+  {
+   "title": "2025_EN_FinancialStatements_Q3_2025 (Interim Saparate)",
+   "url": "https://vncc.vn/wp-content/uploads/2025/10/EN_FinancialStatements_Q3_2025-Interim-Saparate.pdf"
+  },
+  {
+   "title": "2025_Giải trình liên quan đến Báo cáo Tài chính Quý 3 2025",
+   "url": "https://vncc.vn/wp-content/uploads/2025/10/VI_GiaiTrinhLienQuanDenBCTC_Q3_2025.pdf"
+  },
+  {
+   "title": "2025_Báo cáo tài chính Quý 3 năm 2025 (Hợp nhất)",
+   "url": "https://vncc.vn/wp-content/uploads/2025/10/VI_BaoCaoTaiChinh_Q3_2025-Hop-nhat.pdf"
+  },
+  {
+   "title": "2025_Báo cáo Tài chính Quý 3 2025 (Công ty mẹ)",
+   "url": "https://vncc.vn/wp-content/uploads/2025/10/VI_BaoCaoTaiChinh_Q3_2025-Cong-ty-me.pdf"
+  },
+  {
+   "title": "2025_ExplainationsRelatingToFSs_Q2_2025",
+   "url": "https://vncc.vn/wp-content/uploads/2025/08/EN_ExplainationsRelatingToFSs_Q2_2025.pdf"
+  },
+  {
+   "title": "2025_FinancialStatements_6Months_2025-Interim-Saparate",
+   "url": "https://vncc.vn/wp-content/uploads/2025/08/EN_FinancialStatements_6Months_2025-Interim-Saparate.pdf"
+  },
+  {
+   "title": "2025_FinancialStatements_6Months_2025-Consolidated",
+   "url": "https://vncc.vn/wp-content/uploads/2025/08/EN_FinancialStatements_6Months_2025-Consolidated.pdf"
+  },
+  {
+   "title": "2025_Giải trình liên quan đến BCTC Q2 2025",
+   "url": "https://vncc.vn/wp-content/uploads/2025/08/VI_GiaiTrinhLienQuanDenBCTC_Q2_2025.pdf"
+  },
+  {
+   "title": "2025_Báo cáo Tài chính 6 tháng 2025 Hợp nhất",
+   "url": "https://vncc.vn/wp-content/uploads/2025/08/VI_BaoCaoTaiChinh_6Thang_2025-Hop-nhat.pdf"
+  },
+  {
+   "title": "2025_Báo cáo Tài chính 6 tháng 2025 Công ty mẹ",
+   "url": "https://vncc.vn/wp-content/uploads/2025/08/VI_BaoCaoTaiChinh_6Thang_2025-Cong-ty-me.pdf"
+  },
+  {
+   "title": "2025_EN_ExplainationsRelatingToFSs_Q2_2025",
+   "url": "https://vncc.vn/wp-content/uploads/2025/07/EN_ExplainationsRelatingToFSs_Q2_2025.pdf"
+  },
+  {
+   "title": "2025_VI_GiaiTrinhLienQuanDenBCTC_Q2_2025",
+   "url": "https://vncc.vn/wp-content/uploads/2025/07/VI_GiaiTrinhLienQuanDenBCTC_Q2_2025.pdf"
+  },
+  {
+   "title": "2025_EN_FinancialStatements_Q2_2025 (Interim Saparate)",
+   "url": "https://vncc.vn/wp-content/uploads/2025/07/EN_FinancialStatements_Q2_2025-Interim-Saparate.pdf"
+  },
+  {
+   "title": "2025_VI_BaoCaoTaiChinh_Q2_2025 (Công ty mẹ)",
+   "url": "https://vncc.vn/wp-content/uploads/2025/07/VI_BaoCaoTaiChinh_Q2_2025-Cong-ty-me.pdf",
+   "year": 2025,
+   "period": "Q2",
+   "scope": "R"
+  },
+  {
+   "title": "2025_EN_FinancialStatements_Q2_2025 (Consolidated)",
+   "url": "https://vncc.vn/wp-content/uploads/2025/07/EN_FinancialStatements_Q2_2025-Consolidated.pdf"
+  },
+  {
+   "title": "2025_VI_BaoCaoTaiChinh_Q2_2025 (Hợp nhất)",
+   "url": "https://vncc.vn/wp-content/uploads/2025/07/VI_BaoCaoTaiChinh_Q1_2025-Hop-nhat.pdf"
+  },
+  {
+   "title": "2025_Ký hợp đồng kiểm toán Báo cáo tài chính năm 2025",
+   "url": "https://vncc.vn/wp-content/uploads/2025/07/CBTT-Ky-hop-dong-kiem-toan-2025.pdf"
+  },
+  {
+   "title": "2025_Lựa chọn đơn vị kiểm toán Báo cáo tài chính năm 2025",
+   "url": "https://vncc.vn/wp-content/uploads/2025/06/CBTT-lua-chon-don-vi-kiem-toan-BCTC-2025.pdf"
+  },
+  {
+   "title": "2025_Explainations relating to FSs Q1_2025",
+   "url": "https://vncc.vn/wp-content/uploads/2025/04/Cong-van-giai-trinh-lien-quan-den-BCTC-Q1.2025-TA.pdf"
+  },
+  {
+   "title": "2025_Công văn giải trình liên quan đến BCTC Quý 1 năm 2025",
+   "url": "https://vncc.vn/wp-content/uploads/2025/04/Cong-van-giai-trinh-lien-quan-den-BCTC-Q1.2025-TV.pdf"
+  },
+  {
+   "title": "2025_Consolidated Financial statements for 1st quarter of 2025",
+   "url": "https://vncc.vn/wp-content/uploads/2025/04/EN_FinancialStatements_Q1_2025-Consolidated-1.pdf"
+  },
+  {
+   "title": "2025_Báo cáo tài chính hợp nhất Quý 1 năm 2025",
+   "url": "https://vncc.vn/wp-content/uploads/2025/04/VI_BaoCaoTaiChinh_Q1_2025-Hop-nhat.pdf"
+  },
+  {
+   "title": "2025_Interim saparate Financial statements for 1st quarter of 2025",
+   "url": "https://vncc.vn/wp-content/uploads/2025/04/EN_FinancialStatements_Q1_2025-Interim-Saparate-1.pdf"
+  },
+  {
+   "title": "2025_Explaination of the Auditor&#8217;s opinion on the 2024 Financial Statements",
+   "url": "https://vncc.vn/wp-content/uploads/2025/04/Giai-trinh-BCTC-da-duoc-kiem-toan-2-tieng-anh.pdf"
+  },
+  {
+   "title": "2025_Công văn giải trình ý kiến của kiểm toán về Báo cáo tài chính năm 2024",
+   "url": "https://vncc.vn/wp-content/uploads/2025/04/Giai-trinh-BCTC-da-duoc-kiem-toan-2.pdf"
+  },
+  {
+   "title": "2025_Explaination relating to the 2024 Financial Statements",
+   "url": "https://vncc.vn/wp-content/uploads/2025/04/Giai-trinh-BCTC-da-duoc-kiem-toan-1-tieng-anh.pdf"
+  },
+  {
+   "title": "2025_Công văn giải trình liên quan đến Báo cáo tài chính năm 2024",
+   "url": "https://vncc.vn/wp-content/uploads/2025/04/Giai-trinh-BCTC-da-duoc-kiem-toan-1.pdf"
+  },
+  {
+   "title": "2025_Audited Financial Statements 2024 (separate)",
+   "url": "https://vncc.vn/wp-content/uploads/2025/03/BCTC-Rieng-kiem-toan-2024-Tieng-Anh.pdf"
+  },
+  {
+   "title": "2025_Báo cáo tài chính công ty mẹ năm 2024",
+   "url": "https://vncc.vn/wp-content/uploads/2025/03/BCTC-Rieng-kiem-toan-2024-Tieng-Viet.pdf"
+  },
+  {
+   "title": "2025_Audited Financial Statements 2024 (consolidated)",
+   "url": "https://vncc.vn/wp-content/uploads/2025/03/BCTC-Hop-nhat-kiem-toan-2024-Tieng-Anh.pdf"
+  },
+  {
+   "title": "2025_Báo cáo tài chính Hợp nhất năm 2024",
+   "url": "https://vncc.vn/wp-content/uploads/2025/03/BCTC-Hop-nhat-kiem-toan-2024-Tieng-Viet.pdf"
+  },
+  {
+   "title": "2025_Explaination relating to the 2024 Financial Statements",
+   "url": "https://vncc.vn/wp-content/uploads/2025/03/Giai-trinh-KQKD-BCKT-nam-2024-Tieng-Anh.pdf"
+  },
+  {
+   "title": "2025_ Công văn giải trình liên quan đến Báo cáo tài chính năm 2024",
+   "url": "https://vncc.vn/wp-content/uploads/2025/03/Giai-trinh-KQKD-BCKT-nam-2024-Tieng-Viet.pdf"
+  },
+  {
+   "title": "2025_Explaination of the Auditor&#8217;s opinion on the 2024 Financial Statements",
+   "url": "https://vncc.vn/wp-content/uploads/2025/03/Giai-trinh-y-kien-ngoai-tru-BCKT-nam-2024-Tieng-Anh.pdf"
+  },
+  {
+   "title": "2025_ Công văn giải trình ý kiến của kiểm toán về Báo cáo tài chính năm 2024",
+   "url": "https://vncc.vn/wp-content/uploads/2025/03/Giai-trinh-y-kien-ngoai-tru-BCKT-nam-2024-Tieng-Viet.pdf"
+  },
+  {
+   "title": "2025_EN_FinancialStatements_Q4_2024 (Consolidated)",
+   "url": "https://vncc.vn/wp-content/uploads/2025/01/EN_FinancialStatements_Q4_2024-Consolidated.pdf"
+  },
+  {
+   "title": "2025_EN_FinancialStatements_Q4_2024 (Interim Saparate)",
+   "url": "https://vncc.vn/wp-content/uploads/2025/01/EN_FinancialStatements_Q4_2024-Interim-Saparate.pdf"
+  },
+  {
+   "title": "2025_EN_ExplainationsRelatingToFSs_Q4_2024",
+   "url": "https://vncc.vn/wp-content/uploads/2025/01/EN_ExplainationsRelatingToFSs_Q4_2024.pdf"
+  },
+  {
+   "title": "2025_VI_GiaiTrinhLienQuanDenBCTC_Q4_2024",
+   "url": "https://vncc.vn/wp-content/uploads/2025/01/VI_GiaiTrinhLienQuanDenBCTC_Q4_2024.pdf"
+  },
+  {
+   "title": "2025_VI_BaoCaoTaiChinh_Q4_2024 (Hợp nhất)",
+   "url": "https://vncc.vn/wp-content/uploads/2025/01/VI_BaoCaoTaiChinh_Q4_2024-Hop-nhat.pdf"
+  },
+  {
+   "title": "2025_VI_BaoCaoTaiChinh_Q4_2024 (Công ty mẹ)",
+   "url": "https://vncc.vn/wp-content/uploads/2025/01/VI_BaoCaoTaiChinh_Q4_2024-Cong-ty-me.pdf"
+  }
+ ]
+}

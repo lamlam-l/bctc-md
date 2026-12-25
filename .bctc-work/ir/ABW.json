@@ -1,0 +1,903 @@
+{
+ "symbol": "ABW",
+ "start": "https://www.abs.vn/bao-cao-tai-chinh-nam-2024-da-kiem-toan/",
+ "ir_url": "https://www.abs.vn/bao-cao-tai-chinh-nam-2024-da-kiem-toan/",
+ "pages": 69,
+ "err": "HTTP 404 https://www.abs.vn/?post_type=blog-dau-tu&p=12330",
+ "links": [
+  {
+   "title": "VI_BaoCaoTaiChinh_2024",
+   "url": "https://www.abs.vn/wp-content/uploads/2025/03/VI_BaoCaoTaiChinh_2024.pdf",
+   "ctx": "-flex-grow:var(--container-widget-flex-grow)} ABS công bố Báo cáo tài chính, Báo cáo tỷ lệ an toàn tài chính và công văn Giải trình kết quả kinh doanh năm 2024.",
+   "page": "https://www.abs.vn/bao-cao-tai-chinh-nam-2024-da-kiem-toan/"
+  },
+  {
+   "title": "VI_BaoCaoTyLeAnToanTaiChinh_2024",
+   "url": "https://www.abs.vn/wp-content/uploads/2025/03/VI_BaoCaoTyLeAnToanTaiChinh_2024.pdf",
+   "ctx": "ner-widget-flex-grow)} ABS công bố Báo cáo tài chính, Báo cáo tỷ lệ an toàn tài chính và công văn Giải trình kết quả kinh doanh năm 2024. VI_BaoCaoTaiChinh_2024",
+   "page": "https://www.abs.vn/bao-cao-tai-chinh-nam-2024-da-kiem-toan/"
+  },
+  {
+   "title": "VI_CV_CBTT_BaoCaoTaiChinh_2024",
+   "url": "https://www.abs.vn/wp-content/uploads/2025/03/VI_CV_CBTT_BaoCaoTaiChinh_2024.pdf",
+   "ctx": "ố Báo cáo tài chính, Báo cáo tỷ lệ an toàn tài chính và công văn Giải trình kết quả kinh doanh năm 2024. VI_BaoCaoTaiChinh_2024 VI_BaoCaoTyLeAnToanTaiChinh_2024",
+   "page": "https://www.abs.vn/bao-cao-tai-chinh-nam-2024-da-kiem-toan/"
+  },
+  {
+   "title": "VI_GiaiTrinhLienQuanDenBCTC_2024",
+   "url": "https://www.abs.vn/wp-content/uploads/2025/03/VI_GiaiTrinhLienQuanDenBCTC_2024.pdf",
+   "ctx": " lệ an toàn tài chính và công văn Giải trình kết quả kinh doanh năm 2024. VI_BaoCaoTaiChinh_2024 VI_BaoCaoTyLeAnToanTaiChinh_2024 VI_CV_CBTT_BaoCaoTaiChinh_2024",
+   "page": "https://www.abs.vn/bao-cao-tai-chinh-nam-2024-da-kiem-toan/"
+  },
+  {
+   "title": "EN_CV_CBTT_FinancialStatements_2024",
+   "url": "https://www.abs.vn/wp-content/uploads/2025/03/EN_CV_CBTT_FinancialStatements_2024.pdf",
+   "ctx": "kinh doanh năm 2024. VI_BaoCaoTaiChinh_2024 VI_BaoCaoTyLeAnToanTaiChinh_2024 VI_CV_CBTT_BaoCaoTaiChinh_2024 VI_GiaiTrinhLienQuanDenBCTC_2024 Tài liệu tiếng Anh:",
+   "page": "https://www.abs.vn/bao-cao-tai-chinh-nam-2024-da-kiem-toan/"
+  },
+  {
+   "title": "EN_ExplanationsRelatingToFSs_2024",
+   "url": "https://www.abs.vn/wp-content/uploads/2025/03/EN_ExplanationsRelatingToFSs_2024.pdf",
+   "ctx": "nh_2024 VI_BaoCaoTyLeAnToanTaiChinh_2024 VI_CV_CBTT_BaoCaoTaiChinh_2024 VI_GiaiTrinhLienQuanDenBCTC_2024 Tài liệu tiếng Anh: EN_CV_CBTT_FinancialStatements_2024",
+   "page": "https://www.abs.vn/bao-cao-tai-chinh-nam-2024-da-kiem-toan/"
+  },
+  {
+   "title": "EN_FinancialSafetyRatioReport_2024",
+   "url": "https://www.abs.vn/wp-content/uploads/2025/03/EN_FinancialSafetyRatioReport_2024.pdf",
+   "ctx": "h_2024 VI_CV_CBTT_BaoCaoTaiChinh_2024 VI_GiaiTrinhLienQuanDenBCTC_2024 Tài liệu tiếng Anh: EN_CV_CBTT_FinancialStatements_2024 EN_ExplanationsRelatingToFSs_2024",
+   "page": "https://www.abs.vn/bao-cao-tai-chinh-nam-2024-da-kiem-toan/"
+  },
+  {
+   "title": "Report on business results 2024 and Financial Statements 2024",
+   "url": "https://www.abs.vn/wp-content/uploads/2025/03/EN_FinancialStatements_2024.pdf",
+   "ctx": "ation.docx\">Letter of authorization Phiếu đề cử / Nomination sheet Phiếu bầu cử_HĐQT Phiếu bầu cử_BKS Báo cáo kết quả kinh doanh và Báo cáo tài chính năm 2024 /",
+   "page": "https://www.abs.vn/cbtt-chuong-trinh-va-tai-lieu-hop-dai-hoi-co-dong-thuong-nien-nam-2025/"
+  },
+  {
+   "title": "Báo cáo tài chính bán niên 2023 kiểm toán",
+   "url": "https://www.abs.vn/wp-content/uploads/2023/08/Bao-cao-tai-chinh-ban-nien-2023-kiem-toan.pdf",
+   "ctx": "et-width,100%);--flex-grow:var(--container-widget-flex-grow)} Công ty Cổ phần Chứng khoán An Bình (ABS) công bố Báo cáo tài chính bán niên năm 2023 đã soát xét.",
+   "page": "https://www.abs.vn/quan-he-co-dong/bao-cao-tai-chinh/"
+  },
+  {
+   "title": "Báo cáo tỷ lệ ATTC bán niên 2023 kiểm toán",
+   "url": "https://www.abs.vn/wp-content/uploads/2023/08/Bao-cao-ty-le-ATTC-ban-nien-2023-kiem-toan.pdf",
+   "ctx": "-widget-flex-grow)} Công ty Cổ phần Chứng khoán An Bình (ABS) công bố Báo cáo tài chính bán niên năm 2023 đã soát xét. Báo cáo tài chính bán niên 2023 kiểm toán",
+   "page": "https://www.abs.vn/quan-he-co-dong/bao-cao-tai-chinh/"
+  },
+  {
+   "title": "CBTT gửi UBCK bán niên 2023",
+   "url": "https://www.abs.vn/wp-content/uploads/2023/08/CBTT-gui-UBCK-ban-nien-2023.pdf",
+   "ctx": "hoán An Bình (ABS) công bố Báo cáo tài chính bán niên năm 2023 đã soát xét. Báo cáo tài chính bán niên 2023 kiểm toán Báo cáo tỷ lệ ATTC bán niên 2023 kiểm toán",
+   "page": "https://www.abs.vn/quan-he-co-dong/bao-cao-tai-chinh/"
+  },
+  {
+   "title": "CBTT gửi VNX bán niên 2023",
+   "url": "https://www.abs.vn/wp-content/uploads/2023/08/CBTT-gui-VNX-ban-nien-2023.pdf",
+   "ctx": "áo cáo tài chính bán niên năm 2023 đã soát xét. Báo cáo tài chính bán niên 2023 kiểm toán Báo cáo tỷ lệ ATTC bán niên 2023 kiểm toán CBTT gửi UBCK bán niên 2023",
+   "page": "https://www.abs.vn/quan-he-co-dong/bao-cao-tai-chinh/"
+  },
+  {
+   "title": "Giải trình KQKD bán niên 2023",
+   "url": "https://www.abs.vn/wp-content/uploads/2023/08/Giai-trinh-KQKD-ban-nien-2023.pdf",
+   "ctx": "ăm 2023 đã soát xét. Báo cáo tài chính bán niên 2023 kiểm toán Báo cáo tỷ lệ ATTC bán niên 2023 kiểm toán CBTT gửi UBCK bán niên 2023 CBTT gửi VNX bán niên 2023",
+   "page": "https://www.abs.vn/quan-he-co-dong/bao-cao-tai-chinh/"
+  },
+  {
+   "title": "Báo cáo tài chính Quý 3.2026 TA",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/10/Bao-cao-tai-chinh-Quy-3.2026-TA.pdf",
+   "ctx": "dget-width,100%);--flex-grow:var(--container-widget-flex-grow)} ABS phát hành Báo cáo tài chính quý 3/2026 và Công văn giải trình kết quả kinh doanh quý 3/2026.",
+   "page": "https://www.abs.vn/bao-cao-tai-chinh-quy-iii-2026/"
+  },
+  {
+   "title": "Báo cáo tài chính Quý 3.2026 TV",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/10/Bao-cao-tai-chinh-Quy-3.2026-TV.pdf",
+   "ctx": "(--container-widget-flex-grow)} ABS phát hành Báo cáo tài chính quý 3/2026 và Công văn giải trình kết quả kinh doanh quý 3/2026. Báo cáo tài chính Quý 3.2026 TA",
+   "page": "https://www.abs.vn/bao-cao-tai-chinh-quy-iii-2026/"
+  },
+  {
+   "title": "CBTT BCTC Quý 3.2026",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/10/CBTT-BCTC-Quy-3.2026.pdf",
+   "ctx": "ABS phát hành Báo cáo tài chính quý 3/2026 và Công văn giải trình kết quả kinh doanh quý 3/2026. Báo cáo tài chính Quý 3.2026 TA Báo cáo tài chính Quý 3.2026 TV",
+   "page": "https://www.abs.vn/bao-cao-tai-chinh-quy-iii-2026/"
+  },
+  {
+   "title": "Giải trình KQKD Quý 3.2026",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/10/Giai-trinh-KQKD-Quy-3.2026.pdf",
+   "ctx": " tài chính quý 3/2026 và Công văn giải trình kết quả kinh doanh quý 3/2026. Báo cáo tài chính Quý 3.2026 TA Báo cáo tài chính Quý 3.2026 TV CBTT BCTC Quý 3.2026",
+   "page": "https://www.abs.vn/bao-cao-tai-chinh-quy-iii-2026/"
+  },
+  {
+   "title": "Báo cáo tài chính Quý 2.2026 TA",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/07/Bao-cao-tai-chinh-Quy-2.2026-TA.pdf",
+   "ctx": "dget-width,100%);--flex-grow:var(--container-widget-flex-grow)} ABS phát hành Báo cáo tài chính quý 2/2026 và Công văn giải trình kết quả kinh doanh quý 2/2026.",
+   "page": "https://www.abs.vn/bao-cao-tai-chinh-quy-ii-2026/"
+  },
+  {
+   "title": "Báo cáo tài chính Quý 2.2026 TV",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/07/Bao-cao-tai-chinh-Quy-2.2026-TV.pdf",
+   "ctx": "(--container-widget-flex-grow)} ABS phát hành Báo cáo tài chính quý 2/2026 và Công văn giải trình kết quả kinh doanh quý 2/2026. Báo cáo tài chính Quý 2.2026 TA",
+   "page": "https://www.abs.vn/bao-cao-tai-chinh-quy-ii-2026/"
+  },
+  {
+   "title": "CBTT BCTC Quý 2.2026",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/07/CBTT-BCTC-Quy-2.2026.pdf",
+   "ctx": "ABS phát hành Báo cáo tài chính quý 2/2026 và Công văn giải trình kết quả kinh doanh quý 2/2026. Báo cáo tài chính Quý 2.2026 TA Báo cáo tài chính Quý 2.2026 TV",
+   "page": "https://www.abs.vn/bao-cao-tai-chinh-quy-ii-2026/"
+  },
+  {
+   "title": "Giải trình KQKD quý 2.2026",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/07/Giai-trinh-KQKD-quy-2.2026.pdf",
+   "ctx": " tài chính quý 2/2026 và Công văn giải trình kết quả kinh doanh quý 2/2026. Báo cáo tài chính Quý 2.2026 TA Báo cáo tài chính Quý 2.2026 TV CBTT BCTC Quý 2.2026",
+   "page": "https://www.abs.vn/bao-cao-tai-chinh-quy-ii-2026/"
+  },
+  {
+   "title": "Báo cáo tài chính Quý 1.2026 – Tiếng anh",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/04/Bao-cao-tai-chinh-Quy-1.2026-Tieng-anh.pdf",
+   "ctx": "dget-width,100%);--flex-grow:var(--container-widget-flex-grow)} ABS phát hành Báo cáo tài chính quý 1/2026 và Công văn giải trình kết quả kinh doanh quý 1/2026.",
+   "page": "https://www.abs.vn/bao-cao-tai-chinh-quy-i-2026/"
+  },
+  {
+   "title": "Báo cáo tài chính Quý 1.2026 – Tiếng việt",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/04/Bao-cao-tai-chinh-Quy-1.2026-Tieng-viet.pdf",
+   "ctx": "ner-widget-flex-grow)} ABS phát hành Báo cáo tài chính quý 1/2026 và Công văn giải trình kết quả kinh doanh quý 1/2026. Báo cáo tài chính Quý 1.2026 – Tiếng anh",
+   "page": "https://www.abs.vn/bao-cao-tai-chinh-quy-i-2026/"
+  },
+  {
+   "title": "CBTT định kỳ BCTC Quý 1.2026",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/04/CBTT-dinh-ky-BCTC-Quy-1.2026.pdf",
+   "ctx": "áo tài chính quý 1/2026 và Công văn giải trình kết quả kinh doanh quý 1/2026. Báo cáo tài chính Quý 1.2026 – Tiếng anh Báo cáo tài chính Quý 1.2026 – Tiếng việt",
+   "page": "https://www.abs.vn/bao-cao-tai-chinh-quy-i-2026/"
+  },
+  {
+   "title": "Giải trình biến động BCTC Quý 1.2026",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/04/Giai-trinh-bien-dong-BCTC-Quy-1.2026.pdf",
+   "ctx": "ng văn giải trình kết quả kinh doanh quý 1/2026. Báo cáo tài chính Quý 1.2026 – Tiếng anh Báo cáo tài chính Quý 1.2026 – Tiếng việt CBTT định kỳ BCTC Quý 1.2026",
+   "page": "https://www.abs.vn/bao-cao-tai-chinh-quy-i-2026/"
+  },
+  {
+   "title": "ABS – BCTC 2025 đã kiểm toán (tiếng anh)",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/03/ABS-BCTC-2025-da-kiem-toan-tieng-anh.pdf",
+   "ctx": "-flex-grow:var(--container-widget-flex-grow)} ABS công bố Báo cáo tài chính, Báo cáo tỷ lệ an toàn tài chính và công văn Giải trình kết quả kinh doanh năm 2025.",
+   "page": "https://www.abs.vn/bao-cao-tai-chinh-nam-2025-da-kiem-toan/"
+  },
+  {
+   "title": "ABS – BCTC 2025 đã kiểm toán (tiếng việt)",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/03/ABS-BCTC-2025-da-kiem-toan-tieng-viet.pdf",
+   "ctx": "ow)} ABS công bố Báo cáo tài chính, Báo cáo tỷ lệ an toàn tài chính và công văn Giải trình kết quả kinh doanh năm 2025. ABS – BCTC 2025 đã kiểm toán (tiếng anh)",
+   "page": "https://www.abs.vn/bao-cao-tai-chinh-nam-2025-da-kiem-toan/"
+  },
+  {
+   "title": "CBTT",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/03/CBTT.pdf",
+   "ctx": "o tỷ lệ an toàn tài chính và công văn Giải trình kết quả kinh doanh năm 2025. ABS – BCTC 2025 đã kiểm toán (tiếng anh) ABS – BCTC 2025 đã kiểm toán (tiếng việt)",
+   "page": "https://www.abs.vn/bao-cao-tai-chinh-nam-2025-da-kiem-toan/"
+  },
+  {
+   "title": "Giải trình KQKD",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/03/Giai-trinh-KQKD.pdf",
+   "ctx": "lệ an toàn tài chính và công văn Giải trình kết quả kinh doanh năm 2025. ABS – BCTC 2025 đã kiểm toán (tiếng anh) ABS – BCTC 2025 đã kiểm toán (tiếng việt) CBTT",
+   "page": "https://www.abs.vn/bao-cao-tai-chinh-nam-2025-da-kiem-toan/"
+  },
+  {
+   "title": "ABS – BC TLATTC 31.12.25 (tiếng anh)",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/03/ABS-BC-TLATTC-31.12.25-tieng-anh.pdf",
+   "ctx": "hính và công văn Giải trình kết quả kinh doanh năm 2025. ABS – BCTC 2025 đã kiểm toán (tiếng anh) ABS – BCTC 2025 đã kiểm toán (tiếng việt) CBTT Giải trình KQKD",
+   "page": "https://www.abs.vn/bao-cao-tai-chinh-nam-2025-da-kiem-toan/"
+  },
+  {
+   "title": "ABS – BC TLATTC 31.12.25 (tiếng việt)",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/03/ABS-BC-TLATTC-31.12.25-tieng-viet.pdf",
+   "ctx": "inh doanh năm 2025. ABS – BCTC 2025 đã kiểm toán (tiếng anh) ABS – BCTC 2025 đã kiểm toán (tiếng việt) CBTT Giải trình KQKD ABS – BC TLATTC 31.12.25 (tiếng anh)",
+   "page": "https://www.abs.vn/bao-cao-tai-chinh-nam-2025-da-kiem-toan/"
+  },
+  {
+   "title": "Báo cáo tài chính Quý 4.2025",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/01/Bao-cao-tai-chinh-Quy-4.2025.pdf",
+   "ctx": " Financial Statements for the fourth Quarter of 2025 and the official letter explaining the business results for the fourth Quarter of 2025. Tài liệu tiếng Việt",
+   "page": "https://www.abs.vn/bao-cao-tai-chinh-quy-iv-2025/"
+  },
+  {
+   "title": "CBTT định kỳ BCTC Quý 4.2025",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/01/CBTT-dinh-ky-BCTC-Quy-4.2025.pdf",
+   "ctx": " fourth Quarter of 2025 and the official letter explaining the business results for the fourth Quarter of 2025. Tài liệu tiếng Việt Báo cáo tài chính Quý 4.2025",
+   "page": "https://www.abs.vn/bao-cao-tai-chinh-quy-iv-2025/"
+  },
+  {
+   "title": "Giải trình biến động BCTC Quý 4.2025",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/01/Giai-trinh-bien-dong-BCTC-Quy-4.2025.pdf",
+   "ctx": "he official letter explaining the business results for the fourth Quarter of 2025. Tài liệu tiếng Việt Báo cáo tài chính Quý 4.2025 CBTT định kỳ BCTC Quý 4.2025",
+   "page": "https://www.abs.vn/bao-cao-tai-chinh-quy-iv-2025/"
+  },
+  {
+   "title": "Báo cáo tài chính Quý 4.2025 – Tiếng anh",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/01/Bao-cao-tai-chinh-Quy-4.2025-Tieng-anh.pdf",
+   "ctx": "he fourth Quarter of 2025. Tài liệu tiếng Việt Báo cáo tài chính Quý 4.2025 CBTT định kỳ BCTC Quý 4.2025 Giải trình biến động BCTC Quý 4.2025 Tài liệu tiếng Anh",
+   "page": "https://www.abs.vn/bao-cao-tai-chinh-quy-iv-2025/"
+  },
+  {
+   "title": "Báo cáo tài chính Quý 3.2025",
+   "url": "https://www.abs.vn/wp-content/uploads/2025/10/Bao-cao-tai-chinh-Quy-3.2025-Tieng-viet.pdf",
+   "ctx": "e Financial Statements for the third Quarter of 2025 and the official letter explaining the business results for the second Quarter of 2025. Tài liệu tiếng Việt",
+   "page": "https://www.abs.vn/bao-cao-tai-chinh-quy-iii-2025/"
+  },
+  {
+   "title": "Công bố thông tin Quý 3.2025",
+   "url": "https://www.abs.vn/wp-content/uploads/2025/10/Cong-bo-thong-tin-Quy-3.2025.pdf",
+   "ctx": "e third Quarter of 2025 and the official letter explaining the business results for the second Quarter of 2025. Tài liệu tiếng Việt Báo cáo tài chính Quý 3.2025",
+   "page": "https://www.abs.vn/bao-cao-tai-chinh-quy-iii-2025/"
+  },
+  {
+   "title": "Giải trình kết quả kinh doanh Quý 3.2025",
+   "url": "https://www.abs.vn/wp-content/uploads/2025/10/Giai-trinh-ket-qua-kinh-doanh-Quy-3.2025.pdf",
+   "ctx": "he official letter explaining the business results for the second Quarter of 2025. Tài liệu tiếng Việt Báo cáo tài chính Quý 3.2025 Công bố thông tin Quý 3.2025",
+   "page": "https://www.abs.vn/bao-cao-tai-chinh-quy-iii-2025/"
+  },
+  {
+   "title": "Financial Statements for the third Quarter of 2025",
+   "url": "https://www.abs.vn/wp-content/uploads/2025/10/Bao-cao-tai-chinh-Quy-3.2025-Tieng-anh.pdf",
+   "ctx": "econd Quarter of 2025. Tài liệu tiếng Việt Báo cáo tài chính Quý 3.2025 Công bố thông tin Quý 3.2025 Giải trình kết quả kinh doanh Quý 3.2025 Tài liệu tiếng Anh",
+   "page": "https://www.abs.vn/bao-cao-tai-chinh-quy-iii-2025/"
+  },
+  {
+   "title": "VI_CV_BaoCaoTaiChinh_Q2_2025",
+   "url": "https://www.abs.vn/wp-content/uploads/2025/07/VI_CV_BaoCaoTaiChinh_Q2_2025.pdf",
+   "ctx": " Financial Statements for the second Quarter of 2025 and the official letter explaining the business results for the second Quarter of 2025. Tài liệu tiếng Việt",
+   "page": "https://www.abs.vn/bao-cao-tai-chinh-quy-ii-2025/"
+  },
+  {
+   "title": "VI_BaoCaoTaiChinh_Q2_2025",
+   "url": "https://www.abs.vn/wp-content/uploads/2025/07/VI_BaoCaoTaiChinh_Q2_2025.pdf",
+   "ctx": " second Quarter of 2025 and the official letter explaining the business results for the second Quarter of 2025. Tài liệu tiếng Việt VI_CV_BaoCaoTaiChinh_Q2_2025",
+   "page": "https://www.abs.vn/bao-cao-tai-chinh-quy-ii-2025/"
+  },
+  {
+   "title": "VI_GiaiTrinhLienQuanDenBCTC_Q2_2025",
+   "url": "https://www.abs.vn/wp-content/uploads/2025/07/VI_GiaiTrinhLienQuanDenBCTC_Q2_2025.pdf",
+   "ctx": "d the official letter explaining the business results for the second Quarter of 2025. Tài liệu tiếng Việt VI_CV_BaoCaoTaiChinh_Q2_2025 VI_BaoCaoTaiChinh_Q2_2025",
+   "page": "https://www.abs.vn/bao-cao-tai-chinh-quy-ii-2025/"
+  },
+  {
+   "title": "EN_CV_FinancialStatements_Q2_2025",
+   "url": "https://www.abs.vn/wp-content/uploads/2025/07/EN_CV_FinancialStatements_Q2_2025.pdf",
+   "ctx": "or the second Quarter of 2025. Tài liệu tiếng Việt VI_CV_BaoCaoTaiChinh_Q2_2025 VI_BaoCaoTaiChinh_Q2_2025 VI_GiaiTrinhLienQuanDenBCTC_Q2_2025 Tài liệu tiếng Anh",
+   "page": "https://www.abs.vn/bao-cao-tai-chinh-quy-ii-2025/"
+  },
+  {
+   "title": "EN_FinancialStatements_Q2_2025",
+   "url": "https://www.abs.vn/wp-content/uploads/2025/07/EN_FinancialStatements_Q2_2025.pdf",
+   "ctx": " liệu tiếng Việt VI_CV_BaoCaoTaiChinh_Q2_2025 VI_BaoCaoTaiChinh_Q2_2025 VI_GiaiTrinhLienQuanDenBCTC_Q2_2025 Tài liệu tiếng Anh EN_CV_FinancialStatements_Q2_2025",
+   "page": "https://www.abs.vn/bao-cao-tai-chinh-quy-ii-2025/"
+  },
+  {
+   "title": "EN_ExplanationsRelatingToFSs_Q2_2025",
+   "url": "https://www.abs.vn/wp-content/uploads/2025/07/EN_ExplanationsRelatingToFSs_Q2_2025.pdf",
+   "ctx": "iChinh_Q2_2025 VI_BaoCaoTaiChinh_Q2_2025 VI_GiaiTrinhLienQuanDenBCTC_Q2_2025 Tài liệu tiếng Anh EN_CV_FinancialStatements_Q2_2025 EN_FinancialStatements_Q2_2025",
+   "page": "https://www.abs.vn/bao-cao-tai-chinh-quy-ii-2025/"
+  },
+  {
+   "title": "VI_CV_BaoCaoTaiChinh_Q1_2025",
+   "url": "https://www.abs.vn/wp-content/uploads/2025/04/VI_CV_BaoCaoTaiChinh_Q1_2025.pdf",
+   "ctx": "the Financial Statements for the first Quarter of 2025 and the official letter explaning the business results for the first Quarter of 2025. Tài liệu tiếng Việt",
+   "page": "https://www.abs.vn/bao-cao-tai-chinh-quy-i-2025/"
+  },
+  {
+   "title": "VI_BaoCaoTaiChinh_Q1_2025",
+   "url": "https://www.abs.vn/wp-content/uploads/2025/04/VI_BaoCaoTaiChinh_Q1_2025.pdf",
+   "ctx": "the first Quarter of 2025 and the official letter explaning the business results for the first Quarter of 2025. Tài liệu tiếng Việt VI_CV_BaoCaoTaiChinh_Q1_2025",
+   "page": "https://www.abs.vn/bao-cao-tai-chinh-quy-i-2025/"
+  },
+  {
+   "title": "VI_GiaiTrinhLienQuanDenBCTC_Q1_2025",
+   "url": "https://www.abs.vn/wp-content/uploads/2025/04/VI_GiaiTrinhLienQuanDenBCTC_Q1_2025.pdf",
+   "ctx": "and the official letter explaning the business results for the first Quarter of 2025. Tài liệu tiếng Việt VI_CV_BaoCaoTaiChinh_Q1_2025 VI_BaoCaoTaiChinh_Q1_2025",
+   "page": "https://www.abs.vn/bao-cao-tai-chinh-quy-i-2025/"
+  },
+  {
+   "title": "EN_CV_FinancialStatements_Q1_2025",
+   "url": "https://www.abs.vn/wp-content/uploads/2025/04/EN_CV_FinancialStatements_Q1_2025.pdf",
+   "ctx": "for the first Quarter of 2025. Tài liệu tiếng Việt VI_CV_BaoCaoTaiChinh_Q1_2025 VI_BaoCaoTaiChinh_Q1_2025 VI_GiaiTrinhLienQuanDenBCTC_Q1_2025 Tài liệu tiếng Anh",
+   "page": "https://www.abs.vn/bao-cao-tai-chinh-quy-i-2025/"
+  },
+  {
+   "title": "EN_FinancialStatements_Q1_2025",
+   "url": "https://www.abs.vn/wp-content/uploads/2025/04/EN_FinancialStatements_Q1_2025.pdf",
+   "ctx": " liệu tiếng Việt VI_CV_BaoCaoTaiChinh_Q1_2025 VI_BaoCaoTaiChinh_Q1_2025 VI_GiaiTrinhLienQuanDenBCTC_Q1_2025 Tài liệu tiếng Anh EN_CV_FinancialStatements_Q1_2025",
+   "page": "https://www.abs.vn/bao-cao-tai-chinh-quy-i-2025/"
+  },
+  {
+   "title": "EN_ExplanationsRelatingToFSs_Q1_2025",
+   "url": "https://www.abs.vn/wp-content/uploads/2025/04/EN_ExplanationsRelatingToFSs_Q1_2025.pdf",
+   "ctx": "iChinh_Q1_2025 VI_BaoCaoTaiChinh_Q1_2025 VI_GiaiTrinhLienQuanDenBCTC_Q1_2025 Tài liệu tiếng Anh EN_CV_FinancialStatements_Q1_2025 EN_FinancialStatements_Q1_2025",
+   "page": "https://www.abs.vn/bao-cao-tai-chinh-quy-i-2025/"
+  },
+  {
+   "title": "Báo cáo tài chính bán niên 2026 TV",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/08/Bao-cao-tai-chinh-ban-nien-2026-TV_compressed.pdf",
+   "ctx": ">.elementor-widget-divider{width:var(--container-widget-width,100%);--flex-grow:var(--container-widget-flex-grow)} ABS phát hành Báo cáo tài chính bán niên 2026",
+   "page": "https://www.abs.vn/bao-cao-tai-chinh-ban-nien-2026/"
+  },
+  {
+   "title": "Báo cáo tài chính bán niên 2026 TA",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/08/Bao-cao-tai-chinh-ban-nien-2026-TA.pdf",
+   "ctx": "r(--container-widget-width,100%);--flex-grow:var(--container-widget-flex-grow)} ABS phát hành Báo cáo tài chính bán niên 2026 Báo cáo tài chính bán niên 2026 TV",
+   "page": "https://www.abs.vn/bao-cao-tai-chinh-ban-nien-2026/"
+  },
+  {
+   "title": "CBTT BCTC & TL ATTC bán niên 2026",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/08/CBTT-BCTC-TL-ATTC-ban-nien-2026.pdf",
+   "ctx": "der\"> ABS phát hành Báo cáo tài chính bán niên 2026 Báo cáo tài chính bán niên 2026 TV Báo cáo tài chính bán niên 2026 TA",
+   "page": "https://www.abs.vn/bao-cao-tai-chinh-ban-nien-2026/"
+  },
+  {
+   "title": "Giai trinh KQKD bán niên 2026",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/08/Giai-trinh-KQKD-ban-nien-2026.pdf",
+   "ctx": ".default\"> ABS phát hành Báo cáo tài chính bán niên 2026 Báo cáo tài chính bán niên 2026 TV Báo cáo tài chính bán niên 2026 TA CBTT BCTC & TL ATTC bán niên 2026",
+   "page": "https://www.abs.vn/bao-cao-tai-chinh-ban-nien-2026/"
+  },
+  {
+   "title": "CBTT báo cáo tài chính bán niên 2025",
+   "url": "https://www.abs.vn/wp-content/uploads/2025/08/CBTT-bao-cao-tai-chinh-ban-nien-2025.pdf",
+   "ctx": "er>.elementor-widget-divider,.e-con>.elementor-widget-divider{width:var(--container-widget-width,100%);--flex-grow:var(--container-widget-flex-grow)} Tiếng Việt",
+   "page": "https://www.abs.vn/bao-cao-tai-chinh-chinh-ban-nien-nam-2025/"
+  },
+  {
+   "title": "Báo cáo tài chính bán niên đã soát xét 2025-TV",
+   "url": "https://www.abs.vn/wp-content/uploads/2025/08/Bao-cao-tai-chinh-ban-nien-da-soat-xet-2025-TV.pdf",
+   "ctx": "elementor-widget-divider{width:var(--container-widget-width,100%);--flex-grow:var(--container-widget-flex-grow)} Tiếng Việt CBTT báo cáo tài chính bán niên 2025",
+   "page": "https://www.abs.vn/bao-cao-tai-chinh-chinh-ban-nien-nam-2025/"
+  },
+  {
+   "title": "Giải trình biến động báo cáo tài chính bán niên 2025",
+   "url": "https://www.abs.vn/wp-content/uploads/2025/08/Giai-trinh-bien-dong-bao-cao-tai-chinh-ban-nien-2025.pdf",
+   "ctx": "Tiếng Việt CBTT báo cáo tài chính bán niên 2025 Báo cáo tài chính bán niên đã soát xét 2025-TV",
+   "page": "https://www.abs.vn/bao-cao-tai-chinh-chinh-ban-nien-nam-2025/"
+  },
+  {
+   "title": "Báo cáo tỷ lệ an toàn tài chính đã soát xét tại ngày 30.06.25-TV",
+   "url": "https://www.abs.vn/wp-content/uploads/2025/08/Bao-cao-ty-le-an-toan-tai-chinh-da-soat-xet-tai-ngay-30.06.25-TV.pdf",
+   "ctx": "nt.default\"> Tiếng Việt CBTT báo cáo tài chính bán niên 2025 Báo cáo tài chính bán niên đã soát xét 2025-TV Giải trình biến động báo cáo tài chính bán niên 2025",
+   "page": "https://www.abs.vn/bao-cao-tai-chinh-chinh-ban-nien-nam-2025/"
+  },
+  {
+   "title": "Báo cáo tài chính bán niên đã soát xét 2025-TA",
+   "url": "https://www.abs.vn/wp-content/uploads/2025/08/Bao-cao-tai-chinh-ban-nien-da-soat-xet-2025-TA.pdf",
+   "ctx": " trình biến động báo cáo tài chính bán niên 2025 Báo cáo tỷ lệ an toàn tài chính đã soát xét tại ngày 30.06.25-TV Tiếng Anh CBTT báo cáo tài chính bán niên 2025",
+   "page": "https://www.abs.vn/bao-cao-tai-chinh-chinh-ban-nien-nam-2025/"
+  },
+  {
+   "title": "Báo cáo tỷ lệ an toàn tài chính đã soát xét tại ngày 30.06.25-TA",
+   "url": "https://www.abs.vn/wp-content/uploads/2025/08/Bao-cao-ty-le-an-toan-tai-chinh-da-soat-xet-tai-ngay-30.06.25-TA.pdf",
+   "ctx": "5 Báo cáo tỷ lệ an toàn tài chính đã soát xét tại ngày 30.06.25-TV Tiếng Anh CBTT báo cáo tài chính bán niên 2025 Báo cáo tài chính bán niên đã soát xét 2025-TA",
+   "page": "https://www.abs.vn/bao-cao-tai-chinh-chinh-ban-nien-nam-2025/"
+  },
+  {
+   "title": "Biên bản họp ĐHĐCĐ thường niên 2026",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/03/Bien-ban-hop-DHDCD-thuong-nien-2026-1.pdf",
+   "ctx": "ng ty Cổ phần Chứng khoán An Bình công bố thông tin về việc miễn nhiệm và bầu bổ sung 04 thành viên Hội đồng quản trị theo Nghị quyết của ĐHĐCĐ thường niên 2026",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-viec-thay-doi-thanh-vien-hoi-dong-quan-tri-theo-nghi-quyet-dhdcd-2026/"
+  },
+  {
+   "title": "Nghị quyết ĐHĐCĐ thường niên 2026",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/03/Nghi-quyet-DHDCD-thuong-nien-2026-1.pdf",
+   "ctx": "ng bố thông tin về việc miễn nhiệm và bầu bổ sung 04 thành viên Hội đồng quản trị theo Nghị quyết của ĐHĐCĐ thường niên 2026 Biên bản họp ĐHĐCĐ thường niên 2026",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-viec-thay-doi-thanh-vien-hoi-dong-quan-tri-theo-nghi-quyet-dhdcd-2026/"
+  },
+  {
+   "title": "Thông báo thay đổi nhân sự",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/03/Thong-bao-thay-doi-nhan-su.pdf",
+   "ctx": " và bầu bổ sung 04 thành viên Hội đồng quản trị theo Nghị quyết của ĐHĐCĐ thường niên 2026 Biên bản họp ĐHĐCĐ thường niên 2026 Nghị quyết ĐHĐCĐ thường niên 2026",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-viec-thay-doi-thanh-vien-hoi-dong-quan-tri-theo-nghi-quyet-dhdcd-2026/"
+  },
+  {
+   "title": "Vie_CBTT SSC thay thế thành viên HĐQT",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/03/Vie_CBTT-SSC-thay-the-thanh-vien-HDQT.pdf",
+   "ctx": "ên Hội đồng quản trị theo Nghị quyết của ĐHĐCĐ thường niên 2026 Biên bản họp ĐHĐCĐ thường niên 2026 Nghị quyết ĐHĐCĐ thường niên 2026 Thông báo thay đổi nhân sự",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-viec-thay-doi-thanh-vien-hoi-dong-quan-tri-theo-nghi-quyet-dhdcd-2026/"
+  },
+  {
+   "title": "Bản CBTT Vũ Thị Hải Nga",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/03/Ban-CBTT-Vu-Thi-Hai-Nga.pdf",
+   "ctx": "ủa ĐHĐCĐ thường niên 2026 Biên bản họp ĐHĐCĐ thường niên 2026 Nghị quyết ĐHĐCĐ thường niên 2026 Thông báo thay đổi nhân sự Vie_CBTT SSC thay thế thành viên HĐQT",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-viec-thay-doi-thanh-vien-hoi-dong-quan-tri-theo-nghi-quyet-dhdcd-2026/"
+  },
+  {
+   "title": "Bản CBTT Vũ Khánh Linh",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/03/Ban-CBTT-Vu-Khanh-Linh.pdf",
+   "ctx": "6 Biên bản họp ĐHĐCĐ thường niên 2026 Nghị quyết ĐHĐCĐ thường niên 2026 Thông báo thay đổi nhân sự Vie_CBTT SSC thay thế thành viên HĐQT Bản CBTT Vũ Thị Hải Nga",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-viec-thay-doi-thanh-vien-hoi-dong-quan-tri-theo-nghi-quyet-dhdcd-2026/"
+  },
+  {
+   "title": "Bản CBTT Trần Việt Dũng",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/03/Ban-CBTT-Tran-Viet-Dung.pdf",
+   "ctx": "ường niên 2026 Nghị quyết ĐHĐCĐ thường niên 2026 Thông báo thay đổi nhân sự Vie_CBTT SSC thay thế thành viên HĐQT Bản CBTT Vũ Thị Hải Nga Bản CBTT Vũ Khánh Linh",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-viec-thay-doi-thanh-vien-hoi-dong-quan-tri-theo-nghi-quyet-dhdcd-2026/"
+  },
+  {
+   "title": "Bản CBTT NG Quang Đạt",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/03/Ban-CBTT-NG-Quang-Dat.pdf",
+   "ctx": "t ĐHĐCĐ thường niên 2026 Thông báo thay đổi nhân sự Vie_CBTT SSC thay thế thành viên HĐQT Bản CBTT Vũ Thị Hải Nga Bản CBTT Vũ Khánh Linh Bản CBTT Trần Việt Dũng",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-viec-thay-doi-thanh-vien-hoi-dong-quan-tri-theo-nghi-quyet-dhdcd-2026/"
+  },
+  {
+   "title": "02.03..206. TLĐHCĐ. Eng. Final",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/03/02.03.206.-TLDHCD.-Eng.-Final.pdf",
+   "ctx": ",100%);--flex-grow:var(--container-widget-flex-grow)} Công ty Cổ phần Chứng khoán An Bình công bố thông tin về Nghị quyết và Biên bản họp ĐHĐCĐ thường niên 2026",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-nghi-quyet-va-bien-ban-hop-dhdcd-thuong-nien-2026/"
+  },
+  {
+   "title": "4 ENG TTr sửa đổi Điều lệ ABS",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/03/4-ENG-TTr-sua-doi-Dieu-le-ABS.pdf",
+   "ctx": "ner-widget-flex-grow)} Công ty Cổ phần Chứng khoán An Bình công bố thông tin về Nghị quyết và Biên bản họp ĐHĐCĐ thường niên 2026 02.03..206. TLĐHCĐ. Eng. Final",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-nghi-quyet-va-bien-ban-hop-dhdcd-thuong-nien-2026/"
+  },
+  {
+   "title": "5 ENG TTr trích lập các quỹ",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/03/5-ENG-TTr-trich-lap-cac-quy-.pdf",
+   "ctx": " Cổ phần Chứng khoán An Bình công bố thông tin về Nghị quyết và Biên bản họp ĐHĐCĐ thường niên 2026 02.03..206. TLĐHCĐ. Eng. Final 4 ENG TTr sửa đổi Điều lệ ABS",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-nghi-quyet-va-bien-ban-hop-dhdcd-thuong-nien-2026/"
+  },
+  {
+   "title": "5 TTr trích lập các quỹ",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/03/5-TTr-trich-lap-cac-quy.pdf",
+   "ctx": " công bố thông tin về Nghị quyết và Biên bản họp ĐHĐCĐ thường niên 2026 02.03..206. TLĐHCĐ. Eng. Final 4 ENG TTr sửa đổi Điều lệ ABS 5 ENG TTr trích lập các quỹ",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-nghi-quyet-va-bien-ban-hop-dhdcd-thuong-nien-2026/"
+  },
+  {
+   "title": "6 BC thù lao của HĐQT, BKS",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/03/6-BC-thu-lao-cua-HDQT-BKS.pdf",
+   "ctx": "hị quyết và Biên bản họp ĐHĐCĐ thường niên 2026 02.03..206. TLĐHCĐ. Eng. Final 4 ENG TTr sửa đổi Điều lệ ABS 5 ENG TTr trích lập các quỹ 5 TTr trích lập các quỹ",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-nghi-quyet-va-bien-ban-hop-dhdcd-thuong-nien-2026/"
+  },
+  {
+   "title": "6 ENG BC thù lao của HĐQT, BKS",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/03/6-ENG-BC-thu-lao-cua-HDQT-BKS.pdf",
+   "ctx": "ĐCĐ thường niên 2026 02.03..206. TLĐHCĐ. Eng. Final 4 ENG TTr sửa đổi Điều lệ ABS 5 ENG TTr trích lập các quỹ 5 TTr trích lập các quỹ 6 BC thù lao của HĐQT, BKS",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-nghi-quyet-va-bien-ban-hop-dhdcd-thuong-nien-2026/"
+  },
+  {
+   "title": "7 ENG BC hoạt động 2025, KH 2026 của HĐQT",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/03/7-ENG-BC-hoat-dong-2025-KH-2026-cua-HDQT.pdf",
+   "ctx": ". TLĐHCĐ. Eng. Final 4 ENG TTr sửa đổi Điều lệ ABS 5 ENG TTr trích lập các quỹ 5 TTr trích lập các quỹ 6 BC thù lao của HĐQT, BKS 6 ENG BC thù lao của HĐQT, BKS",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-nghi-quyet-va-bien-ban-hop-dhdcd-thuong-nien-2026/"
+  },
+  {
+   "title": "8 TTr PA niêm yết ABW tại HOSE",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/03/8-TTr-PA-niem-yet-ABW-tai-HOSE.pdf",
+   "ctx": "u lệ ABS 5 ENG TTr trích lập các quỹ 5 TTr trích lập các quỹ 6 BC thù lao của HĐQT, BKS 6 ENG BC thù lao của HĐQT, BKS 7 ENG BC hoạt động 2025, KH 2026 của HĐQT",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-nghi-quyet-va-bien-ban-hop-dhdcd-thuong-nien-2026/"
+  },
+  {
+   "title": "8. ENG TTr PA niêm yết ABW tại HOSE",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/03/8.-ENG-TTr-PA-niem-yet-ABW-tai-HOSE.pdf",
+   "ctx": "c quỹ 5 TTr trích lập các quỹ 6 BC thù lao của HĐQT, BKS 6 ENG BC thù lao của HĐQT, BKS 7 ENG BC hoạt động 2025, KH 2026 của HĐQT 8 TTr PA niêm yết ABW tại HOSE",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-nghi-quyet-va-bien-ban-hop-dhdcd-thuong-nien-2026/"
+  },
+  {
+   "title": "9 ENG TTr chủ trương phát hành, đăng ký và NY trái phiếu",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/03/9-ENG-TTr-chu-truong-phat-hanh-dang-ky-va-NY-trai-phieu.pdf",
+   "ctx": "hù lao của HĐQT, BKS 6 ENG BC thù lao của HĐQT, BKS 7 ENG BC hoạt động 2025, KH 2026 của HĐQT 8 TTr PA niêm yết ABW tại HOSE 8. ENG TTr PA niêm yết ABW tại HOSE",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-nghi-quyet-va-bien-ban-hop-dhdcd-thuong-nien-2026/"
+  },
+  {
+   "title": "9 TTr chủ trương phát hành, đăng ký và NY trái phiếu",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/03/9-TTr-chu-truong-phat-hanh-dang-ky-va-NY-trai-phieu.pdf",
+   "ctx": " BC hoạt động 2025, KH 2026 của HĐQT 8 TTr PA niêm yết ABW tại HOSE 8. ENG TTr PA niêm yết ABW tại HOSE 9 ENG TTr chủ trương phát hành, đăng ký và NY trái phiếu",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-nghi-quyet-va-bien-ban-hop-dhdcd-thuong-nien-2026/"
+  },
+  {
+   "title": "12 BC hoạt động BKS",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/03/12-BC-hoat-dong-BKS.pdf",
+   "ctx": "t ABW tại HOSE 8. ENG TTr PA niêm yết ABW tại HOSE 9 ENG TTr chủ trương phát hành, đăng ký và NY trái phiếu 9 TTr chủ trương phát hành, đăng ký và NY trái phiếu",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-nghi-quyet-va-bien-ban-hop-dhdcd-thuong-nien-2026/"
+  },
+  {
+   "title": "13 KQ 2025 KH 2026",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/03/13-KQ-2025-KH-2026.pdf",
+   "ctx": "G TTr PA niêm yết ABW tại HOSE 9 ENG TTr chủ trương phát hành, đăng ký và NY trái phiếu 9 TTr chủ trương phát hành, đăng ký và NY trái phiếu 12 BC hoạt động BKS",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-nghi-quyet-va-bien-ban-hop-dhdcd-thuong-nien-2026/"
+  },
+  {
+   "title": "ANNUAL REPORT ON THE ACTIVITIES OF THE BOARD OF SUPERVISORS 2025",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/03/ANNUAL-REPORT-ON-THE-ACTIVITIES-OF-THE-BOARD-OF-SUPERVISORS-2025.pdf",
+   "ctx": "BW tại HOSE 9 ENG TTr chủ trương phát hành, đăng ký và NY trái phiếu 9 TTr chủ trương phát hành, đăng ký và NY trái phiếu 12 BC hoạt động BKS 13 KQ 2025 KH 2026",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-nghi-quyet-va-bien-ban-hop-dhdcd-thuong-nien-2026/"
+  },
+  {
+   "title": "BC HĐQT 1",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/03/BC-HDQT-1.pdf",
+   "ctx": "iếu 9 TTr chủ trương phát hành, đăng ký và NY trái phiếu 12 BC hoạt động BKS 13 KQ 2025 KH 2026 ANNUAL REPORT ON THE ACTIVITIES OF THE BOARD OF SUPERVISORS 2025",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-nghi-quyet-va-bien-ban-hop-dhdcd-thuong-nien-2026/"
+  },
+  {
+   "title": "Biên bản họp ĐHĐCĐ thường niên 2026",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/03/Bien-ban-hop-DHDCD-thuong-nien-2026.pdf",
+   "ctx": "chủ trương phát hành, đăng ký và NY trái phiếu 12 BC hoạt động BKS 13 KQ 2025 KH 2026 ANNUAL REPORT ON THE ACTIVITIES OF THE BOARD OF SUPERVISORS 2025 BC HĐQT 1",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-nghi-quyet-va-bien-ban-hop-dhdcd-thuong-nien-2026/"
+  },
+  {
+   "title": "ENG PA tăng vốn điều lệ",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/03/ENG-PA-tang-von-dieu-le.pdf",
+   "ctx": "trái phiếu 12 BC hoạt động BKS 13 KQ 2025 KH 2026 ANNUAL REPORT ON THE ACTIVITIES OF THE BOARD OF SUPERVISORS 2025 BC HĐQT 1 Biên bản họp ĐHĐCĐ thường niên 2026",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-nghi-quyet-va-bien-ban-hop-dhdcd-thuong-nien-2026/"
+  },
+  {
+   "title": "ENG TTr miễn nhiệm bổ nhiệm thành viên HĐQT",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/03/ENG-TTr-mien-nhiem-bo-nhiem-thanh-vien-HDQT.pdf",
+   "ctx": "ng BKS 13 KQ 2025 KH 2026 ANNUAL REPORT ON THE ACTIVITIES OF THE BOARD OF SUPERVISORS 2025 BC HĐQT 1 Biên bản họp ĐHĐCĐ thường niên 2026 ENG PA tăng vốn điều lệ",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-nghi-quyet-va-bien-ban-hop-dhdcd-thuong-nien-2026/"
+  },
+  {
+   "title": "ENG TTr UQ HĐQT lựa chọn đơn vị kiểm toán",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/03/ENG-TTr-UQ-HDQT-lua-chon-don-vi-kiem-toan.pdf",
+   "ctx": "HE ACTIVITIES OF THE BOARD OF SUPERVISORS 2025 BC HĐQT 1 Biên bản họp ĐHĐCĐ thường niên 2026 ENG PA tăng vốn điều lệ ENG TTr miễn nhiệm bổ nhiệm thành viên HĐQT",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-nghi-quyet-va-bien-ban-hop-dhdcd-thuong-nien-2026/"
+  },
+  {
+   "title": "Eng_CBTT BB và NQ ĐHĐCĐ2026",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/03/Eng_CBTT-BB-va-NQ-DHDCD2026.pdf",
+   "ctx": "2025 BC HĐQT 1 Biên bản họp ĐHĐCĐ thường niên 2026 ENG PA tăng vốn điều lệ ENG TTr miễn nhiệm bổ nhiệm thành viên HĐQT ENG TTr UQ HĐQT lựa chọn đơn vị kiểm toán",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-nghi-quyet-va-bien-ban-hop-dhdcd-thuong-nien-2026/"
+  },
+  {
+   "title": "GMS 2026 Minutes",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/03/GMS-2026-Minutes.pdf",
+   "ctx": "ĐHĐCĐ thường niên 2026 ENG PA tăng vốn điều lệ ENG TTr miễn nhiệm bổ nhiệm thành viên HĐQT ENG TTr UQ HĐQT lựa chọn đơn vị kiểm toán Eng_CBTT BB và NQ ĐHĐCĐ2026",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-nghi-quyet-va-bien-ban-hop-dhdcd-thuong-nien-2026/"
+  },
+  {
+   "title": "GMS 2026 Resolution",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/03/GMS-2026-Resolution.pdf",
+   "ctx": " 2026 ENG PA tăng vốn điều lệ ENG TTr miễn nhiệm bổ nhiệm thành viên HĐQT ENG TTr UQ HĐQT lựa chọn đơn vị kiểm toán Eng_CBTT BB và NQ ĐHĐCĐ2026 GMS 2026 Minutes",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-nghi-quyet-va-bien-ban-hop-dhdcd-thuong-nien-2026/"
+  },
+  {
+   "title": "Nghị quyết ĐHĐCĐ thường niên 2026",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/03/Nghi-quyet-DHDCD-thuong-nien-2026.pdf",
+   "ctx": "n điều lệ ENG TTr miễn nhiệm bổ nhiệm thành viên HĐQT ENG TTr UQ HĐQT lựa chọn đơn vị kiểm toán Eng_CBTT BB và NQ ĐHĐCĐ2026 GMS 2026 Minutes GMS 2026 Resolution",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-nghi-quyet-va-bien-ban-hop-dhdcd-thuong-nien-2026/"
+  },
+  {
+   "title": "PA tăng vốn điều lệ",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/03/PA-tang-von-dieu-le.pdf",
+   "ctx": "iệm thành viên HĐQT ENG TTr UQ HĐQT lựa chọn đơn vị kiểm toán Eng_CBTT BB và NQ ĐHĐCĐ2026 GMS 2026 Minutes GMS 2026 Resolution Nghị quyết ĐHĐCĐ thường niên 2026",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-nghi-quyet-va-bien-ban-hop-dhdcd-thuong-nien-2026/"
+  },
+  {
+   "title": "TTr miễn nhiệm và bổ nhiệm thành viên HĐQT 1",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/03/TTr-mien-nhiem-va-bo-nhiem-thanh-vien-HDQT-1.pdf",
+   "ctx": "ENG TTr UQ HĐQT lựa chọn đơn vị kiểm toán Eng_CBTT BB và NQ ĐHĐCĐ2026 GMS 2026 Minutes GMS 2026 Resolution Nghị quyết ĐHĐCĐ thường niên 2026 PA tăng vốn điều lệ",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-nghi-quyet-va-bien-ban-hop-dhdcd-thuong-nien-2026/"
+  },
+  {
+   "title": "TTr sửa đổi Điều lệ 1",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/03/TTr-sua-doi-Dieu-le-1.pdf",
+   "ctx": "_CBTT BB và NQ ĐHĐCĐ2026 GMS 2026 Minutes GMS 2026 Resolution Nghị quyết ĐHĐCĐ thường niên 2026 PA tăng vốn điều lệ TTr miễn nhiệm và bổ nhiệm thành viên HĐQT 1",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-nghi-quyet-va-bien-ban-hop-dhdcd-thuong-nien-2026/"
+  },
+  {
+   "title": "TTr UQ HĐQT lựa chọn đơn vị kiểm toán",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/03/TTr-UQ-HDQT-lua-chon-don-vi-kiem-toan.pdf",
+   "ctx": "f\">GMS 2026 Minutes GMS 2026 Resolution Nghị quyết ĐHĐCĐ thường niên 2026 PA tăng vốn điều lệ TTr miễn nhiệm và bổ nhiệm thành viên HĐQT 1 TTr sửa đổi Điều lệ 1",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-nghi-quyet-va-bien-ban-hop-dhdcd-thuong-nien-2026/"
+  },
+  {
+   "title": "Vie_ CBTT BB và NQ ĐHĐCĐ 2026",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/03/Vie_-CBTT-BB-va-NQ-DHDCD-2026.pdf",
+   "ctx": "n Nghị quyết ĐHĐCĐ thường niên 2026 PA tăng vốn điều lệ TTr miễn nhiệm và bổ nhiệm thành viên HĐQT 1 TTr sửa đổi Điều lệ 1 TTr UQ HĐQT lựa chọn đơn vị kiểm toán",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-nghi-quyet-va-bien-ban-hop-dhdcd-thuong-nien-2026/"
+  },
+  {
+   "title": "Giấy ủy quyền dự họp",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/02/Giay-uy-quyen-du-hop.pdf",
+   "ctx": "hoán An Bình công bố thông tin về thời gian, địa điểm và tài liệu họp ĐHĐCĐ thường niên 2026. Chi tiết xem tại các tài liệu đính kèm Vie_CBTT tài liệu họp ĐHĐCĐ",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-thoi-gian-dia-diem-va-tai-lieu-hop-dhdcd-thuong-nien-2026/"
+  },
+  {
+   "title": "Eng_CBTT tài liệu họp ĐHĐCĐ",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/02/Eng_CBTT-tai-lieu-hop-DHDCD.pdf",
+   "ctx": "thông tin về thời gian, địa điểm và tài liệu họp ĐHĐCĐ thường niên 2026. Chi tiết xem tại các tài liệu đính kèm Vie_CBTT tài liệu họp ĐHĐCĐ Giấy ủy quyền dự họp",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-thoi-gian-dia-diem-va-tai-lieu-hop-dhdcd-thuong-nien-2026/"
+  },
+  {
+   "title": "Đăng ký dự họp",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/02/Dang-ky-du-hop.pdf",
+   "ctx": "điểm và tài liệu họp ĐHĐCĐ thường niên 2026. Chi tiết xem tại các tài liệu đính kèm Vie_CBTT tài liệu họp ĐHĐCĐ Giấy ủy quyền dự họp Eng_CBTT tài liệu họp ĐHĐCĐ",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-thoi-gian-dia-diem-va-tai-lieu-hop-dhdcd-thuong-nien-2026/"
+  },
+  {
+   "title": "12. Tờ trình miễn nhiệm và bầu thay thế thành viên HĐQT",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/02/12.-To-trinh-mien-nhiem-va-bau-thay-the-thanh-vien-HDQT.pdf",
+   "ctx": "ờng niên 2026. Chi tiết xem tại các tài liệu đính kèm Vie_CBTT tài liệu họp ĐHĐCĐ Giấy ủy quyền dự họp Eng_CBTT tài liệu họp ĐHĐCĐ Đăng ký dự họp Đăng ký dự họp",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-thoi-gian-dia-diem-va-tai-lieu-hop-dhdcd-thuong-nien-2026/"
+  },
+  {
+   "title": "11. Tờ trình sửa đổi điều lệ công ty",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/02/11.-To-trinh-sua-doi-dieu-le-cong-ty.pdf",
+   "ctx": "e_CBTT tài liệu họp ĐHĐCĐ Giấy ủy quyền dự họp Eng_CBTT tài liệu họp ĐHĐCĐ Đăng ký dự họp Đăng ký dự họp 12. Tờ trình miễn nhiệm và bầu thay thế thành viên HĐQT",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-thoi-gian-dia-diem-va-tai-lieu-hop-dhdcd-thuong-nien-2026/"
+  },
+  {
+   "title": "9. Tờ trình trích lập các quỹ và phân phối lợi nhuận sau thuế",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/02/9.-To-trinh-trich-lap-cac-quy-va-phan-phoi-loi-nhuan-sau-thue.pdf",
+   "ctx": "ền dự họp Eng_CBTT tài liệu họp ĐHĐCĐ Đăng ký dự họp Đăng ký dự họp 12. Tờ trình miễn nhiệm và bầu thay thế thành viên HĐQT 11. Tờ trình sửa đổi điều lệ công ty",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-thoi-gian-dia-diem-va-tai-lieu-hop-dhdcd-thuong-nien-2026/"
+  },
+  {
+   "title": "8. Báo cáo hoạt động của BKS",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/02/8.-Bao-cao-hoat-dong-cua-BKS.pdf",
+   "ctx": "ự họp 12. Tờ trình miễn nhiệm và bầu thay thế thành viên HĐQT 11. Tờ trình sửa đổi điều lệ công ty 9. Tờ trình trích lập các quỹ và phân phối lợi nhuận sau thuế",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-thoi-gian-dia-diem-va-tai-lieu-hop-dhdcd-thuong-nien-2026/"
+  },
+  {
+   "title": "7. Báo cáo thù lao của HĐQT, BKS",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/02/7.-Bao-cao-thu-lao-cua-HDQT-BKS.pdf",
+   "ctx": " và bầu thay thế thành viên HĐQT 11. Tờ trình sửa đổi điều lệ công ty 9. Tờ trình trích lập các quỹ và phân phối lợi nhuận sau thuế 8. Báo cáo hoạt động của BKS",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-thoi-gian-dia-diem-va-tai-lieu-hop-dhdcd-thuong-nien-2026/"
+  },
+  {
+   "title": "6. Báo cáo tình hình hoạt động và phương hướng hoạt động của HĐQT",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/02/6.-Bao-cao-tinh-hinh-hoat-dong-va-phuong-huong-hoat-dong-cua-HDQT.pdf",
+   "ctx": "11. Tờ trình sửa đổi điều lệ công ty 9. Tờ trình trích lập các quỹ và phân phối lợi nhuận sau thuế 8. Báo cáo hoạt động của BKS 7. Báo cáo thù lao của HĐQT, BKS",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-thoi-gian-dia-diem-va-tai-lieu-hop-dhdcd-thuong-nien-2026/"
+  },
+  {
+   "title": "1. Báo cáo tài chính năm 2026 đã kiểm toán",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/02/1.-Bao-cao-tai-chinh-nam-2026-da-kiem-toan.pdf",
+   "ctx": "4. Tờ trình chủ trương phát hành, đăng ký và niêm yết trái phiếu chào bán ra công chúng 3. Tờ trình phương án tăng vốn điều lệ 2. Kết quả và kế hoạch kinh doanh",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-thoi-gian-dia-diem-va-tai-lieu-hop-dhdcd-thuong-nien-2026/"
+  },
+  {
+   "title": "0. Thông báo mời họp ĐHĐCĐ thường niên 2026",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/02/0.-Thong-bao-moi-hop-DHDCD-thuong-nien-2026.pdf",
+   "ctx": "à niêm yết trái phiếu chào bán ra công chúng 3. Tờ trình phương án tăng vốn điều lệ 2. Kết quả và kế hoạch kinh doanh 1. Báo cáo tài chính năm 2026 đã kiểm toán",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-thoi-gian-dia-diem-va-tai-lieu-hop-dhdcd-thuong-nien-2026/"
+  },
+  {
+   "title": "2. Business performance and plan",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/02/2.-Business-performance-and-plan.pdf",
+   "ctx": " 3. Tờ trình phương án tăng vốn điều lệ 2. Kết quả và kế hoạch kinh doanh 1. Báo cáo tài chính năm 2026 đã kiểm toán 0. Thông báo mời họp ĐHĐCĐ thường niên 2026",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-thoi-gian-dia-diem-va-tai-lieu-hop-dhdcd-thuong-nien-2026/"
+  },
+  {
+   "title": "2. Kết quả và kế hoạch kinh doanh",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/02/2.-Ket-qua-va-ke-hoach-kinh-doanh-1.pdf",
+   "ctx": "iều lệ 2. Kết quả và kế hoạch kinh doanh 1. Báo cáo tài chính năm 2026 đã kiểm toán 0. Thông báo mời họp ĐHĐCĐ thường niên 2026 2. Business performance and plan",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-thoi-gian-dia-diem-va-tai-lieu-hop-dhdcd-thuong-nien-2026/"
+  },
+  {
+   "title": "3. Plan for charter capital increase",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/02/3.-Plan-for-charter-capital-increase-1.pdf",
+   "ctx": " doanh 1. Báo cáo tài chính năm 2026 đã kiểm toán 0. Thông báo mời họp ĐHĐCĐ thường niên 2026 2. Business performance and plan 2. Kết quả và kế hoạch kinh doanh",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-thoi-gian-dia-diem-va-tai-lieu-hop-dhdcd-thuong-nien-2026/"
+  },
+  {
+   "title": "3. Tờ trình Phương án tăng vốn điều lệ",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/02/3.-To-trinh-Phuong-an-tang-von-dieu-le.pdf",
+   "ctx": "đã kiểm toán 0. Thông báo mời họp ĐHĐCĐ thường niên 2026 2. Business performance and plan 2. Kết quả và kế hoạch kinh doanh 3. Plan for charter capital increase",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-thoi-gian-dia-diem-va-tai-lieu-hop-dhdcd-thuong-nien-2026/"
+  },
+  {
+   "title": "Dự thảo Nghị quyết ĐHĐCĐ 2026",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/02/Du-thao-Nghi-quyet-DHDCD-2026.pdf",
+   "ctx": " quả và kế hoạch kinh doanh 3. Plan for charter capital increase 3. Tờ trình Phương án tăng vốn điều lệ 8. Report of Supervisory Board Draft GMS 2026 Resolution",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-thoi-gian-dia-diem-va-tai-lieu-hop-dhdcd-thuong-nien-2026/"
+  },
+  {
+   "title": "Phiếu biểu quyết",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/02/Phieu-bieu-quyet.doc",
+   "ctx": " Plan for charter capital increase 3. Tờ trình Phương án tăng vốn điều lệ 8. Report of Supervisory Board Draft GMS 2026 Resolution Dự thảo Nghị quyết ĐHĐCĐ 2026",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-thoi-gian-dia-diem-va-tai-lieu-hop-dhdcd-thuong-nien-2026/"
+  },
+  {
+   "title": "Phiếu bầu cử thành viên HĐQT",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/02/Phieu-bau-cu-thanh-vien-HDQT.doc",
+   "ctx": " capital increase 3. Tờ trình Phương án tăng vốn điều lệ 8. Report of Supervisory Board Draft GMS 2026 Resolution Dự thảo Nghị quyết ĐHĐCĐ 2026 Phiếu biểu quyết",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-thoi-gian-dia-diem-va-tai-lieu-hop-dhdcd-thuong-nien-2026/"
+  },
+  {
+   "title": "12. DS ứng viên thành viên HĐQT",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/02/12.-DS-ung-vien-thanh-vien-HDQT-1.pdf",
+   "ctx": " Phương án tăng vốn điều lệ 8. Report of Supervisory Board Draft GMS 2026 Resolution Dự thảo Nghị quyết ĐHĐCĐ 2026 Phiếu biểu quyết Phiếu bầu cử thành viên HĐQT",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-thoi-gian-dia-diem-va-tai-lieu-hop-dhdcd-thuong-nien-2026/"
+  },
+  {
+   "title": "VI_BienBanHopDaiHoiDongCoDongThuongNien_2025",
+   "url": "https://www.abs.vn/wp-content/uploads/2025/04/VI_BienBanHopDaiHoiDongCoDongThuongNien_2025.pdf",
+   "ctx": "ntainer-widget-width,100%);--flex-grow:var(--container-widget-flex-grow)} Công bố thông tin về Nghị quyết và Biên bản họp ĐHĐCĐ thường niên 2025 CBTT Tiếng Việt",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-nghi-quyet-va-bien-ban-hop-dhdcd-thuong-nien-2025/"
+  },
+  {
+   "title": "VI_CV_NghiQuyet_BienBanHop_DHDCD_2025",
+   "url": "https://www.abs.vn/wp-content/uploads/2025/04/VI_CV_NghiQuyet_BienBanHop_DHDCD_2025.pdf",
+   "ctx": "iner-widget-flex-grow)} Công bố thông tin về Nghị quyết và Biên bản họp ĐHĐCĐ thường niên 2025 CBTT Tiếng Việt VI_BienBanHopDaiHoiDongCoDongThuongNien_2025",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-nghi-quyet-va-bien-ban-hop-dhdcd-thuong-nien-2025/"
+  },
+  {
+   "title": "VI_NghiQuyetDaiHoiDongCoDongThuongNien_2025",
+   "url": "https://www.abs.vn/wp-content/uploads/2025/04/VI_NghiQuyetDaiHoiDongCoDongThuongNien_2025.pdf",
+   "ctx": "hông tin về Nghị quyết và Biên bản họp ĐHĐCĐ thường niên 2025 CBTT Tiếng Việt VI_BienBanHopDaiHoiDongCoDongThuongNien_2025 VI_CV_NghiQuyet_BienBanHop_DHDCD_2025",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-nghi-quyet-va-bien-ban-hop-dhdcd-thuong-nien-2025/"
+  },
+  {
+   "title": "EN_AnnualGeneralMeetingMinutes_2025",
+   "url": "https://www.abs.vn/wp-content/uploads/2025/04/EN_AnnualGeneralMeetingMinutes_2025.pdf",
+   "ctx": "25 CBTT Tiếng Việt VI_BienBanHopDaiHoiDongCoDongThuongNien_2025 VI_CV_NghiQuyet_BienBanHop_DHDCD_2025 VI_NghiQuyetDaiHoiDongCoDongThuongNien_2025 CBTT Tiếng Anh",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-nghi-quyet-va-bien-ban-hop-dhdcd-thuong-nien-2025/"
+  },
+  {
+   "title": "EN_AnnualGeneralMeetingResolutions_2025",
+   "url": "https://www.abs.vn/wp-content/uploads/2025/04/EN_AnnualGeneralMeetingResolutions_2025.pdf",
+   "ctx": "oiDongCoDongThuongNien_2025 VI_CV_NghiQuyet_BienBanHop_DHDCD_2025 VI_NghiQuyetDaiHoiDongCoDongThuongNien_2025 CBTT Tiếng Anh EN_AnnualGeneralMeetingMinutes_2025",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-nghi-quyet-va-bien-ban-hop-dhdcd-thuong-nien-2025/"
+  },
+  {
+   "title": "EN_CV_AnnualMeetingMinutes_AnnualMeetingResolution_2025",
+   "url": "https://www.abs.vn/wp-content/uploads/2025/04/EN_CV_AnnualMeetingMinutes_AnnualMeetingResolution_2025.pdf",
+   "ctx": "yet_BienBanHop_DHDCD_2025 VI_NghiQuyetDaiHoiDongCoDongThuongNien_2025 CBTT Tiếng Anh EN_AnnualGeneralMeetingMinutes_2025 EN_AnnualGeneralMeetingResolutions_2025",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-nghi-quyet-va-bien-ban-hop-dhdcd-thuong-nien-2025/"
+  },
+  {
+   "title": "Chương trình nghị sự",
+   "url": "https://www.abs.vn/wp-content/uploads/2025/03/Chuong-trinh-nghi-su.docx",
+   "ctx": "n Hội đồng quản trị Các nội dung khác (nếu có) phát sinh thuộc thẩm quyền và theo quyết định của Đại hội đồng cổ đông Tài liệu họp Đại Hội Đồng Cổ Đông bao gồm:",
+   "page": "https://www.abs.vn/cbtt-chuong-trinh-va-tai-lieu-hop-dai-hoi-co-dong-thuong-nien-nam-2025/"
+  },
+  {
+   "title": "TB mời họp Đại hội đồng Cổ đông 2025 -1",
+   "url": "https://www.abs.vn/wp-content/uploads/2025/03/TB-moi-hop-Dai-hoi-dong-Co-dong-2025-1.pdf",
+   "ctx": "ác nội dung khác (nếu có) phát sinh thuộc thẩm quyền và theo quyết định của Đại hội đồng cổ đông Tài liệu họp Đại Hội Đồng Cổ Đông bao gồm: Chương trình nghị sự",
+   "page": "https://www.abs.vn/cbtt-chuong-trinh-va-tai-lieu-hop-dai-hoi-co-dong-thuong-nien-nam-2025/"
+  },
+  {
+   "title": "Notice on convention",
+   "url": "https://www.abs.vn/wp-content/uploads/2025/03/B1.-Notice-on-convention-1.docx",
+   "ctx": "thẩm quyền và theo quyết định của Đại hội đồng cổ đông Tài liệu họp Đại Hội Đồng Cổ Đông bao gồm: Chương trình nghị sự TB mời họp Đại hội đồng Cổ đông 2025 -1 /",
+   "page": "https://www.abs.vn/cbtt-chuong-trinh-va-tai-lieu-hop-dai-hoi-co-dong-thuong-nien-nam-2025/"
+  },
+  {
+   "title": "Báo cáo kết quả kinh doanh và Báo cáo tài chính năm 2024",
+   "url": "https://www.abs.vn/wp-content/uploads/2025/03/BCTC-kiem-toan-nam-2024.pdf",
+   "ctx": "oi-dong-Co-dong-2025-3.pdf\">UQ tham dự Đại hội đồng Cổ đông 2025 – 3 / Letter of authorization Phiếu đề cử / Nomination sheet Phiếu bầu cử_HĐQT Phiếu bầu cử_BKS",
+   "page": "https://www.abs.vn/cbtt-chuong-trinh-va-tai-lieu-hop-dai-hoi-co-dong-thuong-nien-nam-2025/"
+  },
+  {
+   "title": "Kế hoạch kinh doanh năm 2025",
+   "url": "https://www.abs.vn/wp-content/uploads/2025/03/Bao-cao-DHCD-Ke-hoach-KD-2025-final2-chiHa.pdf",
+   "ctx": "heet Phiếu bầu cử_HĐQT Phiếu bầu cử_BKS Báo cáo kết quả kinh doanh và Báo cáo tài chính năm 2024 / Report on business results 2024 and Financial Statements 2024",
+   "page": "https://www.abs.vn/cbtt-chuong-trinh-va-tai-lieu-hop-dai-hoi-co-dong-thuong-nien-nam-2025/"
+  },
+  {
+   "title": "Business plan for 2025",
+   "url": "https://www.abs.vn/wp-content/uploads/2025/03/EN_AnnualGeneralMeetingDocuments_2025_P9.pdf",
+   "ctx": "u cử_BKS Báo cáo kết quả kinh doanh và Báo cáo tài chính năm 2024 / Report on business results 2024 and Financial Statements 2024 Kế hoạch kinh doanh năm 2025 /",
+   "page": "https://www.abs.vn/cbtt-chuong-trinh-va-tai-lieu-hop-dai-hoi-co-dong-thuong-nien-nam-2025/"
+  },
+  {
+   "title": "Báo cáo về hoạt động năm 2024 và phương hướng năm 2025 của HĐQT",
+   "url": "https://www.abs.vn/wp-content/uploads/2025/03/BC-HDQT-1.pdf",
+   "ctx": "ả kinh doanh và Báo cáo tài chính năm 2024 / Report on business results 2024 and Financial Statements 2024 Kế hoạch kinh doanh năm 2025 / Business plan for 2025",
+   "page": "https://www.abs.vn/cbtt-chuong-trinh-va-tai-lieu-hop-dai-hoi-co-dong-thuong-nien-nam-2025/"
+  },
+  {
+   "title": "Report of the Board of Directors (BOD) on its operation in 2024 and BOD’s orientation in 2025",
+   "url": "https://www.abs.vn/wp-content/uploads/2025/03/Report-on-operation-of-BOD.pdf",
+   "ctx": "ults 2024 and Financial Statements 2024 Kế hoạch kinh doanh năm 2025 / Business plan for 2025 Báo cáo về hoạt động năm 2024 và phương hướng năm 2025 của HĐQT /",
+   "page": "https://www.abs.vn/cbtt-chuong-trinh-va-tai-lieu-hop-dai-hoi-co-dong-thuong-nien-nam-2025/"
+  },
+  {
+   "title": "Tờ trình về việc trích lập các quỹ và phân phối lợi nhuận sau thuế năm 2024",
+   "url": "https://www.abs.vn/wp-content/uploads/2025/03/To-trinh-vv-trich-lap-cac-quy.pdf",
+   "ctx": "hoạt động năm 2024 và Kế hoạch năm 2025 của Ban Kiểm soát / Report of the Supervisory Board on its operation in 2024 and Supervisory Board’s orientation in 2025",
+   "page": "https://www.abs.vn/cbtt-chuong-trinh-va-tai-lieu-hop-dai-hoi-co-dong-thuong-nien-nam-2025/"
+  },
+  {
+   "title": "Report on the allocation of funds and profit distribution from 2024 profit after tax",
+   "url": "https://www.abs.vn/wp-content/uploads/2025/03/EN_AnnualGeneralMeetingDocuments_2025_P7.pdf",
+   "ctx": "rvisory Board on its operation in 2024 and Supervisory Board’s orientation in 2025 Tờ trình về việc trích lập các quỹ và phân phối lợi nhuận sau thuế năm 2024 /",
+   "page": "https://www.abs.vn/cbtt-chuong-trinh-va-tai-lieu-hop-dai-hoi-co-dong-thuong-nien-nam-2025/"
+  },
+  {
+   "title": "Thông qua việc niêm yết trái phiếu chào bán ra công chúng",
+   "url": "https://www.abs.vn/wp-content/uploads/2025/03/VI_TaiLieuHopDaiHoiDongCoDongThuongNien_2025_P10.pdf",
+   "ctx": " trình về việc trích lập các quỹ và phân phối lợi nhuận sau thuế năm 2024 / Report on the allocation of funds and profit distribution from 2024 profit after tax",
+   "page": "https://www.abs.vn/cbtt-chuong-trinh-va-tai-lieu-hop-dai-hoi-co-dong-thuong-nien-nam-2025/"
+  },
+  {
+   "title": "Dự thảo Nghị quyết ĐHĐCĐ 2025",
+   "url": "https://www.abs.vn/wp-content/uploads/2025/03/Du-thao-NQ_DHDCD-2025-final.pdf",
+   "ctx": "ffered bonds Miễn nhiệm và bầu thay thế thành viên Hội đồng quản trị / Approval of the resignation and election of replacement members of the Board of Directors",
+   "page": "https://www.abs.vn/cbtt-chuong-trinh-va-tai-lieu-hop-dai-hoi-co-dong-thuong-nien-nam-2025/"
+  },
+  {
+   "title": "Draft Resolution final",
+   "url": "https://www.abs.vn/wp-content/uploads/2025/03/Draft-Resolution-final.pdf",
+   "ctx": "hay thế thành viên Hội đồng quản trị / Approval of the resignation and election of replacement members of the Board of Directors Dự thảo Nghị quyết ĐHĐCĐ 2025 /",
+   "page": "https://www.abs.vn/cbtt-chuong-trinh-va-tai-lieu-hop-dai-hoi-co-dong-thuong-nien-nam-2025/"
+  },
+  {
+   "title": "CBTT triệu tập họp ĐHĐCĐ2025",
+   "url": "https://www.abs.vn/wp-content/uploads/2025/02/CBTT-trieu-tap-hop-DHDCD2025.pdf",
+   "ctx": "ập cuộc họp Đại hội đồng cổ đông (ĐHĐCĐ) thường niên năm 2025 và ngày đăng ký cuối cùng để thực hiện quyền tham dự ĐHĐCĐ thường niên năm 2025 là ngày 25/03/2025",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-nghi-quyet-hdqt-thong-qua-viec-trieu-tap-dhdcd-thuong-nien-nam-2025/"
+  },
+  {
+   "title": "NQ triệu tập cuộc họp ĐHĐCĐ 2025",
+   "url": "https://www.abs.vn/wp-content/uploads/2025/02/NQ-trieu-tap-cuoc-hop-DHDCD-2025.pdf",
+   "ctx": "ông (ĐHĐCĐ) thường niên năm 2025 và ngày đăng ký cuối cùng để thực hiện quyền tham dự ĐHĐCĐ thường niên năm 2025 là ngày 25/03/2025 CBTT triệu tập họp ĐHĐCĐ2025",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-nghi-quyet-hdqt-thong-qua-viec-trieu-tap-dhdcd-thuong-nien-nam-2025/"
+  },
+  {
+   "title": "Eng_CBTT Nghị quyết HĐQT triển khai PA và thông qua hồ sơ chào bán cổ phiếu riêng lẻ",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/04/Eng_CBTT-Nghi-quyet-HDQT-trien-khai-PA-va-thong-qua-ho-so-chao-ban-co-phieu-rieng-le.pdf",
+   "ctx": "ổ phần Chứng khoán An Bình công bố thông tin Nghị quyết của HĐQT triển khai Phương án chào bán cổ phiếu riêng lẻ và Nghị quyết của HĐQT thông qua hồ sơ chào bán",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-nghi-quyet-cua-hdqt-trien-khai-phuong-an-chao-ban-co-phieu-rieng-le-va-nghi-quyet-cua-hdqt-thong-qua-ho-so-chao-ban/"
+  },
+  {
+   "title": "Eng_Danh sách nhà đầu tư",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/04/Eng_Danh-sach-nha-dau-tu.pdf",
+   "ctx": " chào bán cổ phiếu riêng lẻ và Nghị quyết của HĐQT thông qua hồ sơ chào bán Eng_CBTT Nghị quyết HĐQT triển khai PA và thông qua hồ sơ chào bán cổ phiếu riêng lẻ",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-nghi-quyet-cua-hdqt-trien-khai-phuong-an-chao-ban-co-phieu-rieng-le-va-nghi-quyet-cua-hdqt-thong-qua-ho-so-chao-ban/"
+  },
+  {
+   "title": "Eng_Nghị quyết HĐQT thông qua hồ sơ chào bán",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/04/Eng_Nghi-quyet-HDQT-thong-qua-ho-so-chao-ban.pdf",
+   "ctx": "lẻ và Nghị quyết của HĐQT thông qua hồ sơ chào bán Eng_CBTT Nghị quyết HĐQT triển khai PA và thông qua hồ sơ chào bán cổ phiếu riêng lẻ Eng_Danh sách nhà đầu tư",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-nghi-quyet-cua-hdqt-trien-khai-phuong-an-chao-ban-co-phieu-rieng-le-va-nghi-quyet-cua-hdqt-thong-qua-ho-so-chao-ban/"
+  },
+  {
+   "title": "Eng_NQ triển khai PA chào bán cổ phiếu riêng lẻ",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/04/Eng_NQ-trien-khai-PA-chao-ban-co-phieu-rieng-le.pdf",
+   "ctx": "o bán Eng_CBTT Nghị quyết HĐQT triển khai PA và thông qua hồ sơ chào bán cổ phiếu riêng lẻ Eng_Danh sách nhà đầu tư Eng_Nghị quyết HĐQT thông qua hồ sơ chào bán",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-nghi-quyet-cua-hdqt-trien-khai-phuong-an-chao-ban-co-phieu-rieng-le-va-nghi-quyet-cua-hdqt-thong-qua-ho-so-chao-ban/"
+  },
+  {
+   "title": "Vie_NQ triển khai PA chào bán cổ phiếu riêng lẻ",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/04/Vie_NQ-trien-khai-PA-chao-ban-co-phieu-rieng-le.pdf",
+   "ctx": "thông qua hồ sơ chào bán cổ phiếu riêng lẻ Eng_Danh sách nhà đầu tư Eng_Nghị quyết HĐQT thông qua hồ sơ chào bán Eng_NQ triển khai PA chào bán cổ phiếu riêng lẻ",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-nghi-quyet-cua-hdqt-trien-khai-phuong-an-chao-ban-co-phieu-rieng-le-va-nghi-quyet-cua-hdqt-thong-qua-ho-so-chao-ban/"
+  },
+  {
+   "title": "Vie_Nghị quyết HĐQT thông qua hồ sơ chào bán",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/04/Vie_Nghi-quyet-HDQT-thong-qua-ho-so-chao-ban.pdf",
+   "ctx": "anh sách nhà đầu tư Eng_Nghị quyết HĐQT thông qua hồ sơ chào bán Eng_NQ triển khai PA chào bán cổ phiếu riêng lẻ Vie_NQ triển khai PA chào bán cổ phiếu riêng lẻ",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-nghi-quyet-cua-hdqt-trien-khai-phuong-an-chao-ban-co-phieu-rieng-le-va-nghi-quyet-cua-hdqt-thong-qua-ho-so-chao-ban/"
+  },
+  {
+   "title": "Vie_Danh sách nhà đầu tư",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/04/Vie_Danh-sach-nha-dau-tu.pdf",
+   "ctx": " qua hồ sơ chào bán Eng_NQ triển khai PA chào bán cổ phiếu riêng lẻ Vie_NQ triển khai PA chào bán cổ phiếu riêng lẻ Vie_Nghị quyết HĐQT thông qua hồ sơ chào bán",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-nghi-quyet-cua-hdqt-trien-khai-phuong-an-chao-ban-co-phieu-rieng-le-va-nghi-quyet-cua-hdqt-thong-qua-ho-so-chao-ban/"
+  },
+  {
+   "title": "Vie_CBTT Nghị quyết HĐQT triển khai PA và thông qua hồ sơ chào bán cổ phiếu riêng lẻ",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/04/Vie_CBTT-Nghi-quyet-HDQT-trien-khai-PA-va-thong-qua-ho-so-chao-ban-co-phieu-rieng-le.pdf",
+   "ctx": "Q triển khai PA chào bán cổ phiếu riêng lẻ Vie_NQ triển khai PA chào bán cổ phiếu riêng lẻ Vie_Nghị quyết HĐQT thông qua hồ sơ chào bán Vie_Danh sách nhà đầu tư",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-nghi-quyet-cua-hdqt-trien-khai-phuong-an-chao-ban-co-phieu-rieng-le-va-nghi-quyet-cua-hdqt-thong-qua-ho-so-chao-ban/"
+  },
+  {
+   "title": "Eng_CBTT Nghị quyết HĐQT bầu Chủ tịch HĐQT",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/03/Eng_CBTT-Nghi-quyet-HDQT-bau-Chu-tich-HDQT.pdf",
+   "ctx": "%);--flex-grow:var(--container-widget-flex-grow)} Công ty Cổ phần Chứng khoán An Bình công bố thông tin Nghị quyết của HĐQT bầu Chủ tịch HĐQT từ ngày 18/03/2026",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-nghi-quyet-cua-hdqt-v-v-bau-chu-tich-hdqt/"
+  },
+  {
+   "title": "Nghị quyết HĐQT bầu Chủ tịch HĐQT",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/03/Nghi-quyet-HDQT-bau-Chu-tich-HDQT.pdf",
+   "ctx": "grow)} Công ty Cổ phần Chứng khoán An Bình công bố thông tin Nghị quyết của HĐQT bầu Chủ tịch HĐQT từ ngày 18/03/2026 Eng_CBTT Nghị quyết HĐQT bầu Chủ tịch HĐQT",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-nghi-quyet-cua-hdqt-v-v-bau-chu-tich-hdqt/"
+  },
+  {
+   "title": "Resolution of the BOD",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/03/Resolution-of-the-BOD.pdf",
+   "ctx": " An Bình công bố thông tin Nghị quyết của HĐQT bầu Chủ tịch HĐQT từ ngày 18/03/2026 Eng_CBTT Nghị quyết HĐQT bầu Chủ tịch HĐQT Nghị quyết HĐQT bầu Chủ tịch HĐQT",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-nghi-quyet-cua-hdqt-v-v-bau-chu-tich-hdqt/"
+  },
+  {
+   "title": "Vie_CBTT Nghị quyết HĐQT bầu Chủ tịch HĐQT",
+   "url": "https://www.abs.vn/wp-content/uploads/2026/03/Vie_CBTT-Nghi-quyet-HDQT-bau-Chu-tich-HDQT.pdf",
+   "ctx": " tin Nghị quyết của HĐQT bầu Chủ tịch HĐQT từ ngày 18/03/2026 Eng_CBTT Nghị quyết HĐQT bầu Chủ tịch HĐQT Nghị quyết HĐQT bầu Chủ tịch HĐQT Resolution of the BOD",
+   "page": "https://www.abs.vn/cong-bo-thong-tin-ve-nghi-quyet-cua-hdqt-v-v-bau-chu-tich-hdqt/"
+  }
+ ]
+}

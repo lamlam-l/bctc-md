@@ -1,0 +1,9 @@
+{
+ "symbol": "BMS",
+ "start": "http://bmsc.com.vn/tin-co-dong/cbtt-bao-cao-tai-chinh-quy-3-2026-492.html",
+ "ir_url": "https://bmsc.com.vn/download/Bao-cao-tai-chinh/",
+ "pages": 70,
+ "err": "",
+ "links": [],
+ "note": "file BCTC chỉ tải được qua index.php kèm phiên (GET không cookie trả \"Wrong URL\"); không có link file trực tiếp"
+}

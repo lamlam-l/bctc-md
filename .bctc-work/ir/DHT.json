@@ -1,0 +1,975 @@
+{
+ "symbol": "DHT",
+ "start": "https://hataphar.com.vn/thong-tin-co-dong/?paged=34",
+ "ir_url": "https://hataphar.com.vn/thong-tin-co-dong/?paged=34",
+ "pages": 38,
+ "err": "HTTP 403 https://hataphar.com.vn/wp-content/uploads/",
+ "links": [
+  {
+   "title": "Báo cáo tài chính bán niên năm 2011",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2011/DHT_2011.09.12_BCTC_ban_nien_2011.pdf",
+   "ctx": "t page-shortcode\"> Tin doanh nghiệp Lưu trữ Hồ sơ Kinh doanh Tin doanh nghiệp công bố",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/?paged=34"
+  },
+  {
+   "title": "Kết quả triệu tập Đại hội Cổ đông thường niên năm 2011 (lần 01)",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2011/DHT_2011.07.14_Thong_bao_DHDCD_nam_2011_lan_1..pdf",
+   "ctx": "Tin doanh nghiệp công bố Báo cáo tài chính bán niên năm 2011 12/09/2011",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/?paged=34"
+  },
+  {
+   "title": "Báo cáo tài chính quý I/2011",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2011/DHT_2011.05.10_BCTC_QI_2011.zip",
+   "ctx": "f\" class=\"codong-name\" target=\"_blank\">Báo cáo tài chính bán niên năm 2011 12/09/2011 Kết quả triệu tập Đại hội Cổ đông thường niên năm 2011 (lần 01) 14/07/2011",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/?paged=34"
+  },
+  {
+   "title": "Báo cáo tài chính 2010",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2010/DHT_2011.04.07_BCTC_2010.pdf",
+   "ctx": "n_1..pdf\" class=\"codong-name\" target=\"_blank\">Kết quả triệu tập Đại hội Cổ đông thường niên năm 2011 (lần 01) 14/07/2011 Báo cáo tài chính quý I/2011 10/05/2011",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/?paged=34"
+  },
+  {
+   "title": "Nghị quyết Đại hội đồng Cổ đông bất thường ngày 11/03/2011",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2011/DHT_2011.03.16_Nghi_quyet_DHCD_DP_Ha_Tay_2011.zip",
+   "ctx": "mages/codong/2011/DHT_2011.05.10_BCTC_QI_2011.zip\" class=\"codong-name\" target=\"_blank\">Báo cáo tài chính quý I/2011 10/05/2011 Báo cáo tài chính 2010 07/04/2011",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/?paged=34"
+  },
+  {
+   "title": "Thông báo mời họp Đại hội đồng Cổ đông bất thường năm 2010 lần 2",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2010/Thong_bao_DHCD_lan_2.pdf",
+   "ctx": "04.07_BCTC_2010.pdf\" class=\"codong-name\" target=\"_blank\">Báo cáo tài chính 2010 07/04/2011 Nghị quyết Đại hội đồng Cổ đông bất thường ngày 11/03/2011 16/03/2011",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/?paged=34"
+  },
+  {
+   "title": "Thông báo không tổ chức Đại hội đồng Cổ đông bất thường năm 2010 lần thứ nhất",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2010/Thong_bao_ket_qua_DHCD_lan1.pdf",
+   "ctx": "arget=\"_blank\">Nghị quyết Đại hội đồng Cổ đông bất thường ngày 11/03/2011 16/03/2011 Thông báo mời họp Đại hội đồng Cổ đông bất thường năm 2010 lần 2 07/03/2011",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/?paged=34"
+  },
+  {
+   "title": "Báo cáo tài chính quý IV/2010",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2010/DHT_BCTC_QIV_2010.zip",
+   "ctx": "g báo mời họp Đại hội đồng Cổ đông bất thường năm 2010 lần 2 07/03/2011 Thông báo không tổ chức Đại hội đồng Cổ đông bất thường năm 2010 lần thứ nhất 07/03/2011",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/?paged=34"
+  },
+  {
+   "title": "Báo cáo tài chính quý III/2010",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2010/DHT_BCTC_Q3.zip",
+   "ctx": "=\"codong-name\" target=\"_blank\">Thông báo không tổ chức Đại hội đồng Cổ đông bất thường năm 2010 lần thứ nhất 07/03/2011 Báo cáo tài chính quý IV/2010 16/02/2011",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/?paged=34"
+  },
+  {
+   "title": "Báo cáo tài chính bán niên năm 2010",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2010/Bao_cao_soat_xet_Duoc_pham_Ha_Tay_27_07_2010.1.pdf",
+   "ctx": "images/codong/2010/DHT_BCTC_QIV_2010.zip\" class=\"codong-name\" target=\"_blank\">Báo cáo tài chính quý IV/2010 16/02/2011 Báo cáo tài chính quý III/2010 26/10/2010",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/?paged=34"
+  },
+  {
+   "title": "Báo cáo tài chính quý II/2010",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2010/DHT.QT_quy_2_2010.pdf",
+   "ctx": "C_Q3.zip\" class=\"codong-name\" target=\"_blank\">Báo cáo tài chính quý III/2010 26/10/2010 Báo cáo tài chính bán niên năm 2010 25/08/2010",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/?paged=34"
+  },
+  {
+   "title": "Nghị quyết Đại hội đồng Cổ đông thường niên năm 2009",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2009/DHT%20nghi%20quyet%20DHCD.doc",
+   "ctx": "t_Duoc_pham_Ha_Tay_27_07_2010.1.pdf\" class=\"codong-name\" target=\"_blank\">Báo cáo tài chính bán niên năm 2010 25/08/2010 Báo cáo tài chính quý II/2010 04/08/2010",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/?paged=34"
+  },
+  {
+   "title": "Báo cáo tài chính 2008",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2009/DHT%20BCTC%202008.pdf",
+   "ctx": ".QT_quy_2_2010.pdf\" class=\"codong-name\" target=\"_blank\">Báo cáo tài chính quý II/2010 04/08/2010 Nghị quyết Đại hội đồng Cổ đông thường niên năm 2009 13/05/2009",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/?paged=34"
+  },
+  {
+   "title": "Báo cáo tài chính quý II/2013",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2013/DHT_2013.7.31_ded01dc_QT_quy_2_2013.xls",
+   "ctx": "t page-shortcode\"> Tin doanh nghiệp Lưu trữ Hồ sơ Kinh doanh Tin doanh nghiệp công bố",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/34/?paged=33"
+  },
+  {
+   "title": "Nghị quyết Đại hội đồng Cổ đông năm 2013",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2013/DHT_2013.4.24_a702033_DHT_Tai_lieu.pdf",
+   "ctx": "div class=\"codong-item\"> Báo cáo tiến độ sử dụng vốn 05/07/2013 Báo cáo giao dịch với công ty liên quan năm 2012 24/06/2013",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/34/?paged=33"
+  },
+  {
+   "title": "Báo cáo tài chính quý I/2013",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2013/DHT_2013.4.23_6b0f2e4_Bao_cao_TC_QI.rar",
+   "ctx": "nt/uploads/\" class=\"codong-name\" target=\"_blank\">Báo cáo giao dịch với công ty liên quan năm 2012 24/06/2013 Nghị quyết Đại hội đồng Cổ đông năm 2013 25/04/2013",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/34/?paged=33"
+  },
+  {
+   "title": "Báo cáo thường niên năm 2012",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2013/DHT_2013.3.5_b94a7e4_dht_Bao_cao_thuong_nien_2012.doc",
+   "ctx": "g-name\" target=\"_blank\">Báo cáo tài chính quý I/2013 24/04/2013 Nghị quyết đại hội đồng cổ đông thường niên năm 2013 Công ty cổ phần dược phẩm Hà Tây 22/04/2013",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/34/?paged=33"
+  },
+  {
+   "title": "Báo cáo tài chính năm 2012",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2013/DHT_2013.2.6_497ac91_2230_Bao_cao_Kiem_toan___Duoc_pham_Ha_Tay_3.doc",
+   "ctx": "g-name\" target=\"_blank\">Nghị quyết đại hội đồng cổ đông thường niên năm 2013 Công ty cổ phần dược phẩm Hà Tây 22/04/2013 Báo cáo thường niên năm 2012 05/03/2013",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/34/?paged=33"
+  },
+  {
+   "title": "Báo cáo quản trị công ty năm 2012",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2013/DHT_2013.1.30_2048148_dht_Bao_cao_tinh_hinh_quan_tri_nam_2012.doc",
+   "ctx": "c\" class=\"codong-name\" target=\"_blank\">Báo cáo thường niên năm 2012 05/03/2013 Báo cáo tài chính năm 2012 08/02/2013",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/34/?paged=33"
+  },
+  {
+   "title": "Báo cáo tài chính quý IV năm 2012",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2013/DHT_2013.1.23_7bb2e17_Bao_cao_tai_chinh_Q4_DHT.rar",
+   "ctx": "class=\"codong-name\" target=\"_blank\">Báo cáo tài chính năm 2012 08/02/2013 Báo cáo quản trị công ty năm 2012 31/01/2013",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/34/?paged=33"
+  },
+  {
+   "title": "Báo cáo tài chính quý III năm 2012",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2012/DHT_2012.10.22_77b5608_DPHTM.rar",
+   "ctx": "T.rar\" class=\"codong-name\" target=\"_blank\">Báo cáo tài chính quý IV năm 2012 28/01/2013 Giải trình chênh lệch lợi nhuận Báo cáo tài chính quý IV 2012 25/01/2013",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/34/?paged=33"
+  },
+  {
+   "title": "Báo cáo tài chính bán niên năm 2012",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2012/DHT_2012.08.28_Bao_cao_tai_chinh_ban_nien_2012.rar",
+   "ctx": ".jpg\" class=\"codong-name\" target=\"_blank\">Giải trình chênh lệch lợi nhuận Báo cáo tài chính quý IV 2012 25/01/2013 Báo cáo tài chính quý III năm 2012 23/10/2012",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/34/?paged=33"
+  },
+  {
+   "title": "Tài liệu Đại hội đồng Cổ đông thường niên năm 2012",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2012/10042012_DHT_Tai%20lieu%20DHCD%20thuong%20nien%20nam%202012.rar",
+   "ctx": "_2012.08.28_Bao_cao_tai_chinh_ban_nien_2012.rar\" class=\"codong-name\" target=\"_blank\">Báo cáo tài chính bán niên năm 2012 29/08/2012 Thông tin cổ đông 15/06/2012",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/34/?paged=33"
+  },
+  {
+   "title": "Báo cáo tài chính quý IV năm 2011",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2011/DHT_2012.02.07_BCTC_Q_4_2011.pdf",
+   "ctx": ".vn/wp-content/uploads/\" class=\"codong-name\" target=\"_blank\">Thông tin cổ đông 15/06/2012 Tài liệu Đại hội đồng Cổ đông thường niên năm 2012 10/04/2012",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/34/?paged=33"
+  },
+  {
+   "title": "Báo cáo tài chính quý III năm 2011",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2011/DHT_2011.11.14_BCTC_Q_3_2011.pdf",
+   "ctx": "20nam%202012.rar\" class=\"codong-name\" target=\"_blank\">Tài liệu Đại hội đồng Cổ đông thường niên năm 2012 10/04/2012 Báo cáo tài chính quý IV năm 2011 07/02/2012",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/34/?paged=33"
+  },
+  {
+   "title": "Giải trình cổ phiếu của Công ty tăng trần 05 phiên liên tiếp",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2011/DHT_2011.10.24_GIAI_TRINH__file_dinh_kem_.doc",
+   "ctx": "DHT_2012.02.07_BCTC_Q_4_2011.pdf\" class=\"codong-name\" target=\"_blank\">Báo cáo tài chính quý IV năm 2011 07/02/2012 Báo cáo tài chính quý III năm 2011 14/11/2011",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/34/?paged=33"
+  },
+  {
+   "title": "Nghị quyết HĐQT ngày 25/12/2026",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2026/12/nghiquyethdqt2512-1.pdf",
+   "ctx": "t page-shortcode\"> Tin doanh nghiệp Lưu trữ Hồ sơ Kinh doanh Tin doanh nghiệp công bố",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/34/?paged=1"
+  },
+  {
+   "title": "Lê Việt Linh – Ủy viên HĐQT, Phó Tổng Giám đốc – đăng ký mua 500.000 CP",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2026/12/MX-M362N_20261223_133640-1.pdf",
+   "ctx": "oanh Tin doanh nghiệp công bố Nghị quyết HĐQT ngày 25/12/2026 25/12/2026",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/34/?paged=1"
+  },
+  {
+   "title": "Công bố thông tin bất thường ngày 23/12/2026",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2026/12/cong-bo-thong-tin-bat-thuong-23.12-1.pdf",
+   "ctx": "lass=\"codong-name\" target=\"_blank\">Nghị quyết HĐQT ngày 25/12/2026 25/12/2026 Lê Việt Linh – Ủy viên HĐQT, Phó Tổng Giám đốc – đăng ký mua 500.000 CP 23/12/2026",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/34/?paged=1"
+  },
+  {
+   "title": "Báo cáo tài chính quý 3/2026 ( Công ty mẹ)",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2026/10/BCTC-rieng-TV.pdf",
+   "ctx": " ty CPDP Hà Tây 04/12/2026 Công văn số 10575/UBCK-QLCB về tài liệu báo cáo kết quả phát hành cổ phiếu để tăng cổ phần từ nguồn vốn chủ sở hữu của DHT 05/11/2026",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/34/?paged=1"
+  },
+  {
+   "title": "Báo cáo tài chính quý 3/2026 ( Hợp nhất)",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2026/10/BCTC-Hop-nhat-TV.pdf",
+   "ctx": " về tài liệu báo cáo kết quả phát hành cổ phiếu để tăng cổ phần từ nguồn vốn chủ sở hữu của DHT 05/11/2026 Báo cáo tài chính quý 3/2026 ( Công ty mẹ) 30/10/2026",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/34/?paged=1"
+  },
+  {
+   "title": "Nghị quyết Hội đồng quản trị ngày 28/10/2026",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2026/10/nghiquyethdqt2810.pdf",
+   "ctx": "BCTC-rieng-TV.pdf\" class=\"codong-name\" target=\"_blank\">Báo cáo tài chính quý 3/2026 ( Công ty mẹ) 30/10/2026 Báo cáo tài chính quý 3/2026 ( Hợp nhất) 30/10/2026",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/34/?paged=1"
+  },
+  {
+   "title": "Nghị quyết Hội đồng quản trị về phương án vay vốn, phát hành bảo lãnh, mở L/C tại Ngân hàng TMCP Công thương Việt Nam – Chi nhánh Thành An Hà Nội",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2026/10/nghiquyetnganhangvietin.pdf",
+   "ctx": "Hop-nhat-TV.pdf\" class=\"codong-name\" target=\"_blank\">Báo cáo tài chính quý 3/2026 ( Hợp nhất) 30/10/2026 Nghị quyết Hội đồng quản trị ngày 28/10/2026 28/10/2026",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/34/?paged=1"
+  },
+  {
+   "title": "Nghị quyết của HĐQT Công ty CPDP Hà Tây ngày 20/10/2026",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2026/10/nghiquyethoidongquantritangvon_signed_compressed.pdf",
+   "ctx": "026 Nghị quyết Hội đồng quản trị về phương án vay vốn, phát hành bảo lãnh, mở L/C tại Ngân hàng TMCP Công thương Việt Nam – Chi nhánh Thành An Hà Nội 28/10/2026",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/34/?paged=1"
+  },
+  {
+   "title": "Thông báo thay đổi số lượng cổ phiếu có quyền biểu quyết",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2026/10/thongbaothaydoisoluongcophieu_signed_compressed.pdf",
+   "ctx": "o lãnh, mở L/C tại Ngân hàng TMCP Công thương Việt Nam – Chi nhánh Thành An Hà Nội 28/10/2026 Nghị quyết của HĐQT Công ty CPDP Hà Tây ngày 20/10/2026 21/10/2026",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/34/?paged=1"
+  },
+  {
+   "title": "Báo cáo kết quả đợt phát hành cổ phiếu để tăng vốn cổ phần từ nguồn vốn chủ sở hữu",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2026/10/baocaophathanhtangvon_signed_compressed.pdf",
+   "ctx": "ong-name\" target=\"_blank\">Nghị quyết của HĐQT Công ty CPDP Hà Tây ngày 20/10/2026 21/10/2026 Thông báo thay đổi số lượng cổ phiếu có quyền biểu quyết 21/10/2026",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/34/?paged=1"
+  },
+  {
+   "title": "Công bố thông tin bất thường ngày 08/10/2026",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2026/10/Nghiquyethoidongquantrivegiaodichnguoicolienquan_signed.pdf",
+   "ctx": "hông báo thay đổi số lượng cổ phiếu có quyền biểu quyết 21/10/2026 Báo cáo kết quả đợt phát hành cổ phiếu để tăng vốn cổ phần từ nguồn vốn chủ sở hữu 21/10/2026",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/34/?paged=1"
+  },
+  {
+   "title": "Thông báo về ngày đăng ký cuối cùng để thực hiện quyền nhận cổ phiếu phát hành do thực hiện tăng vốn cổ phần từ nguồn vốn chủ sở hữu",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2026/09/Thongbaongaydangkicuoicung_signed.pdf",
+   "ctx": "t=\"_blank\">Báo cáo kết quả đợt phát hành cổ phiếu để tăng vốn cổ phần từ nguồn vốn chủ sở hữu 21/10/2026 Công bố thông tin bất thường ngày 08/10/2026 08/10/2026",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/34/?paged=1"
+  },
+  {
+   "title": "Quyết định của Chủ tịch Hội đồng quản trị về thông qua ngày đăng ký cuối cùng thực hiện quyền nhận cổ phiếu phát hành để tăng vốn cổ phần từ nguồn vốn chủ sở hữu",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2026/09/Quyetdinhchutichhdqtvetangvon_signed_2109_compressed.pdf",
+   "ctx": "/2026 08/10/2026 Thông báo về ngày đăng ký cuối cùng để thực hiện quyền nhận cổ phiếu phát hành do thực hiện tăng vốn cổ phần từ nguồn vốn chủ sở hữu 24/09/2026",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/34/?paged=1"
+  },
+  {
+   "title": "Thông báo Phát hành cổ phiếu để tăng vốn cổ phần từ nguồn vốn chủ sở hữu",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2026/09/thongbaophathanhtangvon_signed_compressed.pdf",
+   "ctx": "ủa Chủ tịch Hội đồng quản trị về thông qua ngày đăng ký cuối cùng thực hiện quyền nhận cổ phiếu phát hành để tăng vốn cổ phần từ nguồn vốn chủ sở hữu 21/09/2026",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/34/?paged=1"
+  },
+  {
+   "title": "Báo cáo tài chính bán niên 2026 ( Hợp nhất)",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2026/08/BCTChopnhat_TV.pdf",
+   "ctx": "ận cổ phiếu phát hành để tăng vốn cổ phần từ nguồn vốn chủ sở hữu 21/09/2026 Thông báo Phát hành cổ phiếu để tăng vốn cổ phần từ nguồn vốn chủ sở hữu 21/09/2026",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/34/?paged=1"
+  },
+  {
+   "title": "Báo cáo tài chính năm 2013 (Công ty mẹ)",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2013/DHT_2014.3.13_6a45c46_2230_Bao_cao_Kiem_toan_DHT_31_12_13_4.doc",
+   "ctx": "/uploads/\" class=\"codong-name\" target=\"_blank\">Tài liệu đại hội cổ đông thường niên năm 2014 27/03/2014 Họp Đại hội đồng Cổ đông thường niên năm 2014 25/03/2014",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/34/?paged=32"
+  },
+  {
+   "title": "Báo cáo thường niên năm 2013",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2013/DHT_2014.3.14_6959713_Bao_cao_thuong_nien_2013.doc",
+   "ctx": "HT.JPG\" class=\"codong-name\" target=\"_blank\">Họp Đại hội đồng Cổ đông thường niên năm 2014 25/03/2014 Báo cáo tài chính năm 2013 (Công ty mẹ) 14/03/2014",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/34/?paged=32"
+  },
+  {
+   "title": "Báo cáo tài chính năm 2013",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2013/DHT_2014.3.14_60351f4_2230_Bao_cao_Kiem_toan_hop_nhat_31_12_13_2__6_.doc",
+   "ctx": "cao_Kiem_toan_DHT_31_12_13_4.doc\" class=\"codong-name\" target=\"_blank\">Báo cáo tài chính năm 2013 (Công ty mẹ) 14/03/2014 Báo cáo thường niên năm 2013 14/03/2014",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/34/?paged=32"
+  },
+  {
+   "title": "Báo cáo tài chính quý IV/2013 (công ty mẹ)",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2013/DHT_2014.2.24_f8f0997_Thuyet_minh_Q4_2013_me.doc",
+   "ctx": "\"> Báo cáo tài chính hợp nhất đã được kiểm toán năm 2013 13/03/2014 Báo cáo tài chính đã được kiểm toán năm 2013 13/03/2014",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/34/?paged=32"
+  },
+  {
+   "title": "Báo cáo tài chính quý IV/2013 (hợp nhất)",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2013/DHT_2014.2.20_545b804_DHT+hop+nhat.rar",
+   "ctx": "tent/uploads/\" class=\"codong-name\" target=\"_blank\">Báo cáo tài chính đã được kiểm toán năm 2013 13/03/2014 Báo cáo tài chính quý IV/2013 (công ty mẹ) 24/02/2014",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/34/?paged=32"
+  },
+  {
+   "title": "Báo cáo quản trị công ty năm 2013",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2013/DHT_2014.2.13_b47721f_Gmail.zip",
+   "ctx": "Báo cáo quyết toán quý 4 năm 2014 20/02/2014 Báo cáo hợp nhất quý 4 năm 2013 20/02/2014",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/34/?paged=32"
+  },
+  {
+   "title": "Báo cáo quản trị công ty năm 2013",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2013/DHT_2014.1.25_659064b_BC_TINH__HINH_QUAN_TRi_nam_2013_1.pdf",
+   "ctx": "Báo cáo hợp nhất quý 4 năm 2013 20/02/2014 Báo cáo quản trị công ty năm 2013 13/02/2014",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/34/?paged=32"
+  },
+  {
+   "title": "Báo cáo tài chính quý III/2013",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2013/DHT_2013.11.14_7062457_DHT_so_lieu.rar",
+   "ctx": " class=\"codong-name\" target=\"_blank\">Báo cáo quản trị công ty năm 2013 27/01/2014 Thông báo chi phối công ty con – CTCP Dượng và thiết bị y tế Hà Tây 19/11/2013",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/34/?paged=32"
+  },
+  {
+   "title": "Báo cáo tài chính quý III/2013",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2013/DHT_2013.10.22_46e0685_BC.rar",
+   "ctx": "PG\" class=\"codong-name\" target=\"_blank\">Thông báo chi phối công ty con – CTCP Dượng và thiết bị y tế Hà Tây 19/11/2013 Báo cáo tài chính quý III/2013 15/11/2013",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/34/?paged=32"
+  },
+  {
+   "title": "Báo cáo tài chính bán niên năm 2013",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2013/DHT_2013.8.2_8b12db8_Bao_cao_soat_xet.rar",
+   "ctx": "Báo cáo tài chính quý III/2013 23/10/2013 Báo cáo quyết toán quý 3 23/10/2013",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/34/?paged=32"
+  },
+  {
+   "title": "Báo cáo quản trị công ty bán niên 2013",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2013/DHT_2013.7.31_9339b77_DHT.pdf",
+   "ctx": "Báo cáo quyết toán quý 3 23/10/2013 Báo cáo tài chính bán niên năm 2013 05/08/2013",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/34/?paged=32"
+  },
+  {
+   "title": "Báo cáo tài chính hợp nhất quý II/2014",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2014/DHT_2014.8.19_2778f96_DHT_BC_HN_quy2_2014_Moi.xls",
+   "ctx": ".vn/kinh-doanh/\" class=\"\">Kinh doanh Tin doanh nghiệp công bố Báo cáo quyết toán quý 3 -2014 16/10/2014",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/33/?paged=31"
+  },
+  {
+   "title": "Báo cáo tài chính bán niên năm 2014 (công ty mẹ)",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2014/DHT_2014.8.18_2d28b42_Bao_cao_tai_chinh_cong_ty_me.pdf",
+   "ctx": "8f96_DHT_BC_HN_quy2_2014_Moi.xls\" class=\"codong-name\" target=\"_blank\">Báo cáo tài chính hợp nhất quý II/2014 20/08/2014 Báo cáo tài chính quý II/2014 19/08/2014",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/33/?paged=31"
+  },
+  {
+   "title": "Báo cáo tài chính bán niên năm 2014 hợp nhất",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2014/DHT_2014.8.18_49f9365_Bao_cao_tai_chinh_hop_nhat.pdf",
+   "ctx": "C_HN_quy2_2014_Moi.xls\" class=\"codong-name\" target=\"_blank\">Báo cáo tài chính quý II/2014 19/08/2014 Báo cáo tài chính bán niên năm 2014 (công ty mẹ) 18/08/2014",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/33/?paged=31"
+  },
+  {
+   "title": "Báo cáo tài chính quý II/2014 (công ty mẹ)",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2014/DHT_2014.7.24_65adae5_bao_cao_tai_chinh_quy_2_2014_1_.rar",
+   "ctx": "Báo cáo tài chính hợp nhất đã được soát xét 6 tháng đầu năm 2014 14/08/2014 Báo cáo quyết toán hợp nhất quý 2-2014 14/08/2014",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/33/?paged=31"
+  },
+  {
+   "title": "Báo cáo quản trị công ty bán niên 2014",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2014/DHT_2014.7.22_c5b5b20_Bao_cao_quan_tri_ban_nien.pdf",
+   "ctx": "content/uploads/\" class=\"codong-name\" target=\"_blank\">Báo cáo quyết toán hợp nhất quý 2-2014 14/08/2014 Báo cáo tài chính quý II/2014 (công ty mẹ) 24/07/2014",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/33/?paged=31"
+  },
+  {
+   "title": "Báo cáo tài chính quý I/2014",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2014/DHT_2014.5.21_fd6b10f_Bao_cao_hop_nhat_QI_2014_4_.rar",
+   "ctx": "20_Bao_cao_quan_tri_ban_nien.pdf\" class=\"codong-name\" target=\"_blank\">Báo cáo quản trị công ty bán niên 2014 22/07/2014 Báo cáo quyết toán quý 2-2014 21/07/2014",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/33/?paged=31"
+  },
+  {
+   "title": "Báo cáo tài chính quý I/2014 (công ty mẹ)",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2014/DHT_2014.4.21_6491c9d_dht.rar",
+   "ctx": "Báo cáo tài chính quý 1 năm 2014 06/05/2014 Báo cáo hợp nhất QI-2014 06/05/2014",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/33/?paged=31"
+  },
+  {
+   "title": "Nghị quyết Đại hội đồng Cổ đông thường niên năm 2014",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2014/DHT_2014.4.15_d54fbf0_DHT___NQ_DHDCD.PDF",
+   "ctx": "Thông báo về viêc chi cổ tức năm 2013 21/04/2014 Báo cáo tài chính quý 1 năm 2014 17/04/2014",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/33/?paged=31"
+  },
+  {
+   "title": "Tài liệu Đại hội đồng Cổ đông thường niên năm 2014",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2014/01042014_DHT_Tai%20lieu%20DHCD%20thuong%20nien%20nam%202014.pdf",
+   "ctx": "_NQ_DHDCD.PDF\" class=\"codong-name\" target=\"_blank\">Nghị quyết Đại hội đồng Cổ đông thường niên năm 2014 15/04/2014 Kết quả ĐHĐCĐ thường niên năm 2014 12/04/2014",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/33/?paged=31"
+  },
+  {
+   "title": "Báo cáo tài chính bán niên 2026 ( Công ty mẹ)",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2026/08/BCTC-congtyme_TV.pdf",
+   "ctx": "t page-shortcode\"> Tin doanh nghiệp Lưu trữ Hồ sơ Kinh doanh Tin doanh nghiệp công bố",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/?paged=2"
+  },
+  {
+   "title": "Công bố thông tin bất thường ngày 26/08/2026",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2026/08/Congbothongtinbatthuong2608_compressed.pdf",
+   "ctx": "div> Tin doanh nghiệp công bố Báo cáo tài chính bán niên 2026 ( Công ty mẹ) 28/08/2026",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/?paged=2"
+  },
+  {
+   "title": "Công bố thông tin bất thường ngày 14/8/2026",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2026/08/Congbothongtin_Phatthue_signed_compressed.pdf",
+   "ctx": "yme_TV.pdf\" class=\"codong-name\" target=\"_blank\">Báo cáo tài chính bán niên 2026 ( Công ty mẹ) 28/08/2026 Công bố thông tin bất thường ngày 26/08/2026 26/08/2026",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/?paged=2"
+  },
+  {
+   "title": "Báo cáo tài chính quý 2/2026 ( hợp nhất)",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2026/07/638_merged_compressed.pdf",
+   "ctx": "mpressed.pdf\" class=\"codong-name\" target=\"_blank\">Công bố thông tin bất thường ngày 26/08/2026 26/08/2026 Công bố thông tin bất thường ngày 14/8/2026 14/08/2026",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/?paged=2"
+  },
+  {
+   "title": "Báo cáo tài chính quý 2/2026 ( Công ty mẹ)",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2026/07/639_merged_compressed.pdf",
+   "ctx": "d_compressed.pdf\" class=\"codong-name\" target=\"_blank\">Công bố thông tin bất thường ngày 14/8/2026 14/08/2026 Báo cáo tài chính quý 2/2026 ( hợp nhất) 29/07/2026",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/?paged=2"
+  },
+  {
+   "title": "Nghị quyết về phương án phát hành cổ phiếu để tăng vốn cổ phần từ nguồn vốn chủ sở hữu năm 2026",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2026/07/MX-M362N_20260724_193820_compressed.pdf",
+   "ctx": "ed_compressed.pdf\" class=\"codong-name\" target=\"_blank\">Báo cáo tài chính quý 2/2026 ( hợp nhất) 29/07/2026 Báo cáo tài chính quý 2/2026 ( Công ty mẹ) 29/07/2026",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/?paged=2"
+  },
+  {
+   "title": "Nghị quyết họp Hội đồng quản trị công ty ngày 24/7/2026",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2026/07/MX-M362N_20260724_194325_compressed.pdf",
+   "ctx": "Báo cáo tài chính quý 2/2026 ( Công ty mẹ) 29/07/2026 Nghị quyết về phương án phát hành cổ phiếu để tăng vốn cổ phần từ nguồn vốn chủ sở hữu năm 2026 24/07/2026",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/?paged=2"
+  },
+  {
+   "title": "Báo cáo tình hình quản trị công ty (bán niên 2026)",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2026/07/000000016602248_Baocaoquantribannien2026_signed_final_compressed.pdf",
+   "ctx": " phương án phát hành cổ phiếu để tăng vốn cổ phần từ nguồn vốn chủ sở hữu năm 2026 24/07/2026 Nghị quyết họp Hội đồng quản trị công ty ngày 24/7/2026 24/07/2026",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/?paged=2"
+  },
+  {
+   "title": "Nghị quyết họp Hội đồng quản trị công ty ngày 27/5/2026",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2026/05/Nghi-quyet-HDQT.pdf",
+   "ctx": "codong-name\" target=\"_blank\">Nghị quyết họp Hội đồng quản trị công ty ngày 24/7/2026 24/07/2026 Báo cáo tình hình quản trị công ty (bán niên 2026) 15/07/2026",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/?paged=2"
+  },
+  {
+   "title": "Nghị quyết về việc gia hạn mức tín dụng tại các Ngân hàng Shinhan Bank và BIDV",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2026/05/Nghi-quyet-ve-viec-gia-han-muc-tin-dung.pdf",
+   "ctx": "s=\"codong-name\" target=\"_blank\">Báo cáo tình hình quản trị công ty (bán niên 2026) 15/07/2026 Nghị quyết họp Hội đồng quản trị công ty ngày 27/5/2026 28/05/2026",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/?paged=2"
+  },
+  {
+   "title": "Công bố thông tin bất thường ngày 7/5/2026",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2026/05/Cong_bo_thong_tin_bat_thuong_0705-1.pdf",
+   "ctx": "quyết họp Hội đồng quản trị công ty ngày 27/5/2026 28/05/2026 Nghị quyết về việc gia hạn mức tín dụng tại các Ngân hàng Shinhan Bank và BIDV 28/05/2026",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/?paged=2"
+  },
+  {
+   "title": "Báo cáo tài chính quý I/2026 ( công ty mẹ)",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2026/04/BCTC-quy-1-rieng-tv.pdf",
+   "ctx": "get=\"_blank\">Nghị quyết về việc gia hạn mức tín dụng tại các Ngân hàng Shinhan Bank và BIDV 28/05/2026 Công bố thông tin bất thường ngày 7/5/2026 07/05/2026",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/?paged=2"
+  },
+  {
+   "title": "Báo cáo tài chính quý I/2026 ( hợp nhất)",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2026/04/BCTC-quy-I-hop-nhat-TV.pdf",
+   "ctx": "uong_0705-1.pdf\" class=\"codong-name\" target=\"_blank\">Công bố thông tin bất thường ngày 7/5/2026 07/05/2026 Báo cáo tài chính quý I/2026 ( công ty mẹ) 29/04/2026",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/?paged=2"
+  },
+  {
+   "title": "Công bố thông tin bất thường ngày 24/04/2026",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2026/04/Cong_bo_thong_tin_bat_thuong_ngay_24042026_compressed.pdf",
+   "ctx": "uy-1-rieng-tv.pdf\" class=\"codong-name\" target=\"_blank\">Báo cáo tài chính quý I/2026 ( công ty mẹ) 29/04/2026 Báo cáo tài chính quý I/2026 ( hợp nhất) 29/04/2026",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/?paged=2"
+  },
+  {
+   "title": "Điều lệ tổ chức và hoạt động Công ty năm 2026",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2026/04/Dieu-le-to-chuc-va-hoat-dong-DHT-nam-2026-1-pages-deleted.pdf",
+   "ctx": "hop-nhat-TV.pdf\" class=\"codong-name\" target=\"_blank\">Báo cáo tài chính quý I/2026 ( hợp nhất) 29/04/2026 Công bố thông tin bất thường ngày 24/04/2026 24/04/2026",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/?paged=2"
+  },
+  {
+   "title": "Thông báo thay đổi người công bố thông tin",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2026/04/Thong_bao_thay_doi_nguoi_uy_quyen_thong_tin-1.pdf",
+   "ctx": "ng-name\" target=\"_blank\">Điều lệ tổ chức và hoạt động Công ty năm 2026 15/04/2026 Giấy chứng nhận đăng ký doanh nghiệp ( đăng ký thay đổi lần thứ 27) 07/04/2026",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/?paged=2"
+  },
+  {
+   "title": "Biên bản, Nghị Quyết Đại hội đồng Cổ đông thường niên 2026",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2026/03/Bien-ban-nghi-quyet-DHDCDTN-2026-1.pdf",
+   "ctx": "odong-name\" target=\"_blank\">Giấy chứng nhận đăng ký doanh nghiệp ( đăng ký thay đổi lần thứ 27) 07/04/2026 Thông báo thay đổi người công bố thông tin 01/04/2026",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/?paged=2"
+  },
+  {
+   "title": "Thông báo thay đổi nhân sự Công ty Cổ phần Dược phẩm Hà Tây",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2026/04/Thong-bao-thay-doi-nhan-su-Cong-ty.pdf",
+   "ctx": " class=\"codong-name\" target=\"_blank\">Thông báo thay đổi người công bố thông tin 01/04/2026 Biên bản, Nghị Quyết Đại hội đồng Cổ đông thường niên 2026 31/03/2026",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/?paged=2"
+  },
+  {
+   "title": "Nghị quyết HĐQT về việc kiện toàn tổ chức và nhân sự HĐQT, ban điều hành",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2026/03/Nghi-quyet-HDQT-ve-viec-kien-toan-to-chuc-va-nhan-su-HDQT-ban-dieu-hanh.pdf",
+   "ctx": "me\" target=\"_blank\">Biên bản, Nghị Quyết Đại hội đồng Cổ đông thường niên 2026 31/03/2026 Thông báo thay đổi nhân sự Công ty Cổ phần Dược phẩm Hà Tây 31/03/2026",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/?paged=2"
+  },
+  {
+   "title": "Nghị quyết HĐQT về việc tổ chức quản trị và bộ máy hoạt động",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2026/03/Nghi-quyet-HDQT-ve-viec-to-chuc-quan-tri-va-bo-may-hoat-dong.pdf",
+   "ctx": "t page-shortcode\"> Tin doanh nghiệp Lưu trữ Hồ sơ Kinh doanh Tin doanh nghiệp công bố",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/?paged=3"
+  },
+  {
+   "title": "Nghị quyết HĐQT về việc vay tài chính, đầu tư và các giao dịch của công ty",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2026/03/Nghi-quyet-HDQT-ve-viec-vay-tai-chinh-dau-tu-va-cac-giao-dich-cua-cong-ty.pdf",
+   "ctx": "iner\"> Tin doanh nghiệp công bố Nghị quyết HĐQT về việc tổ chức quản trị và bộ máy hoạt động 30/03/2026",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/?paged=3"
+  },
+  {
+   "title": "Báo cáo thường niên 2025",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2026/03/BAO-CAO-THUONG-NIEN-2025-VIE-DA-KY.pdf",
+   "ctx": "t HĐQT về việc tổ chức quản trị và bộ máy hoạt động 30/03/2026 Nghị quyết HĐQT về việc vay tài chính, đầu tư và các giao dịch của công ty 30/03/2026",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/?paged=3"
+  },
+  {
+   "title": "Báo cáo tài chính năm 2025 ( công ty mẹ)",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2026/03/BCTC-RIENG-NAM-2025-VIE.pdf",
+   "ctx": "f\" class=\"codong-name\" target=\"_blank\">Nghị quyết HĐQT về việc vay tài chính, đầu tư và các giao dịch của công ty 30/03/2026 Báo cáo thường niên 2025 24/03/2026",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/?paged=3"
+  },
+  {
+   "title": "Báo cáo tài chính năm 2025 ( Hợp nhất)",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2026/03/BCTC-HOP-NHAT-NAM-2025-VIE.pdf",
+   "ctx": "-CAO-THUONG-NIEN-2025-VIE-DA-KY.pdf\" class=\"codong-name\" target=\"_blank\">Báo cáo thường niên 2025 24/03/2026 Báo cáo tài chính năm 2025 ( công ty mẹ) 16/03/2026",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/?paged=3"
+  },
+  {
+   "title": "Thông báo mời họp Đại hội đồng cổ đông thường niên 2026",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2026/03/Thong-bao-moi-hop-va-tai-lieu-DHDCD-nam-2026.pdf",
+   "ctx": "IENG-NAM-2025-VIE.pdf\" class=\"codong-name\" target=\"_blank\">Báo cáo tài chính năm 2025 ( công ty mẹ) 16/03/2026 Báo cáo tài chính năm 2025 ( Hợp nhất) 16/03/2026",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/?paged=3"
+  },
+  {
+   "title": "Thông báo về ngày đăng ký cuối cùng thực hiện quyền cho người sở hữu chứng khoán",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2026/02/Thong-bao-ve-ngay-DKCC-thuc-hien-quyen-cho-nguoi-SHCK-1.pdf",
+   "ctx": "IE.pdf\" class=\"codong-name\" target=\"_blank\">Báo cáo tài chính năm 2025 ( Hợp nhất) 16/03/2026 Thông báo mời họp Đại hội đồng cổ đông thường niên 2026 06/03/2026",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/?paged=3"
+  },
+  {
+   "title": "Nghị quyết của Hội đồng quản trị Công ty cổ phần Dược phẩm Hà Tây ngày 10-02-2026",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2026/02/Nghi-quyet-HDQT-so-115-ngay-10-02-2026_compressed.pdf",
+   "ctx": "\">Thông báo mời họp Đại hội đồng cổ đông thường niên 2026 06/03/2026 Thông báo về ngày đăng ký cuối cùng thực hiện quyền cho người sở hữu chứng khoán 27/02/2026",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/?paged=3"
+  },
+  {
+   "title": "Thông báo về ngày đăng ký cuối cùng để thực hiện quyền tham dự đại hội",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2026/02/Thong-bao-ve-ngay-dang-ky-cuoi-cung-de-thuc-hien-quyen-tham-du-dai-hoi_compressed.pdf",
+   "ctx": "ý cuối cùng thực hiện quyền cho người sở hữu chứng khoán 27/02/2026 Nghị quyết của Hội đồng quản trị Công ty cổ phần Dược phẩm Hà Tây ngày 10-02-2026 11/02/2026",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/?paged=3"
+  },
+  {
+   "title": "Báo cáo tài chính quý 4/2025 ( Công ty mẹ)",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2026/01/BC-RIENG-Q4.2025-VIE_compressed.pdf",
+   "ctx": "ông ty cổ phần Dược phẩm Hà Tây ngày 10-02-2026 11/02/2026 Thông báo về ngày đăng ký cuối cùng để thực hiện quyền tham dự đại hội 10/02/2026",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/?paged=3"
+  },
+  {
+   "title": "Báo cáo tài chính quý 4/2025 ( hợp nhất)",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2026/01/BC-HOP-NHAT-Q4.25-VIE_compressed.pdf",
+   "ctx": "ng-name\" target=\"_blank\">Thông báo về ngày đăng ký cuối cùng để thực hiện quyền tham dự đại hội 10/02/2026 Báo cáo tài chính quý 4/2025 ( Công ty mẹ) 28/01/2026",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/?paged=3"
+  },
+  {
+   "title": "Báo cáo tình hình quản trị công ty 2025",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2026/01/Bao-cao-tinh-hinh-QTCT-2025_compressed.pdf",
+   "ctx": "E_compressed.pdf\" class=\"codong-name\" target=\"_blank\">Báo cáo tài chính quý 4/2025 ( Công ty mẹ) 28/01/2026 Báo cáo tài chính quý 4/2025 ( hợp nhất) 28/01/2026",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/?paged=3"
+  },
+  {
+   "title": "Nghị quyết của HĐQT ngày 26/12/2025",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2025/12/Nghi-quyet-HDQT-so-957-ngay-25-12-2025_compressed.pdf",
+   "ctx": "5-VIE_compressed.pdf\" class=\"codong-name\" target=\"_blank\">Báo cáo tài chính quý 4/2025 ( hợp nhất) 28/01/2026 Báo cáo tình hình quản trị công ty 2025 26/01/2026",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/?paged=3"
+  },
+  {
+   "title": "Quy chế công bố thông tin",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2025/12/1.-Quy-che-cong-bo-thong-tin.pdf",
+   "ctx": "-QTCT-2025_compressed.pdf\" class=\"codong-name\" target=\"_blank\">Báo cáo tình hình quản trị công ty 2025 26/01/2026 Nghị quyết của HĐQT ngày 26/12/2025 26/12/2025",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/?paged=3"
+  },
+  {
+   "title": "Quy chế quản lý xung đột lợi ích và giao dịch với người có liên quan",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2025/12/2.-Quy-che-quan-ly-xung-dot-loi-ich-va-GD-voi-nguoi-lien-quan.pdf",
+   "ctx": "T-so-957-ngay-25-12-2025_compressed.pdf\" class=\"codong-name\" target=\"_blank\">Nghị quyết của HĐQT ngày 26/12/2025 26/12/2025 Quy chế công bố thông tin 26/12/2025",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/?paged=3"
+  },
+  {
+   "title": "Quy trình thực hiện đánh giá kiểm toán nội bộ",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2025/12/3.-Quy-trinh-thuc-hien-danh-gia-kiem-toan-noi-bo.pdf",
+   "ctx": "in.pdf\" class=\"codong-name\" target=\"_blank\">Quy chế công bố thông tin 26/12/2025 Quy chế quản lý xung đột lợi ích và giao dịch với người có liên quan 26/12/2025",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/?paged=3"
+  },
+  {
+   "title": "Quy trình kiểm toán nội bộ",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2025/12/4.-Quy-trinh-kiem-toan-noi-bo.pdf",
+   "ctx": "g-name\" target=\"_blank\">Quy chế quản lý xung đột lợi ích và giao dịch với người có liên quan 26/12/2025 Quy trình thực hiện đánh giá kiểm toán nội bộ 26/12/2025",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/?paged=3"
+  },
+  {
+   "title": "Giấy chứng nhận đăng ký doanh nghiệp đăng ký thay đổi lần thứ 26",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2025/12/Dang-ky-doanh-nghiep-DHT-lan-thu-26.pdf",
+   "ctx": "anh-gia-kiem-toan-noi-bo.pdf\" class=\"codong-name\" target=\"_blank\">Quy trình thực hiện đánh giá kiểm toán nội bộ 26/12/2025 Quy trình kiểm toán nội bộ 26/12/2025",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/?paged=3"
+  },
+  {
+   "title": "Điều lệ tổ chức và hoạt động 2025",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2025/11/Dieu-le-to-chuc-va-hoat-dong-2025_compressed.pdf",
+   "ctx": "oi-bo.pdf\" class=\"codong-name\" target=\"_blank\">Quy trình kiểm toán nội bộ 26/12/2025 Giấy chứng nhận đăng ký doanh nghiệp đăng ký thay đổi lần thứ 26 22/12/2025",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/?paged=3"
+  },
+  {
+   "title": "Nghị quyết HĐQT ngày 11/11",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2025/11/Nghi-quyet-HDQT-so-851-ngay-11-11-2025_compressed.pdf",
+   "ctx": "df\" class=\"codong-name\" target=\"_blank\">Giấy chứng nhận đăng ký doanh nghiệp đăng ký thay đổi lần thứ 26 22/12/2025 Điều lệ tổ chức và hoạt động 2025 21/11/2025",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/?paged=3"
+  },
+  {
+   "title": "Báo cáo tài chính năm 2014 (Công ty mẹ)",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2014/cims_2F2015_3_W2_2F000000005379870_BCKT_Duoc_DHT__FINAL.doc",
+   "ctx": "4-hop-nhat-va-giai-trinh\" class=\"codong-name\" target=\"_blank\">Báo cáo tài chính năm 2014 hợp nhất và giải trình 12/03/2015 Báo cáo tài chính năm 2014 12/03/2015",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/32/?paged=30"
+  },
+  {
+   "title": "Báo cáo thường niên 2014",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2014/cims_2F2015_3_W2_2F000000005379839_DHT_Bao_cao_thuong_nien_2014.doc",
+   "ctx": "NAL.doc\" class=\"codong-name\" target=\"_blank\">Báo cáo tài chính năm 2014 (Công ty mẹ) 10/03/2015 Báo cáo tài chính hợp nhất đã được kiểm toán năm 2014 10/03/2015",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/32/?paged=30"
+  },
+  {
+   "title": "Báo cáo tài chính quý IV/2014 (hợp nhất)",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2014/cims_2F2015_2_W4_2F000000005366728_HN_Qu00FAy_IV_2014_DHT_281_29.rar",
+   "ctx": "o_thuong_nien_2014.doc\" class=\"codong-name\" target=\"_blank\">Báo cáo thường niên 2014 09/03/2015 Báo cáo tài chính công ty năm 2014 đã được kiểm toán. 04/03/2015",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/32/?paged=30"
+  },
+  {
+   "title": "Quyết định của Hội đồng Quản trị ngày 4/2/2015 về việc bổ nhiệm Phó Tổng giám đốc",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2015/04022015_DHT_Quyet%20dinh%20HDQT%20bo%20nhiem%20PTGD.pdf",
+   "ctx": "Thay đổi nhân sự 09/02/2015 Quyết định bổ nhiệm nhân sự quan trọng 05/02/2015",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/32/?paged=30"
+  },
+  {
+   "title": "Báo cáo tài chính quý IV/2014 (công ty mẹ)",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2015/cims_2F2015_1_W5_2F000000005330625_BC_26_CBTT_QIV_DPHATAY_283_29.rar",
+   "ctx": "target=\"_blank\">Quyết định bổ nhiệm nhân sự quan trọng 05/02/2015 Quyết định của Hội đồng Quản trị ngày 4/2/2015 về việc bổ nhiệm Phó Tổng giám đốc 04/02/2015",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/32/?paged=30"
+  },
+  {
+   "title": "Báo cáo quản trị công ty năm 2014",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2015/cims_2F2015_1_W5_2F000000005332152_DHT_Bao_cao_quan_tri_nam_2014.doc",
+   "ctx": "Quyết định của Hội đồng Quản trị ngày 4/2/2015 về việc bổ nhiệm Phó Tổng giám đốc 04/02/2015 Báo cáo tài chính quý IV/2014 (công ty mẹ) 27/01/2015",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/32/?paged=30"
+  },
+  {
+   "title": "Báo cáo tài chính quý III/2014",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2014/DHT_2014.10.28_a130e54_BCTC_hop_nhat_Q3_2014.rar",
+   "ctx": "\" class=\"codong-name\" target=\"_blank\">Báo cáo quản trị công ty năm 2014 27/01/2015 Báo cáo quyết toán quý 4 năm 2014 công ty cổ phần dược phẩm Hà Tây 20/01/2015",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/32/?paged=30"
+  },
+  {
+   "title": "Báo cáo tài chính quý III/2014 (công ty mẹ)",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2014/DHT_2014.10.20_a032022_BCTC_quy_3_2014.rar",
+   "ctx": "4_BCTC_hop_nhat_Q3_2014.rar\" class=\"codong-name\" target=\"_blank\">Báo cáo tài chính quý III/2014 28/10/2014 Báo cáo quyết toán hợp nhất quý 3 năm 2014 23/10/2014",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/32/?paged=30"
+  },
+  {
+   "title": "Báo cáo tài chính quý II/2015 (công ty mẹ)",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2015/DHT_2015.8.15_8f79057_Quy_2_2015.pdf",
+   "ctx": "t page-shortcode\"> Tin doanh nghiệp Lưu trữ Hồ sơ Kinh doanh Tin doanh nghiệp công bố",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/31/?paged=29"
+  },
+  {
+   "title": "Báo cáo quản trị công ty bán niên 2015",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2015/DHT_2015.8.3_45873fe_DHT_2015_08_03_1402_1_1.pdf",
+   "ctx": "\"> Báo cáo tài chính đã được soát xét 6 tháng đầu năm 2015 13/08/2015 Báo cáo quyết toán hợp nhất quý 2 năm 2015 13/08/2015",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/31/?paged=29"
+  },
+  {
+   "title": "Báo cáo tài chính quý I/2015",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2015/DHT_2015.5.14_a6e4060_Q1_HN_2015.rar",
+   "ctx": "Báo cáo quản trị 6 tháng đầu năm 2015 04/08/2015 Báo cáo quyết toán quý 2 năm 2015 20/07/2015",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/31/?paged=29"
+  },
+  {
+   "title": "Nghị quyết Đại hội đồng Cổ đông thường niên năm 2015",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2015/DHT_2015.4.24_3759b90_DHT_Nghi_Quyet_DHCD_2015.PDF",
+   "ctx": "Báo cáo quyết toán hợp nhất quý 1 năm 2015 09/05/2015 Thông báo trả cổ tức năm 2014 06/05/2015",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/31/?paged=29"
+  },
+  {
+   "title": "Báo cáo tài chính quý I/2015 (công ty mẹ)",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2015/DHT_2015.4.20_8825210_BCTC_Q1_2015.rar",
+   "ctx": "\"codong-name\" target=\"_blank\">Thông báo trả cổ tức năm 2014 06/05/2015 Nghị quyết Đại hội đồng Cổ đông thường niên năm 2015 24/04/2015",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/31/?paged=29"
+  },
+  {
+   "title": "Nghị quyết của HĐQT, báo cáo kết quả, thông báo thay đổi số lượng cổ phiếu",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2025/10/Nghi-quyet-cua-HDQT-bao-cao-KQ-thong-bao-thay-doi-SL-co-phieu_compressed.pdf",
+   "ctx": "Tin doanh nghiệp công bố Công văn về việc báo cáo kết quả phát hành cổ phiếu để tăng vốn 07/11/2025",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/2/?paged=4"
+  },
+  {
+   "title": "Báo cáo tài chính quý 3/2025 ( Công ty mẹ)",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2025/10/BC-RIENG-Q3.2025-VIE_compressed.pdf",
+   "ctx": "việc báo cáo kết quả phát hành cổ phiếu để tăng vốn 07/11/2025 Nghị quyết của HĐQT, báo cáo kết quả, thông báo thay đổi số lượng cổ phiếu 30/10/2025",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/2/?paged=4"
+  },
+  {
+   "title": "Báo cáo tài chính quý 3/2025 ( Hợp nhất)",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2025/10/BC-HOP-NHAT-Q3.25-VIE_compressed.pdf",
+   "ctx": "ame\" target=\"_blank\">Nghị quyết của HĐQT, báo cáo kết quả, thông báo thay đổi số lượng cổ phiếu 30/10/2025 Báo cáo tài chính quý 3/2025 ( Công ty mẹ) 28/10/2025",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/2/?paged=4"
+  },
+  {
+   "title": "Thông báo về ngày đăng ký cuối cùng để thực hiện quyền cho người sở hữu chứng khoán",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2025/10/Thong-bao-ve-ngay-dang-ky-cuoi-cung-de-thuc-hien-quyen_compressed.pdf",
+   "ctx": "IE_compressed.pdf\" class=\"codong-name\" target=\"_blank\">Báo cáo tài chính quý 3/2025 ( Công ty mẹ) 28/10/2025 Báo cáo tài chính quý 3/2025 ( Hợp nhất) 28/10/2025",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/2/?paged=4"
+  },
+  {
+   "title": "Thông báo về ngày đăng ký cuối cùng quyền nhận cổ phiếu phát hành",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2025/10/TB-ve-ngay-DKCC-quyen-nhan-CP-phat-hanh_compressed.pdf",
+   "ctx": "=\"_blank\">Báo cáo tài chính quý 3/2025 ( Hợp nhất) 28/10/2025 Thông báo về ngày đăng ký cuối cùng để thực hiện quyền cho người sở hữu chứng khoán 15/10/2025",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/2/?paged=4"
+  },
+  {
+   "title": "Công văn trả lời của UBCKNN về việc báo cáo phát hành cổ phiếu",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2025/10/Cong-van-tra-loi-cua-UBCKNN-ve-viec-bao-cao-phat-hanh-co-phieu.pdf",
+   "ctx": "ề ngày đăng ký cuối cùng để thực hiện quyền cho người sở hữu chứng khoán 15/10/2025 Thông báo về ngày đăng ký cuối cùng quyền nhận cổ phiếu phát hành 09/10/2025",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/2/?paged=4"
+  },
+  {
+   "title": "Nghị quyết của Hội đồng quản trị ngày 24/09/2025",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2025/09/NQHDQT-so-707-ngay-24-9-2025-da-nen.pdf",
+   "ctx": "\"_blank\">Thông báo về ngày đăng ký cuối cùng quyền nhận cổ phiếu phát hành 09/10/2025 Công văn trả lời của UBCKNN về việc báo cáo phát hành cổ phiếu 07/10/2025",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/2/?paged=4"
+  },
+  {
+   "title": "Nghị quyết ĐHĐCĐ bất thường ngày 17/9/2025 và tài liệu kèm theo",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2025/09/Nghi-quyet-DHDCD-bat-thuong-va-cac-tai-lieu-kem-theo.zip",
+   "ctx": "dong-name\" target=\"_blank\">Công văn trả lời của UBCKNN về việc báo cáo phát hành cổ phiếu 07/10/2025 Nghị quyết của Hội đồng quản trị ngày 24/09/2025 24/09/2025",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/2/?paged=4"
+  },
+  {
+   "title": "Nghị quyết họp HĐQT công ty 10-09-2025",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2025/09/Nghi-quyet-hop-HDQT-Cong-ty-10-9-2025_compressed.pdf",
+   "ctx": "ong-name\" target=\"_blank\">Nghị quyết của Hội đồng quản trị ngày 24/09/2025 24/09/2025 Nghị quyết ĐHĐCĐ bất thường ngày 17/9/2025 và tài liệu kèm theo 17/09/2025",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/2/?paged=4"
+  },
+  {
+   "title": "Báo cáo bán niên 2025 ( Công ty mẹ)",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2025/08/BC-RIENG-6T-2025-VIE.pdf",
+   "ctx": "e\" target=\"_blank\">Nghị quyết ĐHĐCĐ bất thường ngày 17/9/2025 và tài liệu kèm theo 17/09/2025 Nghị quyết họp HĐQT công ty 10-09-2025 11/09/2025",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/2/?paged=4"
+  },
+  {
+   "title": "Báo cáo bán niên 2025 ( Hợp nhất)",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2025/08/BC-HOP-NHAT-6T-2025-VIE.pdf",
+   "ctx": "y-10-9-2025_compressed.pdf\" class=\"codong-name\" target=\"_blank\">Nghị quyết họp HĐQT công ty 10-09-2025 11/09/2025 Báo cáo bán niên 2025 ( Công ty mẹ) 26/08/2025",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/2/?paged=4"
+  },
+  {
+   "title": "Thông báo mời họp ĐHĐCĐ bất thường năm 2025 và tài liệu kèm theo",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2025/08/Thong-bao-moi-hop-DHDCD-bat-thuong-nam-2025-va-cac-tai-lieu-kem-theo-1.zip",
+   "ctx": "025/08/BC-RIENG-6T-2025-VIE.pdf\" class=\"codong-name\" target=\"_blank\">Báo cáo bán niên 2025 ( Công ty mẹ) 26/08/2025 Báo cáo bán niên 2025 ( Hợp nhất) 26/08/2025",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/2/?paged=4"
+  },
+  {
+   "title": "Thông báo về ngày đăng ký cuối cùng để thực hiện quyền cho người sở hữu chứng khoán",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2025/07/MX-M362N_20250731_153315_compressed.pdf",
+   "ctx": "=\"codong-name\" target=\"_blank\">Báo cáo bán niên 2025 ( Hợp nhất) 26/08/2025 Thông báo mời họp ĐHĐCĐ bất thường năm 2025 và tài liệu kèm theo 25/08/2025",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/2/?paged=4"
+  },
+  {
+   "title": "Báo cáo tình hình quản trị 6 tháng năm 2025",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2025/07/Bao-cao-tinh-hinh-quan-tri-Cong-ty-6-thang-2025._compressed.pdf",
+   "ctx": "mời họp ĐHĐCĐ bất thường năm 2025 và tài liệu kèm theo 25/08/2025 Thông báo về ngày đăng ký cuối cùng để thực hiện quyền cho người sở hữu chứng khoán 31/07/2025",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/2/?paged=4"
+  },
+  {
+   "title": "Bảng cung cấp thông tin về quản trị công ty 2025",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2025/07/Bang-cung-cap-thong-tin-ve-QT-Cong-ty-so-573-ngay-29-7-2025_compressed.pdf",
+   "ctx": "t=\"_blank\">Thông báo về ngày đăng ký cuối cùng để thực hiện quyền cho người sở hữu chứng khoán 31/07/2025 Báo cáo tình hình quản trị 6 tháng năm 2025 29/07/2025",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/2/?paged=4"
+  },
+  {
+   "title": "Nghị quyết HĐQT ngày 24/07/2025",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2025/07/Nghi-quyet-HDQT-so-566-ngay-24-7-2025_compressed.pdf",
+   "ctx": "class=\"codong-name\" target=\"_blank\">Báo cáo tình hình quản trị 6 tháng năm 2025 29/07/2025 Bảng cung cấp thông tin về quản trị công ty 2025 29/07/2025",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/2/?paged=4"
+  },
+  {
+   "title": "Thông báo về ngày đăng ký cuối cùng để thực hiện quyền dự họp Đại hội đồng cổ đông bất thường năm 2025",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2025/07/Thong-bao-ve-ngay-dang-ky-cuoi-cung-de-dai-hoi_compressed.pdf",
+   "ctx": "-2025_compressed.pdf\" class=\"codong-name\" target=\"_blank\">Bảng cung cấp thông tin về quản trị công ty 2025 29/07/2025 Nghị quyết HĐQT ngày 24/07/2025 25/07/2025",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/2/?paged=4"
+  },
+  {
+   "title": "Báo cáo tài chính quý II/2025 ( công ty mẹ)",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2025/07/BC-RIENG-Q2.25-TV.pdf",
+   "ctx": "nk\">Nghị quyết HĐQT ngày 24/07/2025 25/07/2025 Thông báo về ngày đăng ký cuối cùng để thực hiện quyền dự họp Đại hội đồng cổ đông bất thường năm 2025 25/07/2025",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/2/?paged=4"
+  },
+  {
+   "title": "Báo cáo tài chính quý II/2025 ( hợp nhất)",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2025/07/BC-HOP-NHAT-Q2.25-TV.pdf",
+   "ctx": "o về ngày đăng ký cuối cùng để thực hiện quyền dự họp Đại hội đồng cổ đông bất thường năm 2025 25/07/2025 Báo cáo tài chính quý II/2025 ( công ty mẹ) 23/07/2025",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/2/?paged=4"
+  },
+  {
+   "title": "Nghị quyết HĐQT ngày 13/5/2025",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2025/05/Nghi-quyet-HDQT-ngay-13-05-2025_compressed.pdf",
+   "ctx": "t page-shortcode\"> Tin doanh nghiệp Lưu trữ Hồ sơ Kinh doanh Tin doanh nghiệp công bố",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/3/?paged=5"
+  },
+  {
+   "title": "Công bố thông tin bất thường ngày 9/5/2025",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2025/05/MX-M362N_20250509_112519_compressed.pdf",
+   "ctx": "Tin doanh nghiệp công bố Nghị quyết HĐQT ngày 13/5/2025 13/05/2025",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/3/?paged=5"
+  },
+  {
+   "title": "Báo cáo tài chính Quý I/2025 ( Công ty mẹ)",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2025/04/BC-RIENG-TIENG-VIET_compressed.pdf",
+   "ctx": "y-13-05-2025_compressed.pdf\" class=\"codong-name\" target=\"_blank\">Nghị quyết HĐQT ngày 13/5/2025 13/05/2025 Công bố thông tin bất thường ngày 9/5/2025 09/05/2025",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/3/?paged=5"
+  },
+  {
+   "title": "Báo cáo tài chính Quý 1/2025 ( Hợp nhất)",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2025/04/BC-HOP-NHAT-TV-Q1-2025.pdf",
+   "ctx": "_compressed.pdf\" class=\"codong-name\" target=\"_blank\">Công bố thông tin bất thường ngày 9/5/2025 09/05/2025 Báo cáo tài chính Quý I/2025 ( Công ty mẹ) 24/04/2025",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/3/?paged=5"
+  },
+  {
+   "title": "Nghị quyết ĐHĐCĐ thường niên năm 2025 và tài liệu kèm theo",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2025/03/Nghi-quyet-DHDCD-thuong-nien-2025-va-cac-tai-lieu-kem-theo.zip",
+   "ctx": "ET_compressed.pdf\" class=\"codong-name\" target=\"_blank\">Báo cáo tài chính Quý I/2025 ( Công ty mẹ) 24/04/2025 Báo cáo tài chính Quý 1/2025 ( Hợp nhất) 24/04/2025",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/3/?paged=5"
+  },
+  {
+   "title": "Nghị quyết HĐQT công ty ngày 14/04/2025",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2025/04/Nghi-quyet-cua-Hoi-dong-quan-tri_compressed.pdf",
+   "ctx": "f\" class=\"codong-name\" target=\"_blank\">Báo cáo tài chính Quý 1/2025 ( Hợp nhất) 24/04/2025 Nghị quyết ĐHĐCĐ thường niên năm 2025 và tài liệu kèm theo 15/04/2025",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/3/?paged=5"
+  },
+  {
+   "title": "Báo cáo thường niên 2024",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2025/03/BAO-CAO-THUONG-NIEN-2024_compressed.pdf",
+   "ctx": "ip\" class=\"codong-name\" target=\"_blank\">Nghị quyết ĐHĐCĐ thường niên năm 2025 và tài liệu kèm theo 15/04/2025 Nghị quyết HĐQT công ty ngày 14/04/2025 15/04/2025",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/3/?paged=5"
+  },
+  {
+   "title": "Tài liệu ĐHĐCĐ thường niên năm 2025",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2025/04/Tai-lieu-DHDCD-thuong-nien-nam-2025.zip",
+   "ctx": "cua-Hoi-dong-quan-tri_compressed.pdf\" class=\"codong-name\" target=\"_blank\">Nghị quyết HĐQT công ty ngày 14/04/2025 15/04/2025 Báo cáo thường niên 2024 26/03/2025",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/3/?paged=5"
+  },
+  {
+   "title": "Báo cáo tài chính năm 2024 ( Công ty mẹ)",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2025/03/BCTC-RIENG-2024_merged.pdf",
+   "ctx": "/BAO-CAO-THUONG-NIEN-2024_compressed.pdf\" class=\"codong-name\" target=\"_blank\">Báo cáo thường niên 2024 26/03/2025 Tài liệu ĐHĐCĐ thường niên năm 2025 21/03/2025",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/3/?paged=5"
+  },
+  {
+   "title": "Báo cáo tài chính năm 2024 ( Hợp nhất)",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2025/03/BCTC-HOP-NHAT-2024_merged_compressed.pdf",
+   "ctx": "thuong-nien-nam-2025.zip\" class=\"codong-name\" target=\"_blank\">Tài liệu ĐHĐCĐ thường niên năm 2025 21/03/2025 Báo cáo tài chính năm 2024 ( Công ty mẹ) 18/03/2025",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/3/?paged=5"
+  },
+  {
+   "title": "Nghị quyết HĐQT Công ty ngày 13/3/2025",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2025/03/Nghi-quyet-HDQT-so-231-ngay-13-03-2025_compressed.pdf",
+   "ctx": "-2024_merged.pdf\" class=\"codong-name\" target=\"_blank\">Báo cáo tài chính năm 2024 ( Công ty mẹ) 18/03/2025 Báo cáo tài chính năm 2024 ( Hợp nhất) 18/03/2025",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/3/?paged=5"
+  },
+  {
+   "title": "Nghị quyết HĐQT Công ty Cổ phần Dược phẩm Hà Tây",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2025/02/MX-M362N_20250221_104632_compressed.pdf",
+   "ctx": "=\"codong-item\"> Nghị quyết HĐQT Công ty ngày 13/3/2025 13/03/2025 Quyết định về việc hoàn thuế 05/03/2025",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/3/?paged=5"
+  },
+  {
+   "title": "Thông báo về ngày đăng ký cuối cùng để thực hiện quyền dự họp Đại hội đồng cổ đông thường niên 2025",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2025/02/MX-M362N_20250221_105006_compressed.pdf",
+   "ctx": "lass=\"codong-item\"> Quyết định về việc hoàn thuế 05/03/2025 Nghị quyết HĐQT Công ty Cổ phần Dược phẩm Hà Tây 21/02/2025",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/3/?paged=5"
+  },
+  {
+   "title": "Báo cáo kết quả giao dịch cổ phiếu/ chứng chỉ quỹ/ chứng quyền có bảo đảm của người nội bộ và người có liên quan của người nội bộ",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2025/02/MX-M362N_20250213_172142_compressed.pdf",
+   "ctx": " HĐQT Công ty Cổ phần Dược phẩm Hà Tây 21/02/2025 Thông báo về ngày đăng ký cuối cùng để thực hiện quyền dự họp Đại hội đồng cổ đông thường niên 2025 21/02/2025",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/3/?paged=5"
+  },
+  {
+   "title": "Báo cáo kết quả giao dịch cổ phiếu – Đặng Thúy Hòa",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2025/02/MX-M362N_20250207_190658_compressed.pdf",
+   "ctx": "iên 2025 21/02/2025 Báo cáo kết quả giao dịch cổ phiếu/ chứng chỉ quỹ/ chứng quyền có bảo đảm của người nội bộ và người có liên quan của người nội bộ 13/02/2025",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/3/?paged=5"
+  },
+  {
+   "title": "Thông báo giao dịch cổ phiếu/ chứng chỉ quỹ/ chứng quyền có bảo đảm của người nội bộ và người có liên quan của người nội bộ",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2025/02/MX-M362N_20250205_172423_compressed.pdf",
+   "ctx": "chỉ quỹ/ chứng quyền có bảo đảm của người nội bộ và người có liên quan của người nội bộ 13/02/2025 Báo cáo kết quả giao dịch cổ phiếu – Đặng Thúy Hòa 07/02/2025",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/3/?paged=5"
+  },
+  {
+   "title": "Báo cáo kết quả giao dịch cổ phiếu – Ngô Thị Xuân",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2025/01/Bao-cao-ket-qua-GD-co-phieu_compressed.pdf",
+   "ctx": " Đặng Thúy Hòa 07/02/2025 Thông báo giao dịch cổ phiếu/ chứng chỉ quỹ/ chứng quyền có bảo đảm của người nội bộ và người có liên quan của người nội bộ 05/02/2025",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/3/?paged=5"
+  },
+  {
+   "title": "Bảng cung cấp thông tin về quản trị công ty",
+   "url": "https://hataphar.com.vn/wp-content/uploads/2025/01/Bang-cung-cap-thong-tin-ve-quan-tri-Cong-ty_compressed.pdf",
+   "ctx": " chỉ quỹ/ chứng quyền có bảo đảm của người nội bộ và người có liên quan của người nội bộ 05/02/2025 Báo cáo kết quả giao dịch cổ phiếu – Ngô Thị Xuân 24/01/2025",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/3/?paged=5"
+  },
+  {
+   "title": "Báo cáo tài chính năm 2015 (Công ty mẹ)",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2015/DHT_2016.3.2_22fd8b4_bao_cao_tai_chinh_da_duoc_kiem_toan_2015.pdf",
+   "ctx": "/div> Tin doanh nghiệp công bố Báo cáo thường niên 2015 03/03/2016",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/30/?paged=28"
+  },
+  {
+   "title": "Báo cáo tài chính quý IV/2015",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2015/DHT_2016.2.5_ffa0dfc_HNQ4_2015.rar",
+   "ctx": "Báo cáo thường niên năm 2015 01/03/2016 Báo cáo quyết toán hợp nhất Q4 2015 05/02/2016",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/30/?paged=28"
+  },
+  {
+   "title": "Báo cáo quản trị công ty năm 2015",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2015/DHT_2016.2.2_5575727_Bao_cao_tinh_hinh_quan_tri_2016_signed.docx",
+   "ctx": "Báo cáo quyết toán hợp nhất Q4 2015 05/02/2016 Báo cáo tài chính quý IV/2015 05/02/2016",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/30/?paged=28"
+  },
+  {
+   "title": "Báo cáo tài chính quý IV/2015 (công ty mẹ)",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2015/DHT_2016.1.21_bca7348_Gui_HNX.rar",
+   "ctx": "6.2.5_ffa0dfc_HNQ4_2015.rar\" class=\"codong-name\" target=\"_blank\">Báo cáo tài chính quý IV/2015 05/02/2016 Báo cáo quản trị công ty năm 2015 02/02/2016",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/30/?paged=28"
+  },
+  {
+   "title": "Quyết định Hội đồng quản trị ngày 19/11/2015",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2015/DHT_2015.11.24_05ec9ca_DHT.PDF",
+   "ctx": "016.1.21_bca7348_Gui_HNX.rar\" class=\"codong-name\" target=\"_blank\">Báo cáo tài chính quý IV/2015 (công ty mẹ) 21/01/2016 Báo cáo quyết toán quý 4/2015 20/01/2016",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/30/?paged=28"
+  },
+  {
+   "title": "Quyết định của Hội đồng Quản trị ngày 19/11/2017 về việc tạm ứng cổ tức năm 2015",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2015/24112015_DHT_Quyet%20dinh%20HDQT%20ve%20viec%20tam%20ung%20co%20tuc%20nam%202015.PDF",
+   "ctx": "com.vn/wp-content/uploads/\" class=\"codong-name\" target=\"_blank\">Báo cáo quyết toán quý 4/2015 20/01/2016 Quyết định Hội đồng quản trị ngày 19/11/2015 25/11/2015",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/30/?paged=28"
+  },
+  {
+   "title": "Báo cáo tài chính quý III/2015",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2015/DHT_2015.10.29_4e916bc_HN_Q3_da_ky.rar",
+   "ctx": "ng quản trị ngày 19/11/2015 25/11/2015 Quyết định của Hội đồng Quản trị ngày 19/11/2017 về việc tạm ứng cổ tức năm 2015 24/11/2015",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/30/?paged=28"
+  },
+  {
+   "title": "Báo cáo tài chính quý III/2015 (công ty mẹ)",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2015/DHT_2015.10.23_4135947_DHT.rar",
+   "ctx": "dong-name\" target=\"_blank\">Quyết định của Hội đồng Quản trị ngày 19/11/2017 về việc tạm ứng cổ tức năm 2015 24/11/2015 Báo cáo tài chính quý III/2015 29/10/2015",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/30/?paged=28"
+  },
+  {
+   "title": "Báo cáo tài chính quý II/2015",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2015/DHT_2015.8.19_054e793_DHT.rar",
+   "ctx": "div class=\"codong-item\"> Báo cáo quyết toán hợp nhất quý 3 năm 2015 15/10/2015 Báo cáo quyết toán quý 3 năm 2015 15/10/2015",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/30/?paged=28"
+  },
+  {
+   "title": "Báo cáo tài chính bán niên năm 2015",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2015/DHT_2015.8.17_0e3f026_Soat_Xet_hop_nhat.rar",
+   "ctx": "Báo cáo quyết toán quý 3 năm 2015 15/10/2015 Báo cáo tài chính quý II/2015 19/08/2015",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/30/?paged=28"
+  },
+  {
+   "title": "Báo cáo tài chính bán niên năm 2015 (công ty mẹ)",
+   "url": "https://hataphar.com.vn/wp-content/uploads/images/codong/2015/DHT_2015.8.17_d6f8b12_Soat_Xet_cty_me.pdf",
+   "ctx": "/2015/DHT_2015.8.19_054e793_DHT.rar\" class=\"codong-name\" target=\"_blank\">Báo cáo tài chính quý II/2015 19/08/2015 Báo cáo tài chính bán niên năm 2015 17/08/2015",
+   "page": "https://hataphar.com.vn/thong-tin-co-dong/page/30/?paged=28"
+  }
+ ]
+}

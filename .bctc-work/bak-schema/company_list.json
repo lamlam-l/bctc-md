@@ -1,0 +1,5171 @@
+{
+ "meta": {
+  "created_at": "2026-12-25T09:14:18.507Z",
+  "criteria": {
+   "min_market_cap_vnd": 1000000000000,
+   "min_avg_volume": 1000
+  },
+  "updated_at": "2026-12-25T09:21:50.738Z"
+ },
+ "sources": {
+  "companies": [
+   {
+    "name": "TradingView",
+    "url": "https://scanner.tradingview.com/vietnam/scan",
+    "used_for": "KLGD bình quân 30 phiên, đối chiếu vốn hóa",
+    "last_used": "2026-12-25"
+   },
+   {
+    "name": "VNDirect",
+    "url": "https://api-finfo.vndirect.com.vn/v4/stocks",
+    "used_for": "tên, sàn, ngày niêm yết",
+    "last_used": "2026-12-25"
+   },
+   {
+    "name": "VNDirect",
+    "url": "https://api-finfo.vndirect.com.vn/v4/ratios/latest",
+    "used_for": "vốn hóa",
+    "last_used": "2026-12-25"
+   }
+  ],
+  "files": [
+   {
+    "name": "CafeF",
+    "url": "https://cafef.vn/du-lieu/Ajax/PageNew/FileBCTC.ashx",
+    "used_for": "link BCTC",
+    "last_used": "2026-12-25"
+   },
+   {
+    "name": "Vietstock",
+    "url": "https://finance.vietstock.vn/data/getdocument",
+    "used_for": "link BCTC",
+    "last_used": "2026-12-25"
+   },
+   {
+    "name": "Web công ty HPG",
+    "url": "https://www.hoaphat.com.vn/quan-he-co-dong/bao-cao-tai-chinh",
+    "used_for": "link BCTC chính thức",
+    "last_used": "2026-12-25"
+   },
+   {
+    "name": "Web công ty VNM",
+    "url": "https://www.vinamilk.com.vn/investor/reports/financial",
+    "used_for": "link BCTC chính thức",
+    "last_used": "2026-12-25"
+   },
+   {
+    "name": "Web công ty TCB",
+    "url": "https://techcombank.com/nha-dau-tu/thong-tin-tai-chinh/bao-cao-tai-chinh-vas",
+    "used_for": "link BCTC chính thức",
+    "last_used": "2026-12-25"
+   }
+  ]
+ },
+ "companies": [
+  {
+   "symbol": "HPG",
+   "reports": [
+    {
+     "year": 2026,
+     "period": "Q3",
+     "scope": "HN",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2026/11/bao-cao-tai-chinh-hop-nhat-quy-iii-2026.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2026/BCTC/VN/QUY%203/HPG_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/HPG_202610292020HPG2020BCTC20hop20nhat20Quy203202620va20giai20trinhda20nen_30102026143404.pdf?v=1793345646090",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính hợp nhất Quý III/2026"
+    },
+    {
+     "year": 2026,
+     "period": "Q3",
+     "scope": "R",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2026/10/20261029-hpg-bctc-cong-ty-me-quy-3-2026-va-giai-trinh.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2026/BCTC/VN/QUY%203/HPG_Baocaotaichinh_Q3_2026_Congtyme.pdf?ver=2c57ba51",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/HPG_202610292020HPG2020BCTC20Cong20ty20me20Quy203202620va20giai20trinh_30102026143413.pdf?v=1793345655188",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính riêng Quý III/2026"
+    },
+    {
+     "year": 2026,
+     "period": "Q2",
+     "scope": "HN",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2026/07/20260730-hpg-bctc-hop-nhat-quy-2-2026-va-giai-trinh.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2026/BCTC/VN/QUY%202/HPG_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/HPG_202607302020HPG2020BCTC20hop20nhat20Quy202202620va20giai20trinh_31072026084849.pdf?v=1785462531052",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính hợp nhất Quý II/2026"
+    },
+    {
+     "year": 2026,
+     "period": "Q2",
+     "scope": "R",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2026/08/20260730-hpg-bctc-cong-ty-me-quy-2-2026-va-giai-trinh-2.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2026/BCTC/VN/QUY%202/HPG_Baocaotaichinh_Q2_2026_Congtyme.pdf?ver=fc4c80c2",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/HPG_202607302020HPG2020BCTC20Cong20ty20me20Quy202202620va20giai20trinh_31072026084824.pdf?v=1785462505937",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính riêng Quý II/2026"
+    },
+    {
+     "year": 2026,
+     "period": "Q1",
+     "scope": "HN",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2026/04/bctc-hop-nhat-quy-i-2026.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2026/BCTC/VN/QUY%201/HPG_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/20260429_-_HPG_-_Bao_cao_tai_chinh_hop_nhat_Q1.2026_giai_trinh_1777877739.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính hợp nhất Quý I/2026"
+    },
+    {
+     "year": 2026,
+     "period": "Q1",
+     "scope": "R",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2026/04/20260429-hpg-bctc-rieng-cong-ty-me-quy1-2026.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2026/BCTC/VN/QUY%201/HPG_Baocaotaichinh_Q1_2026_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/20260429_-_HPG_-_BCTC_rieng_Cong_ty_me_Quy1.2026_1777460005.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính riêng Quý I/2026"
+    },
+    {
+     "year": 2025,
+     "period": "CN",
+     "scope": "HN",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2026/03/20260327-hpg-bctc-hop-nhat-nam-2025-sau-kiem-toan.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2025/BCTC/VN/NAM/HPG_Baocaotaichinh_2025_Kiemtoan_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/20260327_-_HPG_-_BCTC_hop_nhat_nam_2025_sau_kiem_toan_1774868465.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC hợp nhất năm 2025 sau kiểm toán",
+     "audited": true
+    },
+    {
+     "year": 2025,
+     "period": "CN",
+     "scope": "R",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2026/03/20260327-hpg-bctc-cong-ty-me-sau-kiem-toan-nam-2025-1.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2025/BCTC/VN/NAM/HPG_Baocaotaichinh_2025_Kiemtoan_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/20260327_-_HPG_-_BCTC_Cong_ty_me_sau_kiem_toan_nam_2025_1774869041.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC Công ty mẹ sau kiểm toán năm 2025",
+     "audited": true
+    },
+    {
+     "year": 2025,
+     "period": "Q4",
+     "scope": "HN",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2026/01/20260130-hpg-bao-cao-tai-chinh-hop-nhat-va-giai-trinh-q4-2025.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2025/BCTC/VN/QUY%204/HPG_Baocaotaichinh_Q4_2025_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/20260130_-_HPG_-_Bao_cao_tai_chinh_hop_nhat_va_giai_trinh_Q4.2025_1769786842.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính hợp nhất Qúy IV năm 2025"
+    },
+    {
+     "year": 2025,
+     "period": "Q4",
+     "scope": "R",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2026/01/20260130-hpg-bao-cao-tai-chinh-rieng-cong-ty-me-va-giai-trinh-q4-2025.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2025/BCTC/VN/QUY%204/HPG_Baocaotaichinh_Q4_2025_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/20260130_-_HPG_-_Bao_cao_tai_chinh_rieng_Cong_ty_me_va_giai_trinh_Q4.2025_1769787229.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính riêng Qúy IV năm 2025"
+    },
+    {
+     "year": 2025,
+     "period": "Q3",
+     "scope": "HN",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2025/11/20251029-hpg-bao-cao-tai-chinh-hop-nhat-quy-iii-2025.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/20251029-hpg-bao-cao-tai-chinh-hop-nhat-quy-iii-2025_1761970720.pdf",
+       "source": "cafef",
+       "official": false
+      },
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2025/BCTC/VN/QUY%203/HPG_Baocaotaichinh_Q3_2025_Hopnhat.zip",
+       "source": "vietstock",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính hợp nhất Qúy III năm 2025"
+    },
+    {
+     "year": 2025,
+     "period": "Q3",
+     "scope": "R",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2026/01/bctc-rieng-q3-2025-fn.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2025/BCTC/VN/QUY%203/HPG_Baocaotaichinh_Q3_2025_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/HPG_Baocaotaichinh_Q3_2025_Congtyme_01112025110845.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính riêng Qúy III năm 2025"
+    },
+    {
+     "year": 2025,
+     "period": "Q2",
+     "scope": "HN",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2025/07/bao-cao-tai-chinh-hop-nhat-quy-ii-2025.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2025/BCTC/VN/QUY%202/HPG_Baocaotaichinh_Q2_2025_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/HPG_Baocaotaichinh_Q2_2025_Hopnhat_31072025163003.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính hợp nhất Qúy II năm 2025"
+    },
+    {
+     "year": 2025,
+     "period": "Q2",
+     "scope": "R",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2025/07/bao-cao-tai-chinh-rieng-quy-ii-2025-1.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2025/BCTC/VN/QUY%202/HPG_Baocaotaichinh_Q2_2025_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính riêng Qúy II năm 2025"
+    },
+    {
+     "year": 2025,
+     "period": "Q1",
+     "scope": "HN",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2025/04/bao-cao-tai-chinh-hop-nhat-quy-i-2025.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2025/BCTC/VN/QUY%201/HPG_Baocaotaichinh_Q1_2025_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/00032098765432098763ctcp-tp-on-ha-pht28042025-000000bo-co-ti-chnh-hp-nht-qu.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính hợp nhất Qúy I năm 2025"
+    },
+    {
+     "year": 2025,
+     "period": "Q1",
+     "scope": "R",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2025/04/bao-cao-tai-chinh-rieng-quy-i-2025.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2025/BCTC/VN/QUY%201/HPG_Baocaotaichinh_Q1_2025_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính Công ty mẹ Qúy I năm 2025"
+    },
+    {
+     "year": 2024,
+     "period": "CN",
+     "scope": "HN",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2025/03/bao-cao-tai-chinh-hop-nhat-nam-2024-da-kiem-toan-1.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/hpg_22042025091855.pdf",
+       "source": "cafef",
+       "official": false
+      },
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2024/BCTC/VN/NAM/HPG_Baocaotaichinh_2024_Kiemtoan_Hopnhat.zip",
+       "source": "vietstock",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính hợp nhất năm 2024"
+    },
+    {
+     "year": 2024,
+     "period": "CN",
+     "scope": "R",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2025/03/bao-cao-tai-chinh-cong-ty-me-nam-2024-da-kiem-toan-1.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2024/BCTC/VN/NAM/HPG_Baocaotaichinh_2024_Kiemtoan_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/0004773662551440329ctcp-tp-on-ha-pht29032025-000000bo-co-ti-chnh-m-nm.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính Công ty mẹ năm 2024"
+    },
+    {
+     "year": 2024,
+     "period": "Q4",
+     "scope": "HN",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2025/02/bao-cao-tai-chinh-hop-nhat-quy-4-2024.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2024/BCTC/VN/QUY%204/HPG_Baocaotaichinh_Q4_2024_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/HPG_24Q4_BCTC_HN.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính hợp nhất Quý IV năm 2024"
+    },
+    {
+     "year": 2024,
+     "period": "Q4",
+     "scope": "R",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2025/02/bao-cao-tai-chinh-cong-ty-me-quy-iv.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2024/BCTC/VN/QUY%204/HPG_Baocaotaichinh_Q4_2024_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/HPG_Baocaotaichinh_Q4_2024_Congtyme_07022025160410.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính riêng Công ty mẹ Quý IV năm 2024"
+    },
+    {
+     "year": 2024,
+     "period": "Q3",
+     "scope": "HN",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2024/10/bao-cao-tai-chinh-hop-nhat-quy-iii-2024.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2024/BCTC/VN/QUY%203/HPG_Baocaotaichinh_Q3_2024_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/HPG_HN_26112024150825.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính hợp nhất Qúy III năm 2024"
+    },
+    {
+     "year": 2024,
+     "period": "Q3",
+     "scope": "R",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2024/10/bao-cao-tai-chinh-rieng-quy-iii-2024.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2024/BCTC/VN/QUY%203/HPG_Baocaotaichinh_Q3_2024_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/HPG_M_26112024150616.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính Công ty mẹ Qúy III năm 2024"
+    },
+    {
+     "year": 2024,
+     "period": "Q2",
+     "scope": "HN",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2024/07/20240731-hpg-bao-cao-tai-chinh-hop-nhat-qii-2024.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2024/BCTC/VN/QUY%202/HPG_Baocaotaichinh_Q2_2024_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/00021880293619424055ctcp-tp-on-ha-pht31072024-165856bo-co-ti-chnh-hp-nht-qu-2-nm-2024.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính hợp nhất Qúy II năm 2024"
+    },
+    {
+     "year": 2024,
+     "period": "Q2",
+     "scope": "R",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2024/07/bao-cao-tai-chinh-rieng-qii-2024.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2024/BCTC/VN/QUY%202/HPG_Baocaotaichinh_Q2_2024_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/00021880293619424055ctcp-tp-on-ha-pht31072024-165452bo-co-ti-chnh-m-qu-2-2024.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính riêng Qúy II năm 2024"
+    },
+    {
+     "year": 2024,
+     "period": "Q1",
+     "scope": "HN",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2024/04/20240425-hpg-bao-cao-tai-chinh-hop-nhat-qi-2024.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2024/BCTC/VN/QUY%201/HPG_Baocaotaichinh_Q1_2024_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/0002099802371541502ctcp-tp-on-ha-pht25042024-165957bo-co-ti-chnh-hp-nht-qu.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính hợp nhất Qúy I năm 2024"
+    },
+    {
+     "year": 2024,
+     "period": "Q1",
+     "scope": "R",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2024/04/20240425-hpg-bctc-rieng-q1-2024.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2024/BCTC/VN/QUY%201/HPG_Baocaotaichinh_Q1_2024_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/0002099802371541502ctcp-tp-on-ha-pht25042024-164028bo-co-ti-chnh-m-qu.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo riêng Công ty mẹ Qúy I năm 2024"
+    },
+    {
+     "year": 2023,
+     "period": "CN",
+     "scope": "HN",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2024/03/bctc-hop-nhat-nam-2023-kiem-toan.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2023/BCTC/VN/NAM/HPG_Baocaotaichinh_2023_Kiemtoan_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/0004117259552042161ctcp-tp-on-ha-pht25032024-115456.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính hợp nhất năm 2023 sau kiểm toán",
+     "audited": true
+    },
+    {
+     "year": 2023,
+     "period": "CN",
+     "scope": "R",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2024/03/20240322-hpg-bctc-rieng-nam-2023-da-kiem-toan.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2023/BCTC/VN/NAM/HPG_Baocaotaichinh_2023_Kiemtoan_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/0004117259552042161ctcp-tp-on-ha-pht25032024-113917.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo riêng Công ty mẹ năm 2023 sau kiểm toán",
+     "audited": true
+    },
+    {
+     "year": 2023,
+     "period": "Q4",
+     "scope": "HN",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2024/01/20240130-hpg-bao-cao-hop-nhat-quy-iv-2024.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2023/BCTC/VN/QUY%204/HPG_Baocaotaichinh_Q4_2023_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/0014822134387351778ctcp-tp-on-ha-pht30012024-165708.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính hợp nhất Qúy IV năm 2023"
+    },
+    {
+     "year": 2023,
+     "period": "Q4",
+     "scope": "R",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2024/01/20240130-hpg-bao-cao-rieng-congty-me-quy-iv-2024.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2023/BCTC/VN/QUY%204/HPG_Baocaotaichinh_Q4_2023_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/0014822134387351778ctcp-tp-on-ha-pht30012024-165100.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo riêng Công ty mẹ Qúy IV năm 2023"
+    },
+    {
+     "year": 2023,
+     "period": "Q3",
+     "scope": "HN",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2023/10/20231027-hpg-bao-cao-tai-chinh-hop-nhat-q3-2023.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2023/BCTC/VN/QUY%203/HPG_Baocaotaichinh_Q3_2023_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/0001384083044982699ctcp-tp-on-ha-pht28102023-112530.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính hợp nhất Qúy III năm 2023"
+    },
+    {
+     "year": 2023,
+     "period": "Q3",
+     "scope": "R",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2023/10/20231027-hpg-bao-cao-tai-chinh-rieng-q3-2023.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2023/BCTC/VN/QUY%203/HPG_Baocaotaichinh_Q3_2023_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/0001384083044982699ctcp-tp-on-ha-pht28102023-110459.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính tiêng Công ty mẹ Qúy III năm 2023"
+    },
+    {
+     "year": 2023,
+     "period": "Q2",
+     "scope": "HN",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2023/07/bao-cao-tai-chinh-hop-nhat-qii-2023-mai.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2023/BCTC/VN/QUY%202/HPG_Baocaotaichinh_Q2_2023_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính hợp nhất Quý II năm 2023"
+    },
+    {
+     "year": 2023,
+     "period": "Q2",
+     "scope": "R",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2023/07/20230728-hpg-bctc-rieng-cong-ty-me-q2-2023.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2023/BCTC/VN/QUY%202/HPG_Baocaotaichinh_Q2_2023_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/0001977261492832427ctcp-tp-on-ha-pht28072023-115622.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính riêng Công ty mẹ Quý II năm 2023"
+    },
+    {
+     "year": 2023,
+     "period": "Q1",
+     "scope": "HN",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2023/07/bao-cao-tai-chinh-hop-nhat-quy-i-2023.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2023/BCTC/VN/QUY%201/HPG_Baocaotaichinh_Q1_2023_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/00034602076124567475ctcp-tp-on-ha-pht28042023-150348.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính hợp nhất Qúy I năm 2023"
+    },
+    {
+     "year": 2023,
+     "period": "Q1",
+     "scope": "R",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2023/04/20230428-hpg-bctc-rieng-q1-2023.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2023/BCTC/VN/QUY%201/HPG_Baocaotaichinh_Q1_2023_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/00034602076124567475ctcp-tp-on-ha-pht28042023-142944.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính riêng Công ty mẹ Qúy I năm 2023"
+    },
+    {
+     "year": 2022,
+     "period": "CN",
+     "scope": "HN",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2023/03/20220320-hpg-bao-cao-tai-chinh-hop-nhat-sau-kiem-toan-nam-2022.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2022/BCTC/VN/NAM/HPG_Baocaotaichinh_2022_Kiemtoan_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/00032954358213873785ctcp-tp-on-ha-pht20032023-103839.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính hợp nhất năm 2022"
+    },
+    {
+     "year": 2022,
+     "period": "CN",
+     "scope": "R",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2023/03/20220320-hpg-bao-cao-tai-chinh-rieng-sau-kiem-toan-nam-2022.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2022/BCTC/VN/NAM/HPG_Baocaotaichinh_2022_Kiemtoan_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/00032954358213873785ctcp-tp-on-ha-pht20032023-111620.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính riêng Công ty mẹ năm 2022"
+    },
+    {
+     "year": 2022,
+     "period": "Q4",
+     "scope": "HN",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2023/02/bao-cao-tai-chinh-hop-nhat-quy-4-2022.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2022/BCTC/VN/QUY%204/HPG_Baocaotaichinh_Q4_2022_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/ctcp-tp-on-ha-pht30012023-174925.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính hợp nhất Quý IV năm 2022"
+    },
+    {
+     "year": 2022,
+     "period": "Q4",
+     "scope": "R",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2023/01/2023301030-hpg-bao-cao-tai-chinh-rieng-quy-iv-2022.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2022/BCTC/VN/QUY%204/HPG_Baocaotaichinh_Q4_2022_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/ctcp-tp-on-ha-pht30012023-172501.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính Công ty mẹ Quý IV năm 2022"
+    },
+    {
+     "year": 2022,
+     "period": "Q3",
+     "scope": "HN",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2022/10/22021028-hpg-bao-cao-tai-chinh-hop-nhat-quy-iii-2022.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2022/BCTC/VN/QUY%203/HPG_Baocaotaichinh_Q3_2022_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/HPG_22Q3_BCTC_HN.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính hợp nhất Qúy III năm 2022"
+    },
+    {
+     "year": 2022,
+     "period": "Q3",
+     "scope": "R",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2022/10/20221028-hpg-bao-cao-tai-chinh-rieng-cong-ty-me-quy-iii-2022.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2022/BCTC/VN/QUY%203/HPG_Baocaotaichinh_Q3_2022_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/HPG_22Q3_BCTC_M.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính riêng Công ty mẹ quý III năm 2022"
+    },
+    {
+     "year": 2022,
+     "period": "Q2",
+     "scope": "HN",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2022/07/ba-o-ca-o-ta-i-chi-nh-ho-p-nha-t-quy-ii-2022.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2022/BCTC/VN/QUY%202/HPG_Baocaotaichinh_Q2_2022_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/2022/HPG_22Q2_BCTC_HN.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính hợp nhất Quý II năm 2022"
+    },
+    {
+     "year": 2022,
+     "period": "Q2",
+     "scope": "R",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2022/07/ba-o-ca-o-ta-i-chi-nh-rie-ng-quy-ii-2022.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2022/BCTC/VN/QUY%202/HPG_Baocaotaichinh_Q2_2022_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/2022/HPG_22Q2_BCTC_M.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính riêng Quý II năm 2022"
+    },
+    {
+     "year": 2022,
+     "period": "Q1",
+     "scope": "HN",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2022/04/bao-cao-tai-chinh-hop-nhat-quy-i-2022-1.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2022/BCTC/VN/QUY%201/HPG_Baocaotaichinh_Q1_2022_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/2022/HPG_22Q1_BCTC_HN.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính hợp nhất quý I năm 2022"
+    },
+    {
+     "year": 2022,
+     "period": "Q1",
+     "scope": "R",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2022/04/bctc-rieng-q1-2022-1.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2022/BCTC/VN/QUY%201/HPG_Baocaotaichinh_Q1_2022_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/2022/HPG_22Q1_BCTC_M.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính Công ty mẹ Qúy I năm 2022"
+    },
+    {
+     "year": 2021,
+     "period": "CN",
+     "scope": "HN",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2022/03/bao-cao-tai-chinh-hop-nhat-nam-2021-sau-kiem-toan-1.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2021/BCTC/VN/NAM/HPG_Baocaotaichinh_2021_Kiemtoan_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/2021/HPG_21CN_BCTC_HNKT.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính hợp nhất năm 2021 sau kiểm toán",
+     "audited": true
+    },
+    {
+     "year": 2021,
+     "period": "CN",
+     "scope": "R",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2022/03/bao-cao-tai-chinh-rieng-nam-2021-sau-kiem-toan.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2021/BCTC/VN/NAM/HPG_Baocaotaichinh_2021_Kiemtoan_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/2021/HPG_21CN_BCTC_MKT.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính riêng năm 2021 sau kiểm toán",
+     "audited": true
+    },
+    {
+     "year": 2021,
+     "period": "Q4",
+     "scope": "HN",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2022/02/bao-cao-tai-chinh-hop-nhat-quy-iv-2021.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2021/BCTC/VN/QUY%204/HPG_Baocaotaichinh_Q4_2021_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/2021/HPG_21Q4_BCTC_HN.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính hợp nhất Quý IV năm 2021"
+    },
+    {
+     "year": 2021,
+     "period": "Q4",
+     "scope": "R",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2022/01/bao-cao-tai-chinh-cong-ty-me-quy-iv-2021.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2021/BCTC/VN/QUY%204/HPG_Baocaotaichinh_Q4_2021_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/2021/HPG_21Q4_BCTC_M.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính Công ty mẹ Quý IV năm 2021"
+    },
+    {
+     "year": 2021,
+     "period": "Q3",
+     "scope": "HN",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2021/10/20211030-hpg-bctc-hop-nhat-quy-iii-2021.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2021/BCTC/VN/QUY%203/HPG_Baocaotaichinh_Q3_2021_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/2021/HPG_21Q3_BCTC_HN.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính Hợp nhất Qúy III năm 2021"
+    },
+    {
+     "year": 2021,
+     "period": "Q3",
+     "scope": "R",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2021/10/20211030-hpg-bctc-cong-ty-me-quy-iii-2021.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2021/BCTC/VN/QUY%203/HPG_Baocaotaichinh_Q3_2021_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/2021/HPG_21Q3_BCTC_M.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính Công ty mẹ Qúy III năm 2021"
+    },
+    {
+     "year": 2021,
+     "period": "Q2",
+     "scope": "HN",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2021/07/bchn-q2-2021.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2021/BCTC/VN/QUY%202/HPG_Baocaotaichinh_Q2_2021_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/2021/HPG_21Q2_BCTC_HN.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính hợp nhất quý II/ 2021"
+    },
+    {
+     "year": 2021,
+     "period": "Q2",
+     "scope": "R",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2021/07/bao-cao-tai-chinh-rieng-quy-ii-2021-3.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2021/BCTC/VN/QUY%202/HPG_Baocaotaichinh_Q2_2021_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/2021/HPG_21Q2_BCTC_M.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính riêng quý II/2021"
+    },
+    {
+     "year": 2021,
+     "period": "Q1",
+     "scope": "HN",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2021/04/bao-cao-tai-chinh-hop-nhat-quy-i-2021.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/2021/HPG_21Q1_BCTC_HN.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính hợp nhất quý I/2021"
+    },
+    {
+     "year": 2021,
+     "period": "Q1",
+     "scope": "R",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2021/04/bctc-rieng-q1-2021-1.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2021/BCTC/VN/QUY%201/HPG_Baocaotaichinh_Q1_2021_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/2021/HPG_21Q1_BCTC_M.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính riêng quý I/2021"
+    },
+    {
+     "year": 2020,
+     "period": "CN",
+     "scope": "HN",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2021/03/hpg-bao-cao-tai-chinh-hop-nhat-nam-2020-sau-kiem-toan.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2020/BCTC/VN/NAM/HPG_Baocaotaichinh_2020_Kiemtoan_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/2020/HPG_20CN_BCTC_HNKT.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính Hợp nhất Tập đoàn Hòa Phát năm 2020 sau kiểm toán",
+     "audited": true
+    },
+    {
+     "year": 2020,
+     "period": "CN",
+     "scope": "R",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2021/03/hpg-bao-cao-tai-chinh-rieng-nam-2020-sau-kiem-toan.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2020/BCTC/VN/NAM/HPG_Baocaotaichinh_2020_Kiemtoan_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/2020/HPG_20CN_BCTC_MKT.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính riêng Tập đoàn Hòa Phát năm 2020 sau kiểm toán",
+     "audited": true
+    },
+    {
+     "year": 2020,
+     "period": "Q4",
+     "scope": "HN",
+     "url": "http://static2.vietstock.vn/data/HOSE/2020/BCTC/VN/QUY%204/HPG_Baocaotaichinh_Q4_2020_Hopnhat.pdf",
+     "source": "vietstock",
+     "official": false,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/2020/HPG_20Q4_BCTC_HN.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính Hợp nhất quý 4 năm 2020"
+    },
+    {
+     "year": 2020,
+     "period": "Q4",
+     "scope": "R",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2021/01/bao-cao-tai-chinh-rieng-quy-iv-2020.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2020/BCTC/VN/QUY%204/HPG_Baocaotaichinh_Q4_2020_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/2020/HPG_20Q4_BCTC_M.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính riêng Quý IV năm 2020"
+    },
+    {
+     "year": 2020,
+     "period": "Q3",
+     "scope": "HN",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2020/10/bao-cao-tai-chinh-hop-nhat-quy-iii-2020.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2020/BCTC/VN/QUY%203/HPG_Baocaotaichinh_Q3_2020_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/2020/HPG_20Q3_BCTC_HN.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính hợp nhất Quý III.2020"
+    },
+    {
+     "year": 2020,
+     "period": "Q3",
+     "scope": "R",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2020/10/bao-cao-tai-chinh-rieng-quy-iii-2020.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2020/BCTC/VN/QUY%203/HPG_Baocaotaichinh_Q3_2020_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/2020/HPG_20Q3_BCTC_M.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính riêng Quý III.2020"
+    },
+    {
+     "year": 2020,
+     "period": "Q2",
+     "scope": "HN",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2020/07/bchn-q2-2020-2.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2020/BCTC/VN/QUY%202/HPG_Baocaotaichinh_Q2_2020_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/2020/HPG_20Q2_BCTC_HN.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính hợp nhất Quý II năm 2020"
+    },
+    {
+     "year": 2020,
+     "period": "Q2",
+     "scope": "R",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2020/07/bctc-rieng-30-06-2020-3.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2020/BCTC/VN/QUY%202/HPG_Baocaotaichinh_Q2_2020_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/2020/HPG_20Q2_BCTC_M.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính riêng Quý II năm 2020"
+    },
+    {
+     "year": 2020,
+     "period": "Q1",
+     "scope": "HN",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2020/04/bchn-q1-2020-1.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2020/BCTC/VN/QUY%201/HPG_Baocaotaichinh_Q1_2020_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/2020/HPG_20Q1_BCTC_HN.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính hợp nhất Quý I năm 2020"
+    },
+    {
+     "year": 2020,
+     "period": "Q1",
+     "scope": "R",
+     "url": "https://file.hoaphat.com.vn/hoaphat-com-vn/2020/04/bctc-rieng-q1-2020-1.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2020/BCTC/VN/QUY%201/HPG_Baocaotaichinh_Q1_2020_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/2020/HPG_20Q1_BCTC_M.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính riêng Quý I năm 2020"
+    }
+   ],
+   "name": "Công ty Cổ phần Tập đoàn Hòa Phát",
+   "exchange": "HOSE",
+   "listed_date": "2007-11-15",
+   "website": "https://www.hoaphat.com.vn",
+   "ir_url": "https://www.hoaphat.com.vn/quan-he-co-dong/bao-cao-tai-chinh",
+   "market_cap_vnd": 154506250716000,
+   "avg_volume": 17061635,
+   "as_of": "2026-12-24",
+   "meets_criteria": true
+  },
+  {
+   "symbol": "TCB",
+   "reports": [
+    {
+     "year": 2026,
+     "period": "Q3",
+     "scope": "HN",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-vas-bao-cao-tai-chinh-hop-nhat-3q26-scan.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-vas-bao-cao-tai-chinh-hop-nhat-3q26-search.pdf",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2026/BCTC/VN/QUY%203/TCB_Baocaotaichinh_Q3_2026_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/TCB_202610202020TCB2020BCTC20hop20nhat20Q320nam20202620VAS_21102026090022.pdf?v=1792548024520",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC 9 tháng đầu năm 2026 Techcombank – phát hành ngày 20/10/2026 - Hợp nhất (Bản ký và đóng dấu)"
+    },
+    {
+     "year": 2026,
+     "period": "Q3",
+     "scope": "R",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-vas-bao-cao-tai-chinh-rieng-le-3q26-scan.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-vas-bao-cao-tai-chinh-rieng-le-3q26-search.pdf",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2026/BCTC/VN/QUY%203/TCB_Baocaotaichinh_Q3_2026_Congtyme.pdf?ver=43d711e8",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/TCB_202610202020TCB2020BCTC20rieng20le20Q320nam20202620VAS_21102026085800.pdf?v=1792547882083",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC 9 tháng đầu năm 2026 Techcombank – phát hành ngày 20/10/2026 - Riêng lẻ (Bản ký và đóng dấu)"
+    },
+    {
+     "year": 2026,
+     "period": "Q2",
+     "scope": "HN",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-vas-bao-cao-tai-chinh-hop-nhat-2q26.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-vas-bao-cao-tai-chinh-hop-nhat-2q26-searchable.pdf",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2026/BCTC/VN/QUY%202/TCB_Baocaotaichinh_Q2_2026_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/TCB_TCB_Baocaotaichinh_Q2_2026_Hopnhat_20260722133217.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC 6 tháng đầu năm 2026 Techcombank – phát hành ngày 21/07/2026 - Hợp nhất (Bản ký và đóng dấu)"
+    },
+    {
+     "year": 2026,
+     "period": "Q2",
+     "scope": "R",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-vas-bao-cao-tai-chinh-rieng-le-2q26.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-vas-bao-cao-tai-chinh-rieng-le-2q26-searchable.pdf",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2026/BCTC/VN/QUY%202/TCB_Baocaotaichinh_Q2_2026_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/TCB_Baocaotaichinh_Q2_2026_Congtyme_22072026133248.pdf?v=1784701969463",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC 6 tháng đầu năm 2026 Techcombank – phát hành ngày 21/07/2026 - Riêng lẻ (Bản ký và đóng dấu)"
+    },
+    {
+     "year": 2026,
+     "period": "Q1",
+     "scope": "HN",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-vas-bao-cao-tai-chinh-hop-nhat-1q26-searchable.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2026/BCTC/VN/QUY%201/TCB_Baocaotaichinh_Q1_2026_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/20260421_-_TCB_-_bao_cao_tai_chinh_hop_nhat_1Q26_VAS_VN__1776825559.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC 3 tháng đầu năm 2026 Techcombank – phát hành ngày 21/04/2026 - Hợp nhất (Bản tra cứu)"
+    },
+    {
+     "year": 2026,
+     "period": "Q1",
+     "scope": "R",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-vas-bao-cao-tai-chinh-rieng-le-1q26.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-vas-bao-cao-tai-chinh-rieng-le-1q26-searchable.pdf",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2026/BCTC/VN/QUY%201/TCB_Baocaotaichinh_Q1_2026_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/20260421_-_TCB_-_bao_cao_tai_chinh_rieng_le_1Q26_VAS_VN__1776825564.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC 3 tháng đầu năm 2026 Techcombank – phát hành ngày 21/04/2026 - Riêng lẻ (Bản ký và đóng dấu)"
+    },
+    {
+     "year": 2025,
+     "period": "CN",
+     "scope": "HN",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-vas-bao-cao-tai-chinh-hop-nhat-ye25.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-vas-bao-cao-tai-chinh-hop-nhat-ye25-searchable.pdf",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2025/BCTC/VN/NAM/TCB_Baocaotaichinh_2025_Kiemtoan_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/20260317_-_TCB_-_Techcombank-VAS-bao_cao_tai_chinh_hop_nhat-YE25_1773755161.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC năm 2025 đã kiểm toán Techcombank – phát hành ngày 16/3/2026 - Hợp nhất (Bản ký và đóng dấu)",
+     "audited": true
+    },
+    {
+     "year": 2025,
+     "period": "CN",
+     "scope": "R",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-vas-bao-cao-tai-chinh-rieng-le-ye25.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-vas-bao-cao-tai-chinh-rieng-le-ye25-searchable.pdf",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2025/BCTC/VN/NAM/TCB_Baocaotaichinh_2025_Kiemtoan_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/20260317_-_TCB_-_Techcombank-VAS-bao_cao_tai_chinh_rieng_le-YE25_1773755738.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC năm 2025 đã kiểm toán Techcombank – phát hành ngày 16/3/2026 - Riêng lẻ (Bản ký và đóng dấu)",
+     "audited": true
+    },
+    {
+     "year": 2025,
+     "period": "Q4",
+     "scope": "HN",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-vas-bao-cao-tai-chinh-hop-nhat-4q25-scan.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-vas-bao-cao-tai-chinh-hop-nhat-4q25-searchable.pdf",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2025/BCTC/VN/QUY%204/TCB_Baocaotaichinh_Q4_2025_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/20260120_-_TCB_-_Techcombank-VAS-bao_cao_tai_chinh_hop_nhat-4Q25_1768972495.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC năm 2025 Techcombank – phát hành ngày 20/01/2026 - Hợp nhất (Bản ký và đóng dấu)"
+    },
+    {
+     "year": 2025,
+     "period": "Q4",
+     "scope": "R",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-vas-bao-cao-tai-chinh-rieng-le-4q25-scan.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-vas-bao-cao-tai-chinh-rieng-le-4q25-searchable.pdf",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2025/BCTC/VN/QUY%204/TCB_Baocaotaichinh_Q4_2025_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/20260120_-_TCB_-_Techcombank-VAS-bao_cao_tai_chinh_rieng_le-4Q25_1768972936.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC năm 2025 Techcombank – phát hành ngày 20/01/2026 - Riêng lẻ (Bản ký và đóng dấu)"
+    },
+    {
+     "year": 2025,
+     "period": "Q3",
+     "scope": "HN",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-vas-bao-cao-tai-chinh-hop-nhat-3q25.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-vas-bao-cao-tai-chinh-hop-nhat-3q25-searchable.pdf",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2025/BCTC/VN/QUY%203/TCB_Baocaotaichinh_Q3_2025_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/20251021_-_TCB_-_Techcombank-VAS-bao_cao_tai_chinh_hop_nhat-3Q25_1761042656.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC 9 tháng đầu năm 2025 Techcombank – phát hành ngày 21/10/2025 - Hợp nhất (Bản ký và đóng dấu)"
+    },
+    {
+     "year": 2025,
+     "period": "Q3",
+     "scope": "R",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-vas-bao-cao-tai-chinh-rieng-le-3q25.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-vas-bao-cao-tai-chinh-rieng-le-3q25-searchable.pdf",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2025/BCTC/VN/QUY%203/TCB_Baocaotaichinh_Q3_2025_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/20251021_-_TCB_-_Techcombank-VAS-bao_cao_tai_chinh_rieng_le-3Q25_1761043134.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC 9 tháng đầu năm 2025 Techcombank – phát hành ngày 21/10/2025 - Riêng lẻ (Bản ký và đóng dấu)"
+    },
+    {
+     "year": 2025,
+     "period": "Q2",
+     "scope": "HN",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-vas-bao-cao-tai-chinh-hop-nhat-2q25.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-vas-bao-cao-tai-chinh-hop-nhat-2q25-searchable.pdf",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2025/BCTC/VN/QUY%202/TCB_Baocaotaichinh_Q2_2025_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/TCB_Baocaotaichinh_Q2_2025_Hopnhat_22072025093326.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC 6 tháng đầu năm 2025 Techcombank – phát hành ngày 21/07/2025 - Hợp nhất (ký và đóng dấu)"
+    },
+    {
+     "year": 2025,
+     "period": "Q2",
+     "scope": "R",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-vas-bao-cao-tai-chinh-rieng-le-2q25.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-vas-bao-cao-tai-chinh-rieng-le-2q25-searchable.pdf",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2025/BCTC/VN/QUY%202/TCB_Baocaotaichinh_Q2_2025_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/TCB_Baocaotaichinh_Q2_2025_Congtyme_22072025093442.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC 6 tháng đầu năm 2025 Techcombank – phát hành ngày 21/07/2025 - Riêng lẻ (ký và đóng dấu)"
+    },
+    {
+     "year": 2025,
+     "period": "Q1",
+     "scope": "HN",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-vas-bao-cao-tai-chinh-hop-nhat-1q25.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-vas-bao-cao-tai-chinh-hop-nhat-1q25-searchable.pdf",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2025/BCTC/VN/QUY%201/TCB_Baocaotaichinh_Q1_2025_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/00001234567901234568ngn-hng-tmcp-k-thng-vit-nam21042025-000000bo-co-ti-chnh-hp-nht-qu.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC 3 tháng đầu năm 2025 Techcombank – phát hành ngày 21/04/2025 - Hợp nhất (ký và đóng dấu)"
+    },
+    {
+     "year": 2025,
+     "period": "Q1",
+     "scope": "R",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-vas-bao-cao-tai-chinh-rieng-le-1q25.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-vas-bao-cao-tai-chinh-rieng-le-1q25-searchable.pdf",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2025/BCTC/VN/QUY%201/TCB_Baocaotaichinh_Q1_2025_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/00001234567901234568ngn-hng-tmcp-k-thng-vit-nam21042025-000000bo-co-ti-chnh-m-qu.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC 3 tháng đầu năm 2025 Techcombank – phát hành ngày 21/04/2025 - Riêng rẻ (ký và đóng dấu)"
+    },
+    {
+     "year": 2024,
+     "period": "CN",
+     "scope": "HN",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-vas-bao-cao-tai-chinh-hop-nhat-ye24.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-vas-bao-cao-tai-chinh-hop-nhat-ye24-searchable.pdf",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/tcb_14042025144223.pdf",
+       "source": "cafef",
+       "official": false
+      },
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2024/BCTC/VN/NAM/TCB_Baocaotaichinh_2024_Kiemtoan_Hopnhat.rar",
+       "source": "vietstock",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC năm 2024 đã kiểm toán - 15/03/2025 - Hợp nhất (ký và đóng dấu)",
+     "audited": true
+    },
+    {
+     "year": 2024,
+     "period": "CN",
+     "scope": "R",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-vas-bao-cao-tai-chinh-rieng-le-ye24.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-vas-bao-cao-tai-chinh-rieng-le-ye24-searchable.pdf",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/TCB_24CN_BCTC_MKT.pdf",
+       "source": "cafef",
+       "official": false
+      },
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2024/BCTC/VN/NAM/TCB_Baocaotaichinh_2024_Kiemtoan_Congtyme.rar",
+       "source": "vietstock",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC năm 2024 đã kiểm toán - 15/03/2025 - Riêng rẻ (ký và đóng dấu)",
+     "audited": true
+    },
+    {
+     "year": 2024,
+     "period": "Q4",
+     "scope": "HN",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-vas-bao-cao-tai-chinh-hop-nhat-4q24-scan.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-vas-bao-cao-tai-chinh-hop-nhat-4q24-searchable.pdf",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2024/BCTC/VN/QUY%204/TCB_Baocaotaichinh_Q4_2024_Hopnhat_1.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/0007407407407407408ngn-hng-tmcp-k-thng-vit-nam20012025-000000bo-co-ti-chnh-hp-nht-qu.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC năm 2024 Techcombank – phát hành ngày 20/01/2025 - Hợp nhất (Bản ký và đóng dấu)"
+    },
+    {
+     "year": 2024,
+     "period": "Q4",
+     "scope": "R",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-vas-bao-cao-tai-chinh-rieng-le-4q24-scan.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-vas-bao-cao-tai-chinh-rieng-le-4q24.pdf",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2024/BCTC/VN/QUY%204/TCB_Baocaotaichinh_Q4_2024_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/0007407407407407408ngn-hng-tmcp-k-thng-vit-nam20012025-000000bo-co-ti-chnh-m-qu.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC năm 2024 Techcombank – phát hành ngày 20/01/2025 - Riêng lẻ (Bản ký và đóng dấu)"
+    },
+    {
+     "year": 2024,
+     "period": "Q3",
+     "scope": "HN",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-vas-bao-cao-tai-chinh-hop-nhat-3q24.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-vas-bao-cao-tai-chinh-hop-nhat-3q24-searchable.pdf",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2024/BCTC/VN/QUY%203/TCB_Baocaotaichinh_Q3_2024_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/000004940711462450593ngn-hng-tmcp-k-thng-vit-nam21102024-000000bo-co-ti-chnh-hp-nht-qu.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC 9 tháng năm 2024 Techcombank – phát hành ngày 21/10/2024 - Hợp nhất (Bản ký và đóng dấu)"
+    },
+    {
+     "year": 2024,
+     "period": "Q3",
+     "scope": "R",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-vas-bao-cao-tai-chinh-rieng-le-3q24.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-vas-bao-cao-tai-chinh-rieng-le-3q24-searchable.pdf",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2024/BCTC/VN/QUY%203/TCB_Baocaotaichinh_Q3_2024_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/TCB_24Q3_BCTC_M.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC 9 tháng năm 2024 Techcombank – phát hành ngày 21/10/2024 - Riêng lẻ (Bản ký và đóng dấu)"
+    },
+    {
+     "year": 2024,
+     "period": "Q2",
+     "scope": "HN",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-vas-bao-cao-tai-chinh-hop-nhat-2q24.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-vas-bao-cao-tai-chinh-hop-nhat-2q24-searchable.pdf",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2024/BCTC/VN/QUY%202/TCB_Baocaotaichinh_Q2_2024_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/00010587238848108413ngn-hng-tmcp-k-thng-vit-nam19072024-202057bo-co-ti-chnh-hp-nht-qu-2-nm-2024.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC 6 tháng đầu năm 2024 Techcombank – phát hành ngày 22/07/2024 - Hợp nhất (Bản ký và đóng dấu)"
+    },
+    {
+     "year": 2024,
+     "period": "Q2",
+     "scope": "R",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-vas-bao-cao-tai-chinh-rieng-le-2q24.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-vas-bao-cao-tai-chinh-rieng-le-2q24-searchable.pdf",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2024/BCTC/VN/QUY%202/TCB_Baocaotaichinh_Q2_2024_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/00010587238848108413ngn-hng-tmcp-k-thng-vit-nam22072024-082903bo-co-ti-chnh-qu-2-nm-2024.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC 6 tháng đầu năm 2024 Techcombank – phát hành ngày 22/07/2024 - Riêng lẻ (Bản ký và đóng dấu)"
+    },
+    {
+     "year": 2024,
+     "period": "Q1",
+     "scope": "HN",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/vi/listviewdocument/Techcombank-VAS-bao-cao-tai-chinh-hop-nhat-1-Q24-eaae5acefe.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/vi/listviewdocument/Techcombank-VAS-bao-cao-tai-chinh-hop-nhat-1-Q24-Searchable-b319d9ff17.pdf",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2024/BCTC/VN/QUY%201/TCB_Baocaotaichinh_Q1_2024_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/0002717391304347826ngn-hng-tmcp-k-thng-vit-nam22042024-173714.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC 3 tháng đầu năm 2024 Techcombank – phát hành ngày 22/04/2024 - Hợp nhất (Bản ký và đóng dấu)"
+    },
+    {
+     "year": 2024,
+     "period": "Q1",
+     "scope": "R",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/vi/listviewdocument/Techcombank-VAS-bao-cao-tai-chinh-rieng-le-1-Q24-c3a7276e88.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/vi/listviewdocument/Techcombank-VAS-bao-cao-tai-chinh-rieng-le-1-Q24-Searchable-9717481ddc.pdf",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2024/BCTC/VN/QUY%201/TCB_Baocaotaichinh_Q1_2024_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/0002717391304347826ngn-hng-tmcp-k-thng-vit-nam22042024-173241.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC 3 tháng đầu năm 2024 Techcombank – phát hành ngày 22/04/2024 - Riêng lẻ (Bản ký và đóng dấu)"
+    },
+    {
+     "year": 2023,
+     "period": "CN",
+     "scope": "HN",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/vi/listviewdocument/Techcombank-VAS-bao-cao-tai-chinh-hop-nhat-YE-23-scan-d5e7a125a7.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/vi/listviewdocument/Techcombank-VAS-bao-cao-tai-chinh-hop-nhat-YE-23-searchable-ebc51dbf3e.pdf",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2023/BCTC/VN/NAM/TCB_Baocaotaichinh_2023_Kiemtoan_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/000461133069828722ngn-hng-tmcp-k-thng-vit-nam28032024-120727.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC năm 2023 đã kiểm toán - 28/03/2024 - Hợp nhất (Bản ký và đóng dấu)",
+     "audited": true
+    },
+    {
+     "year": 2023,
+     "period": "CN",
+     "scope": "R",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/vi/listviewdocument/Techcombank-VAS-bao-cao-tai-chinh-rieng-le-YE-23-scan-2c1e269297.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/vi/listviewdocument/Techcombank-VAS-bao-cao-tai-chinh-rieng-le-YE-23-searchable-77f4926f83.pdf",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2023/BCTC/VN/NAM/TCB_Baocaotaichinh_2023_Kiemtoan_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/000461133069828722ngn-hng-tmcp-k-thng-vit-nam28032024-103756.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC năm 2023 đã kiểm toán - 28/03/2024 - Riêng lẻ (Bản ký và đóng dấu)",
+     "audited": true
+    },
+    {
+     "year": 2023,
+     "period": "Q4",
+     "scope": "HN",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/vi/listviewdocument/Techcombank-VAS-bao-cao-tai-chinh-hop-nhat-4-Q23-0c82088158.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/vi/listviewdocument/Techcombank-VAS-bao-cao-tai-chinh-hop-nhat-4-Q23-Searchable-d2a62acdcf.pdf",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2023/BCTC/VN/QUY%204/TCB_Baocaotaichinh_Q4_2023_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/0010869565217391304ngn-hng-tmcp-k-thng-vit-nam22012024-145701.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC năm 2023 - 22/01/2024 - Hợp nhất (Bản ký và đóng dấu)"
+    },
+    {
+     "year": 2023,
+     "period": "Q4",
+     "scope": "R",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/vi/listviewdocument/Techcombank-VAS-bao-cao-tai-chinh-rieng-le-4-Q23-efcd4e16e7.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/vi/listviewdocument/Techcombank-VAS-bao-cao-tai-chinh-rieng-le-4-Q23-Searchable-c3258e098b.pdf",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/0010869565217391304ngn-hng-tmcp-k-thng-vit-nam22012024-144505.pdf",
+       "source": "cafef",
+       "official": false
+      },
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2023/BCTC/VN/QUY%204/TCB_Baocaotaichinh_Q4_2023_Congtyme.zip",
+       "source": "vietstock",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC năm 2023 - 22/01/2024 - Riêng lẻ (Bản ký và đóng dấu)"
+    },
+    {
+     "year": 2023,
+     "period": "Q3",
+     "scope": "HN",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/Techcombank-VAS-bao-cao-tai-chinh-hop-nhat-3-Q23-37d5ee43f8.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/Techcombank-VAS-bao-cao-tai-chinh-hop-nhat-3-Q23-searchable-ae00f5f49a.pdf",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2023/BCTC/VN/QUY%203/TCB_Baocaotaichinh_Q3_2023_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/00011369253583786456ngn-hng-tmcp-k-thng-vit-nam23102023-162217.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC 9 tháng năm 2023 – 23/10/2023 - Hợp nhất (Bản ký và đóng dấu)"
+    },
+    {
+     "year": 2023,
+     "period": "Q3",
+     "scope": "R",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/Techcombank-VAS-bao-cao-tai-chinh-rieng-le-3-Q23-5fb5c7c1f4.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/Techcombank-VAS-bao-cao-tai-chinh-rieng-le-3-Q23-searchable-96c8039e17.pdf",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2023/BCTC/VN/QUY%203/TCB_Baocaotaichinh_Q3_2023_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/00011369253583786456ngn-hng-tmcp-k-thng-vit-nam23102023-161750.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC 9 tháng năm 2023 – 23/10/2023 - Riêng lẻ (Bản ký và đóng dấu)"
+    },
+    {
+     "year": 2023,
+     "period": "Q2",
+     "scope": "HN",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/Techcombank-VAS-bao-cao-tai-chinh-hop-nhat-2-Q23-78a838185f.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/Techcombank-VAS-bao-cao-tai-chinh-hop-nhat-2-Q23-searchable-d7c0bd4dbc.pdf",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2023/BCTC/VN/QUY%202/TCB_Baocaotaichinh_Q2_2023_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/00016947955652849374ngn-hng-tmcp-k-thng-vit-nam21072023-162517.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC 6 tháng đầu năm 2023 Techcombank – phát hành ngày 24/07/2023 - Hợp nhất (Bản ký và đóng dấu)"
+    },
+    {
+     "year": 2023,
+     "period": "Q2",
+     "scope": "R",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/Techcombank-VAS-bao-cao-tai-chinh-rieng-le-2-Q23-6ffb23f9de.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/Techcombank-VAS-bao-cao-tai-chinh-rieng-le-2-Q23-searchable-aec85249d5.pdf",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2023/BCTC/VN/QUY%202/TCB_Baocaotaichinh_Q2_2023_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/00016947955652849374ngn-hng-tmcp-k-thng-vit-nam24072023-174143.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC 6 tháng đầu năm 2023 Techcombank – phát hành ngày 24/07/2023 - Riêng lẻ (Bản ký và đóng dấu)"
+    },
+    {
+     "year": 2023,
+     "period": "Q1",
+     "scope": "HN",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/Techcombank-VAS-bao-cao-tai-chinh-hop-nhat-1-Q23-b6e0f6c8d0.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/Techcombank-VAS-bao-cao-tai-chinh-hop-nhat-1-Q23-Searchable-dea016fdc9.pdf",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/0003213049925852694ngn-hng-tmcp-k-thng-vit-nam26042023-134918.pdf",
+       "source": "cafef",
+       "official": false
+      },
+      {
+       "url": "https://static2.vietstock.vn/data/HNX/2023/BCTC/VN/QUY%201/TCB_Baocaotaichinh_Q1_2023_Hopnhat.zip",
+       "source": "vietstock",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC 3 tháng đầu năm 2023 Techcombank – phát hành ngày 25/04/2023 - Hợp nhất (Bản ký và đóng dấu)"
+    },
+    {
+     "year": 2023,
+     "period": "Q1",
+     "scope": "R",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/Techcombank-VAS-bao-cao-tai-chinh-rieng-le-1-Q23-7155e46cdf.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/Techcombank-VAS-bao-cao-tai-chinh-rieng-le-1-Q23-Searchable-57c9fc7708.pdf",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/0003089471082550667ngn-hng-tmcp-k-thng-vit-nam25042023-144150.pdf",
+       "source": "cafef",
+       "official": false
+      },
+      {
+       "url": "https://static2.vietstock.vn/data/HNX/2023/BCTC/VN/QUY%201/TCB_Baocaotaichinh_Q1_2023_Congtyme.zip",
+       "source": "vietstock",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC 3 tháng đầu năm 2023 Techcombank – phát hành ngày 25/04/2023 - Riêng lẻ (Bản ký và đóng dấu)"
+    },
+    {
+     "year": 2022,
+     "period": "CN",
+     "scope": "HN",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/Techcombank_VAS_bao_cao_tai_chinh_hop_nhat_YE_22_5fcca5b334.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/Techcombank_VAS_bao_cao_tai_chinh_hop_nhat_YE_22_1b61069c5d.pdf",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2022/BCTC/VN/NAM/TCB_Baocaotaichinh_2022_Kiemtoan_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/0004943153732081068ngn-hng-tmcp-k-thng-vit-nam30032023-114953.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC năm 2022 đã kiểm toán - 30/03/2023 - Hợp nhất (Bản ký và đóng dấu)",
+     "audited": true
+    },
+    {
+     "year": 2022,
+     "period": "CN",
+     "scope": "R",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/Techcombank_VAS_bao_cao_tai_chinh_rieng_le_YE_22_43e8ae9dee.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/Techcombank_VAS_bao_cao_tai_chinh_rieng_le_YE_22_0130b7c38a.pdf",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2022/BCTC/VN/NAM/TCB_Baocaotaichinh_2022_Kiemtoan_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/0004943153732081068ngn-hng-tmcp-k-thng-vit-nam30032023-113329.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC năm 2022 đã kiểm toán - 30/03/2023 - Riêng lẻ (Bản ký và đóng dấu)",
+     "audited": true
+    },
+    {
+     "year": 2022,
+     "period": "Q4",
+     "scope": "HN",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/Techcombank_VAS_bao_cao_tai_chinh_hop_nhat_4_Q22_4e5bbb5a3a.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/Techcombank_VAS_bao_cao_tai_chinh_hop_nhat_4_Q22_Searchable_8daf79b1b4.pdf",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2022/BCTC/VN/QUY%204/TCB_Baocaotaichinh_Q4_2022_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/ngn-hng-tmcp-k-thng-vit-nam30012023-143052.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC năm 2022 - 30/01/2023 - Hợp nhất (Bản ký và đóng dấu)"
+    },
+    {
+     "year": 2022,
+     "period": "Q4",
+     "scope": "R",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/Techcombank_VAS_bao_cao_tai_chinh_rieng_le_4_Q22_2cef0300f7.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/Techcombank_VAS_bao_cao_tai_chinh_rieng_le_4_Q22_Searchable_4e51c4e337.pdf",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2022/BCTC/VN/QUY%204/TCB_Baocaotaichinh_Q4_2022_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/ngn-hng-tmcp-k-thng-vit-nam30012023-141039.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC năm 2022 - 30/01/2023 - Riêng lẻ (Bản ký và đóng dấu)"
+    },
+    {
+     "year": 2022,
+     "period": "Q3",
+     "scope": "HN",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/30_09_2022_Consol_VIE_7d06d9ad64.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/TCB_30_9_2022_VFS_VAS_Conso_7646fcbcd3.pdf",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2022/BCTC/VN/QUY%203/TCB_Baocaotaichinh_Q3_2022_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/TCB_22Q3_BCTC_HN.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC 9 tháng năm 2022 – 20/10/2022 - Hợp nhất (Bản ký và đóng dấu)"
+    },
+    {
+     "year": 2022,
+     "period": "Q3",
+     "scope": "R",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/30_09_2022_Single_VIE_9174a7eb24.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/TCB_30_09_2022_VFS_VAS_Single_final_bc1b7579b7.pdf",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2022/BCTC/VN/QUY%203/TCB_Baocaotaichinh_Q3_2022_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/TCB_22Q3_BCTC_M.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC 9 tháng năm 2022 – 20/10/2022 - Riêng lẻ (Bản ký và đóng dấu)"
+    },
+    {
+     "year": 2022,
+     "period": "Q2",
+     "scope": "HN",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/TCB_Q2_2022_Consol_VIE_96c7d56fc6.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/TCB_30_6_2022_VFS_VAS_Conso_final_28560d2abb.pdf",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2022/BCTC/VN/QUY%202/TCB_Baocaotaichinh_Q2_2022_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/2022/TCB_22Q2_BCTC_HN.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC 6 tháng đầu năm 2022 – 21/07/2022 - Hợp nhất (Bản ký và đóng dấu)"
+    },
+    {
+     "year": 2022,
+     "period": "Q2",
+     "scope": "R",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/TCB_Q2_2022_Single_VIE_42e609283f.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/TCB_30_06_2022_VFS_VAS_Single_final_e9fd638992.pdf",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2022/BCTC/VN/QUY%202/TCB_Baocaotaichinh_Q2_2022_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/2022/TCB_22Q2_BCTC_M.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC 6 tháng đầu năm 2022 – 21/07/2022 - Riêng lẻ (Bản ký và đóng dấu)"
+    },
+    {
+     "year": 2022,
+     "period": "Q1",
+     "scope": "HN",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/31_3_2022_BCTC_QUY_1_2022_HN_VIE_6e3a63277c.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/TCB_31_3_2022_VFS_VAS_Conso_1b991ef691.docx",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2022/BCTC/VN/QUY%201/TCB_Baocaotaichinh_Q1_2022_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/2022/TCB_22Q1_BCTC_HN.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC 3 tháng đầu năm 2022 – 26/04/2022 - Hợp nhất (Bản ký và đóng dấu)"
+    },
+    {
+     "year": 2022,
+     "period": "Q1",
+     "scope": "R",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/31_3_2022_BCTC_QUY_1_2022_RL_VIE_716e565e31.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/TCB_31_3_2022_VFS_VAS_Single_204601572d.docx",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2022/BCTC/VN/QUY%201/TCB_Baocaotaichinh_Q1_2022_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/2022/TCB_22Q1_BCTC_M.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC 3 tháng đầu năm 2022 – 26/04/2022 - Riêng lẻ (Bản ký và đóng dấu)"
+    },
+    {
+     "year": 2021,
+     "period": "CN",
+     "scope": "HN",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/TCB_31122021_VI_conso_signed_d41b80c384.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/TCB_31122021_VI_conso_search_4556d04800.pdf",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2021/BCTC/VN/NAM/TCB_Baocaotaichinh_2021_Kiemtoan_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafef1.mediacdn.vn/Images/Uploaded/DuLieuDownload/2021/TCB_21CN_BCTC_HNKT.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC năm 2021 đã kiểm toán - 31/03/2022 - Hợp nhất (Bản ký và đóng dấu)",
+     "audited": true
+    },
+    {
+     "year": 2021,
+     "period": "CN",
+     "scope": "R",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/TCB_31122021_VI_sepa_signed_daa773ae78.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/TCB_31122021_VI_sepa_search_d9c1b6f2f5.pdf",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2021/BCTC/VN/NAM/TCB_Baocaotaichinh_2021_Kiemtoan_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafef1.mediacdn.vn/Images/Uploaded/DuLieuDownload/2021/TCB_21CN_BCTC_MKT.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC năm 2021 đã kiểm toán - 31/03/2022 - Riêng lẻ (Bản ký và đóng dấu)",
+     "audited": true
+    },
+    {
+     "year": 2021,
+     "period": "Q4",
+     "scope": "HN",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/Hop_nhat_Ban_ky_va_dong_dau_bctcquy4_2022_4fc59135ac_1193cb315b.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/Hop_nhat_Ban_tra_cuu_BCTCQ_4_2022_0a104342fe_316c8ebee0.pdf",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2021/BCTC/VN/QUY%204/TCB_Baocaotaichinh_Q4_2021_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafef1.mediacdn.vn/Images/Uploaded/DuLieuDownload/2021/TCB_21Q4_BCTC_HN.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC năm 2021 – 24/01/2022 - Hợp nhất (Bản ký và đóng dấu)"
+    },
+    {
+     "year": 2021,
+     "period": "Q4",
+     "scope": "R",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/Rieng_le_Ban_ky_va_dong_dau_BCTCQ_4_2022_ab5d7cf008_fd48332eb4.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/Rieng_le_Ban_tra_cuu_BCTCQ_4_2022_d753db9b8d_ce38e6d569.pdf",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2021/BCTC/VN/QUY%204/TCB_Baocaotaichinh_Q4_2021_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafef1.mediacdn.vn/Images/Uploaded/DuLieuDownload/2021/TCB_21Q4_BCTC_M.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC năm 2021 – 24/01/2022 - Riêng lẻ (Bản ký và đóng dấu)"
+    },
+    {
+     "year": 2021,
+     "period": "Q3",
+     "scope": "HN",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/BCTC_Quy_3_2021_22_10_2021_Hop_nhat_Ban_ky_va_dong_dau_a6bd37c61d_a2b380b287.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/30-9-2021-Bao-cao-hop-nhat-ky-VIE-01d2e5a453.pdf",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2021/BCTC/VN/QUY%203/TCB_Baocaotaichinh_Q3_2021_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafef1.mediacdn.vn/Images/Uploaded/DuLieuDownload/2021/TCB_21Q3_BCTC_HN.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC 9 tháng năm 2021 - 20/10/2021 - Hợp nhất (Bản ký và đóng dấu)"
+    },
+    {
+     "year": 2021,
+     "period": "Q3",
+     "scope": "R",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/BCTC_Quy_32021_22102021_Bao_cao_rieng_le_ky_va_dong_dau_pdf_460c0ac7a3_859ed5331b.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/BCTC_Quy_32021_22102021_Rieng_le_Ban_tra_cuu_pdf_fadbd6b87e_24866c034b.pdf",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2021/BCTC/VN/QUY%203/TCB_Baocaotaichinh_Q3_2021_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafef1.mediacdn.vn/Images/Uploaded/DuLieuDownload/2021/TCB_21Q3_BCTC_M.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC 9 tháng năm 2021 - 20/10/2021 - Riêng lẻ (Bản ký và đóng dấu)"
+    },
+    {
+     "year": 2021,
+     "period": "Q2",
+     "scope": "HN",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/BCTC_Quy_22021_20072021_Hop_nhat_Ban_ky_va_dong_dau_496cc14c1a_45e79d2ffc.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/BCTC_Quy_22021_20072021_Hop_nhat_ban_tra_cuu_76bd997d38_01a6927b51.pdf",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2021/BCTC/VN/QUY%202/TCB_Baocaotaichinh_Q2_2021_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafef1.mediacdn.vn/Images/Uploaded/DuLieuDownload/2021/TCB_21Q2_BCTC_HN.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC 6 tháng đầu năm 2021 - 20/07/2021 - Hợp nhất (Bản ký và đóng dấu)"
+    },
+    {
+     "year": 2021,
+     "period": "Q2",
+     "scope": "R",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/BCTC_Quy_22021_20072021_Rieng_le_Ban_ky_va_dong_dau_691313b3df_8d385fc652.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/BCTC_Quy_22021_20072021_Rieng_le_Ban_tra_cuu_3299f340f9_ceefc3eb27.pdf",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2021/BCTC/VN/QUY%202/TCB_Baocaotaichinh_Q2_2021_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafef1.mediacdn.vn/Images/Uploaded/DuLieuDownload/2021/TCB_21Q2_BCTC_M.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC 6 tháng đầu năm 2021 - 20/07/2021 - Riêng lẻ (Bản ký và đóng dấu)"
+    },
+    {
+     "year": 2021,
+     "period": "Q1",
+     "scope": "HN",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/BCTC_Quy_12021_20042021_Hop_nhat_Ban_ky_va_dong_dau_a38466a3a7_4e39f6e85a.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/BCTC_Quy_12021_20042021_Hop_nhat_Ban_tra_cuu_aeed666f3f_a8c6fdae84.pdf",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2021/BCTC/VN/QUY%201/TCB_Baocaotaichinh_Q1_2021_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafef1.mediacdn.vn/Images/Uploaded/DuLieuDownload/2021/TCB_21Q1_BCTC_HN.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC 3 tháng đầu năm 2021 - 20/04/2021 - Hợp nhất (Bản ký và đóng dấu)"
+    },
+    {
+     "year": 2021,
+     "period": "Q1",
+     "scope": "R",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/BCTC_Quy_12021_20042021_Rieng_le_Ban_ky_va_dong_dau_80995bf97e_825a5a54c7.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/BCTC_Quy_12021_20042021_Rieng_le_ban_tra_cuu_9aa586d1cb_90c147da05.pdf",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2021/BCTC/VN/QUY%201/TCB_Baocaotaichinh_Q1_2021_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafef1.mediacdn.vn/Images/Uploaded/DuLieuDownload/2021/TCB_21Q1_BCTC_M.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC 3 tháng đầu năm 2021 - 20/04/2021 - Riêng lẻ (Bản ký và đóng dấu)"
+    },
+    {
+     "year": 2020,
+     "period": "CN",
+     "scope": "HN",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/BCTC_nam_da_kiem_toan_Hop_nhat_Ban_ky_va_dong_dau_pdf_e9e9ae4f1c_f3871e3108.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/BCTC_nam_da_kiem_toan_Hop_nhat_Ban_tra_cuu_97131f4925_0583a464fc.pdf",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2020/BCTC/VN/NAM/TCB_Baocaotaichinh_2020_Kiemtoan_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafef1.mediacdn.vn/Images/Uploaded/DuLieuDownload/2020/TCB_20CN_BCTC_HNKT.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC năm 2020 đã kiểm toán - 15/03/2021 - Hợp nhất (Bản ký và đóng dấu)",
+     "audited": true
+    },
+    {
+     "year": 2020,
+     "period": "CN",
+     "scope": "R",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/BCTC_nam_da_kiem_toan_Rieng_le_Ban_ky_va_dong_dau_pdf_d4de7af22f_1ff7322143.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/BCTC_nam_da_kiem_toan_Rieng_le_Ban_tra_cuu_d5bff4906d_ed8d10ebf4.pdf",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2020/BCTC/VN/NAM/TCB_Baocaotaichinh_2020_Kiemtoan_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafef1.mediacdn.vn/Images/Uploaded/DuLieuDownload/2020/TCB_20CN_BCTC_MKT.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC năm 2020 đã kiểm toán - 15/03/2021 - Riêng lẻ (Bản ký và đóng dấu)",
+     "audited": true
+    },
+    {
+     "year": 2020,
+     "period": "Q4",
+     "scope": "HN",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/BCTC_Quy_42020_Hop_nhat_Ban_ky_va_dong_dau_3afc6df37e_6a441dfec5.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/BCTC_Quy_42020_Hop_nhat_Ban_tra_cuu_8e3d35ef22_732a2f0770.docx",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2020/BCTC/VN/QUY%204/TCB_Baocaotaichinh_Q4_2020_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafef1.mediacdn.vn/Images/Uploaded/DuLieuDownload/2020/TCB_20Q4_BCTC_HN.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC năm 2020 - 27/01/2021 - Hợp nhất (Bản ký và đóng dấu)"
+    },
+    {
+     "year": 2020,
+     "period": "Q4",
+     "scope": "R",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/BCTC_Quy_42020_Rieng_le_ban_ky_va_dong_dau_3350811178_ff0e4b370f.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/BCTC_Quy_42020_Rieng_le_ban_tra_cuu_a00f3e7d5c_83716aeefa.docx",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2020/BCTC/VN/QUY%204/TCB_Baocaotaichinh_Q4_2020_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafef1.mediacdn.vn/Images/Uploaded/DuLieuDownload/2020/TCB_20Q4_BCTC_M.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC năm 2020 - 27/01/2021 - Riêng lẻ (Bản ký và đóng dấu)"
+    },
+    {
+     "year": 2020,
+     "period": "Q3",
+     "scope": "HN",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/BCTC_Quy_3_2020_Hop_nhat_ban_ky_va_dong_dau_cf845fcc7c_3ed27a0915.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/BCTC_Quy_32020_Hop_nhat_ban_tra_cuu_db2035dfd5_67cb8aabf0.docx",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2020/BCTC/VN/QUY%203/TCB_Baocaotaichinh_Q3_2020_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafef1.mediacdn.vn/Images/Uploaded/DuLieuDownload/2020/TCB_20Q3_BCTC_HN.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC 9 tháng năm 2020 - 26/10/2020 - Hợp nhất (Bản ký và đóng dấu)"
+    },
+    {
+     "year": 2020,
+     "period": "Q3",
+     "scope": "R",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/BCTC_Quy_32020_Rieng_le_ban_ky_va_dong_dau_2abb60fe0e_35de54cd87.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/BCTC_Quy_32020_Rieng_le_ban_tra_cuu_b234e9852f_bf815827d5.docx",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2020/BCTC/VN/QUY%203/TCB_Baocaotaichinh_Q3_2020_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafef1.mediacdn.vn/Images/Uploaded/DuLieuDownload/2020/TCB_20Q3_BCTC_M.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC 9 tháng năm 2020 - 26/10/2020 - Riêng lẻ (Bản ký và đóng dấu)"
+    },
+    {
+     "year": 2020,
+     "period": "Q2",
+     "scope": "HN",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/BCTC_Quy_22020_Hop_nhat_ban_ky_va_dong_dau_ca90b02170_2ac9602d35.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/BCTC_Quy_22020_Hop_nhat_ban_tra_cuu_81c33ade00_c5cefbd402.docx",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2020/BCTC/VN/QUY%202/TCB_Baocaotaichinh_Q2_2020_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafef1.mediacdn.vn/Images/Uploaded/DuLieuDownload/2020/TCB_20Q2_BCTC_HN.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC 6 tháng đầu năm 2020 - 27/07/2020 - Hợp nhất (Bản ký và đóng dấu)"
+    },
+    {
+     "year": 2020,
+     "period": "Q2",
+     "scope": "R",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/BCTC_Quy_22020_Rieng_le_ban_tra_cuu_7a6ab8a722_c0ee8d8fda.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/BCTC_Quy_22020_Rieng_le_ban_ky_va_dong_dau_62d5e8411d_5549b22692.docx",
+       "source": "web công ty",
+       "official": true
+      },
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2020/BCTC/VN/QUY%202/TCB_Baocaotaichinh_Q2_2020_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafef1.mediacdn.vn/Images/Uploaded/DuLieuDownload/2020/TCB_20Q2_BCTC_M.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC 6 tháng đầu năm 2020 - 27/07/2020 - Riêng lẻ (Bản tra cứu)"
+    },
+    {
+     "year": 2020,
+     "period": "Q1",
+     "scope": "HN",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/BCTC_Quy_12020_Hop_nhat_Ban_ky_va_dong_dau_f0053a746d_2151bd1f1c.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2020/BCTC/VN/QUY%201/TCB_Baocaotaichinh_Q1_2020_Hopnhat.PDF",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafef1.mediacdn.vn/Images/Uploaded/DuLieuDownload/2020/TCB_20Q1_BCTC_HN.PDF",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC 3 tháng đầu năm 2020 - 27/04/2020 - Hợp nhất (Bản ký và đóng dấu)"
+    },
+    {
+     "year": 2020,
+     "period": "Q1",
+     "scope": "R",
+     "url": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/BCTC_Quy_12020_Rieng_le_ban_ky_va_dong_dau_b0e1420c81_b69f83ad68.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2020/BCTC/VN/QUY%201/TCB_Baocaotaichinh_Q1_2020_Congtyme.PDF",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafef1.mediacdn.vn/Images/Uploaded/DuLieuDownload/2020/TCB_20Q1_BCTC_M.PDF",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC 3 tháng đầu năm 2020 - 27/04/2020 - Riêng lẻ (Bản ký và đóng dấu)"
+    }
+   ],
+   "name": "Ngân hàng TMCP Kỹ thương Việt Nam",
+   "exchange": "HOSE",
+   "listed_date": "2018-06-04",
+   "website": "https://techcombank.com",
+   "ir_url": "https://techcombank.com/nha-dau-tu/thong-tin-tai-chinh/bao-cao-tai-chinh-vas",
+   "market_cap_vnd": 199300416356250,
+   "avg_volume": 17092390,
+   "as_of": "2026-12-24",
+   "note": "Web công ty trỏ sai link BCTC hợp nhất Q1/2026 bản ký (ra file Q2/2026) nên dùng bản tra cứu. Bản thuyết minh điều chỉnh năm 2023 không đưa vào.",
+   "meets_criteria": true
+  },
+  {
+   "symbol": "VNM",
+   "reports": [
+    {
+     "year": 2026,
+     "period": "Q3SX",
+     "scope": "HN",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/20261030_VNM_BCTC_da_soat_xet_Q3_2026_Hop_nhat_010a30af2b.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2026/BCTC/VN/QUY%203/VNM_Baocaotaichinh_Q3_2026_Soatxet_Hopnhat.pdf?ver=fd0a5cd4",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/VNM_202610302020VNM2020BCTC20da20soat20xet20Q320262020Hop20nhat_31102026100642.pdf?v=1793416003813",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC hợp nhất 9 tháng đầu năm (đã soát xét) 2026",
+     "audited": true
+    },
+    {
+     "year": 2026,
+     "period": "Q3SX",
+     "scope": "R",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/20261030_VNM_BCTC_da_soat_xet_Q3_2026_Rieng_852fc9e189.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2026/BCTC/VN/QUY%203/VNM_Baocaotaichinh_Q3_2026_Soatxet_Congtyme.pdf?ver=2ce56b56",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/VNM_202610302020VNM2020BCTC20da20soat20xet20Q320262020Rieng_31102026101645.pdf?v=1793416607061",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC riêng 9 tháng đầu năm (đã soát xét) 2026",
+     "audited": true
+    },
+    {
+     "year": 2026,
+     "period": "Q1SX",
+     "scope": "HN",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/20260429_VNM_BCTC_DA_SOAT_XET_Q1_2026_HOP_NHAT_VN_d44326741a.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2026/BCTC/VN/QUY%201/VNM_Baocaotaichinh_Q1_2026_Soatxet_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/20260429_-_VNM_-_BCTC_DA_SOAT_XET_Q1.2026-_HOP_NHAT_VN_1777462060.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC hợp nhất quý 1 (đã soát xét) 2026",
+     "audited": true
+    },
+    {
+     "year": 2026,
+     "period": "Q1SX",
+     "scope": "R",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/20260429_VNM_BCTC_DA_SOAT_XET_Q1_2026_RIENG_VN_920896fa41.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2026/BCTC/VN/QUY%201/VNM_Baocaotaichinh_Q1_2026_Soatxet_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/20260429_-_VNM_-_BCTC_DA_SOAT_XET_Q1.2026_-_RIENG_VN_1777462064.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC riêng quý 1 (đã soát xét) 2026",
+     "audited": true
+    },
+    {
+     "year": 2025,
+     "period": "CN",
+     "scope": "HN",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/20260227_BCTC_KIEM_TOAN_2025_HOP_NHAT_VN_94f1e76e45.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2025/BCTC/VN/NAM/VNM_Baocaotaichinh_2025_Kiemtoan_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/VNM_Baocaotaichinh_2025_Kiemtoan_Hopnhat_20042026142451.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC hợp nhất cả năm (đã kiểm toán) 2025",
+     "audited": true
+    },
+    {
+     "year": 2025,
+     "period": "CN",
+     "scope": "R",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/20260227_BCTC_KIEM_TOAN_2025_RIENG_VN_513ddd4aca.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2025/BCTC/VN/NAM/VNM_Baocaotaichinh_2025_Kiemtoan_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/VNM_Baocaotaichinh_2025_Kiemtoan_Congtyme_20042026141729.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC riêng cả năm (đã kiểm toán) 2025",
+     "audited": true
+    },
+    {
+     "year": 2025,
+     "period": "Q4",
+     "scope": "HN",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/BCTC_VNM_31_12_2025_HOP_NHAT_VN_27bf15cfdc.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2025/BCTC/VN/QUY%204/VNM_Baocaotaichinh_Q4_2025_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/20260130_-_VNM_-_BCTC_Q4.2024_HOP_NHAT_-_VN_1769792607.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC hợp nhất quý 4 2025"
+    },
+    {
+     "year": 2025,
+     "period": "Q4",
+     "scope": "R",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/BCTC_VNM_31_12_2025_RIENG_VN_7397123b2c.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2025/BCTC/VN/QUY%204/VNM_Baocaotaichinh_Q4_2025_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/20260130_-_VNM_-_BCTC_Q4.2025_-_RIENG_-_VN_1769793271.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC riêng quý 4 2025"
+    },
+    {
+     "year": 2025,
+     "period": "Q3SX",
+     "scope": "HN",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/BCTC_DA_SOAT_XET_HOP_NHAT_VN_30_09_2025_1cdc00d66f.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2025/BCTC/VN/QUY%203/VNM_Baocaotaichinh_Q3_2025_Soatxet_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/20251030_-_VNM_-_BCTC_DA_SOAT_XET_-_HOP_NHAT_VN_1761904177.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC hợp nhất 9 tháng đầu năm (đã soát xét) 2025",
+     "audited": true
+    },
+    {
+     "year": 2025,
+     "period": "Q3SX",
+     "scope": "R",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/BCTC_DA_SOAT_XET_RIENG_VN_30_09_2025_c260a2d0e4.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2025/BCTC/VN/QUY%203/VNM_Baocaotaichinh_Q3_2025_Soatxet_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/20251030_-_VNM_-_BCTC_DA_SOAT_XET_-_RIENG_VN_1761904732.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC riêng 9 tháng đầu năm (đã soát xét) 2025",
+     "audited": true
+    },
+    {
+     "year": 2025,
+     "period": "Q1SX",
+     "scope": "HN",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/1745917000_20250429_VNM_BCTC_HN_Q1_2025_98db14f9e7.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2025/BCTC/VN/QUY%201/VNM_Baocaotaichinh_Q1_2025_Soatxet_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/VNM_Baocaotaichinh_Q1_2025_Soatxet_Hopnhat_21052025144351.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC hợp nhất quý 1 (đã soát xét) 2025",
+     "audited": true
+    },
+    {
+     "year": 2025,
+     "period": "Q1SX",
+     "scope": "R",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/1745917107_20250429_VNM_BCTC_RIENG_Q1_2025_3d7ff56f60.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2025/BCTC/VN/QUY%201/VNM_Baocaotaichinh_Q1_2025_Soatxet_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/VNM_25Q1_BCTC_M.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC riêng quý 1 (đã soát xét) 2025",
+     "audited": true
+    },
+    {
+     "year": 2024,
+     "period": "CN",
+     "scope": "HN",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/1740733443_20250228_VNM_BCTC_KIEM_TOAN_2024_HOP_NHAT_VN_632cc4f30d.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2024/BCTC/VN/NAM/VNM_Baocaotaichinh_2024_Kiemtoan_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/0012345679012345678cng-ty-c-phn-sa-vit-nam28022025-000000bo-co-ti-chnh-hp-nht-nm.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC hợp nhất cả năm (đã kiểm toán) 2024",
+     "audited": true
+    },
+    {
+     "year": 2024,
+     "period": "CN",
+     "scope": "R",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/1740733492_20250228_VNM_BCTC_KIEM_TOAN_2024_RIENG_VN_cd991bfcbc.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2024/BCTC/VN/NAM/VNM_Baocaotaichinh_2024_Kiemtoan_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/VNM_24CN_BCTC_MKT.pdf",
+       "source": "cafef",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/0012345679012345678cng-ty-c-phn-sa-vit-nam28022025-000000bo-co-ti-chnh-m-nm.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC riêng cả năm (đã kiểm toán) 2024",
+     "audited": true
+    },
+    {
+     "year": 2024,
+     "period": "Q4",
+     "scope": "HN",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/1737708008_20250124_VNM_BCTC_VNM_31_12_2024_HOP_NHAT_VN_2c869f7a9e.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2024/BCTC/VN/QUY%204/VNM_Baocaotaichinh_Q4_2024_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/vnm_07022025135218.xlsx",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC hợp nhất quý 4 2024"
+    },
+    {
+     "year": 2024,
+     "period": "Q4",
+     "scope": "R",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/1737708051_20250124_VNM_BCTC_VNM_31_12_2024_RIENG_VN_b39ac57fbf.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2024/BCTC/VN/QUY%204/VNM_Baocaotaichinh_Q4_2024_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/0006913580246913581cng-ty-c-phn-sa-vit-nam24012025-000000bo-co-ti-chnh-m-qu.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC riêng quý 4 2024"
+    },
+    {
+     "year": 2024,
+     "period": "Q3SX",
+     "scope": "HN",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/1730283768_20241030_VNM_BCTC_SOAT_XET_9_T_2024_HN_4b804b1fff.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2024/BCTC/VN/QUY%203/VNM_Baocaotaichinh_Q3_2024_Soatxet_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC hợp nhất 9 tháng đầu năm (đã soát xét) 2024",
+     "audited": true
+    },
+    {
+     "year": 2024,
+     "period": "Q3SX",
+     "scope": "R",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/1730283658_20241030_VNM_BCTC_SOAT_XET_9_T_2024_RIENG_4b031b1b85.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2024/BCTC/VN/QUY%203/VNM_Baocaotaichinh_Q3_2024_Soatxet_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC riêng 9 tháng đầu năm (đã soát xét) 2024",
+     "audited": true
+    },
+    {
+     "year": 2024,
+     "period": "Q3",
+     "scope": "HN",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/1730283848_20241030_VNM_BCTC_Q3_2024_HOP_NHAT_327eea56f5.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2024/BCTC/VN/QUY%203/VNM_Baocaotaichinh_Q3_2024_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/0001432806324110672cng-ty-c-phn-sa-vit-nam30102024-000000bo-co-ti-chnh-hp-nht-qu.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC hợp nhất quý 3 2024"
+    },
+    {
+     "year": 2024,
+     "period": "Q3",
+     "scope": "R",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/1730283703_20241030_VNM_BCTC_VNM_Q3_2024_RIENG_3a643f8cb9.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2024/BCTC/VN/QUY%203/VNM_Baocaotaichinh_Q3_2024_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/0001432806324110672cng-ty-c-phn-sa-vit-nam30102024-000000bo-co-ti-chnh-m-qu.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC riêng quý 3 2024"
+    },
+    {
+     "year": 2024,
+     "period": "Q2",
+     "scope": "HN",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/1722335975_BCTC_VNM_Q2_2024_HOP_NHAT_6e4ef42150.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2024/BCTC/VN/QUY%202/VNM_Baocaotaichinh_Q2_2024_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/00014116318464144552cng-ty-c-phn-sa-vit-nam30072024-172830bo-co-ti-chnh-hp-nht-qu-2-nm-2024.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC hợp nhất quý 2 2024"
+    },
+    {
+     "year": 2024,
+     "period": "Q2",
+     "scope": "R",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/1722335952_BCTC_VNM_Q2_2024_RIENG_a25ff559df.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2024/BCTC/VN/QUY%202/VNM_Baocaotaichinh_Q2_2024_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/00014116318464144552cng-ty-c-phn-sa-vit-nam30072024-175100bo-co-ti-chnh-m-qu-2-2024.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC riêng quý 2 2024"
+    },
+    {
+     "year": 2024,
+     "period": "Q1SX",
+     "scope": "HN",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/1714124396_BCTC_DA_SOAT_XET_HOP_NHAT_VN_31_03_2024_ec269a6818.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2024/BCTC/VN/QUY%201/VNM_Baocaotaichinh_Q1_2024_Soatxet_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/0002099802371541502cng-ty-c-phn-sa-vit-nam26042024-135808bo-co-ti-chnh-hp-nht-qu-1-nm-2024.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC hợp nhất quý 1 (đã soát xét) 2024",
+     "audited": true
+    },
+    {
+     "year": 2024,
+     "period": "Q1SX",
+     "scope": "R",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/1714124453_BCTC_DA_SOAT_XET_RIENG_VN_31_03_2024_3533b81b54.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2024/BCTC/VN/QUY%201/VNM_Baocaotaichinh_Q1_2024_Soatxet_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/0002099802371541502cng-ty-c-phn-sa-vit-nam26042024-132614bo-co-ti-chnh-m-qu-1-2024.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC riêng quý 1 (đã soát xét) 2024",
+     "audited": true
+    },
+    {
+     "year": 2023,
+     "period": "CN",
+     "scope": "HN",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/1709110844_BCTC_KIEM_TOAN_N2023_HOP_NHAT_VN_d0d821cd97.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2023/BCTC/VN/NAM/VNM_Baocaotaichinh_2023_Kiemtoan_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/000691699604743083cng-ty-c-phn-sa-vit-nam27022024-180124.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC hợp nhất cả năm (đã kiểm toán) 2023",
+     "audited": true
+    },
+    {
+     "year": 2023,
+     "period": "CN",
+     "scope": "R",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/1709110863_BCTC_KIEM_TOAN_N2023_RIENG_VN_832a5fe179.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2023/BCTC/VN/NAM/VNM_Baocaotaichinh_2023_Kiemtoan_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/000691699604743083cng-ty-c-phn-sa-vit-nam27022024-181306.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC riêng cả năm (đã kiểm toán) 2023",
+     "audited": true
+    },
+    {
+     "year": 2023,
+     "period": "Q4",
+     "scope": "HN",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/1706606816_BCTC_VNM_Hopnhat_31_12_2023_VN_488574c5ed.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/0014822134387351778cng-ty-c-phn-sa-vit-nam30012024-161854.pdf",
+       "source": "cafef",
+       "official": false
+      },
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2023/BCTC/VN/QUY%204/VNM_Baocaotaichinh_Q4_2023_Hopnhat.rar",
+       "source": "vietstock",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC hợp nhất quý 4 2023"
+    },
+    {
+     "year": 2023,
+     "period": "Q4",
+     "scope": "R",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/1706606858_BCTC_VNM_Rieng_31_12_2023_VN_f92ca8f23e.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2023/BCTC/VN/QUY%204/VNM_Baocaotaichinh_Q4_2023_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/0014822134387351778cng-ty-c-phn-sa-vit-nam30012024-163824.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC riêng quý 4 2023"
+    },
+    {
+     "year": 2023,
+     "period": "Q3SX",
+     "scope": "HN",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/1698663741_BCTC_SOAT_XET_9_T_2023_HOP_NHAT_VN_fabfe714f4.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2023/BCTC/VN/QUY%203/VNM_Baocaotaichinh_Q3_2023_Soatxet_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/00014829461196243204cng-ty-c-phn-sa-vit-nam29102023-143538.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC hợp nhất 9 tháng đầu năm (đã soát xét) 2023",
+     "audited": true
+    },
+    {
+     "year": 2023,
+     "period": "Q3SX",
+     "scope": "R",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/1698663832_BCTC_SOAT_XET_9_T_2023_RIENG_VNM_VN_a2a885a673.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2023/BCTC/VN/QUY%203/VNM_Baocaotaichinh_Q3_2023_Soatxet_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/00014829461196243204cng-ty-c-phn-sa-vit-nam29102023-141906.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC riêng 9 tháng đầu năm (đã soát xét) 2023",
+     "audited": true
+    },
+    {
+     "year": 2023,
+     "period": "Q3",
+     "scope": "HN",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/1698663779_BCTC_VNM_Q3_2023_HOP_NHAT_de875546cf.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2023/BCTC/VN/QUY%203/VNM_Baocaotaichinh_Q3_2023_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC hợp nhất quý 3 2023"
+    },
+    {
+     "year": 2023,
+     "period": "Q3",
+     "scope": "R",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/1698663812_BCTC_VNM_Q3_2023_RIENG_VNM_628a73f3a0.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2023/BCTC/VN/QUY%203/VNM_Baocaotaichinh_Q3_2023_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC riêng quý 3 2023"
+    },
+    {
+     "year": 2023,
+     "period": "Q2",
+     "scope": "HN",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/1690541897_BCTC_VNM_Q2_2023_HOP_NHAT_8bcaba1a29.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2023/BCTC/VN/QUY%202/VNM_Baocaotaichinh_Q2_2023_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC hợp nhất quý 2 2023"
+    },
+    {
+     "year": 2023,
+     "period": "Q2",
+     "scope": "R",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/1690541865_BCTC_VNM_Q2_2023_RIENG_VNM_ab82090674.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2023/BCTC/VN/QUY%202/VNM_Baocaotaichinh_Q2_2023_Congtyme.rar",
+       "source": "vietstock",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC riêng quý 2 2023"
+    },
+    {
+     "year": 2023,
+     "period": "Q1SX",
+     "scope": "HN",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/1682676955_BCTC_DA_SOAT_XET_HOP_NHAT_VN_31_03_23_c5e04ac866.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/00034602076124567475cng-ty-c-phn-sa-vit-nam28042023-105325.pdf",
+       "source": "cafef",
+       "official": false
+      },
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2023/BCTC/VN/QUY%201/VNM_Baocaotaichinh_Q1_2023_Soatxet_Hopnhat.rar",
+       "source": "vietstock",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC hợp nhất quý 1 (đã soát xét) 2023",
+     "audited": true
+    },
+    {
+     "year": 2023,
+     "period": "Q1SX",
+     "scope": "R",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/1682676996_BCTC_DA_SOAT_XET_RIENG_VN_31_03_23_5aca0afe72.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2023/BCTC/VN/QUY%201/VNM_Baocaotaichinh_Q1_2023_Soatxet_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/00034602076124567475cng-ty-c-phn-sa-vit-nam28042023-102329.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC riêng quý 1 (đã soát xét) 2023",
+     "audited": true
+    },
+    {
+     "year": 2022,
+     "period": "CN",
+     "scope": "HN",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/1677574020_BCTC_SOAT_XET_N2022_HOP_NHAT_VN_7c3bbe0265.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2022/BCTC/VN/NAM/VNM_Baocaotaichinh_2022_Kiemtoan_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/0006920415224913495cng-ty-c-phn-sa-vit-nam28022023-151832.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC hợp nhất cả năm (đã kiểm toán) 2022",
+     "audited": true
+    },
+    {
+     "year": 2022,
+     "period": "CN",
+     "scope": "R",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/1677574039_BCTC_SOAT_XET_N2022_RIENG_VN_507228959b.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2022/BCTC/VN/NAM/VNM_Baocaotaichinh_2022_Kiemtoan_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/0006920415224913495cng-ty-c-phn-sa-vit-nam28022023-144231.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC riêng cả năm (đã kiểm toán) 2022",
+     "audited": true
+    },
+    {
+     "year": 2022,
+     "period": "Q4",
+     "scope": "HN",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/1675075294_BCTC_VNM_Hopnhat_31_12_2022_VN_841aa1f362.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2022/BCTC/VN/QUY%204/VNM_Baocaotaichinh_Q4_2022_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/cng-ty-c-phn-sa-vit-nam30012023-145451.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC hợp nhất quý 4 2022"
+    },
+    {
+     "year": 2022,
+     "period": "Q4",
+     "scope": "R",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/1675075404_BCTC_VNM_Rieng_31_12_2022_VN_7260d1ca58.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2022/BCTC/VN/QUY%204/VNM_Baocaotaichinh_Q4_2022_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/cng-ty-c-phn-sa-vit-nam30012023-151112.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC riêng quý 4 2022"
+    },
+    {
+     "year": 2022,
+     "period": "Q3SX",
+     "scope": "HN",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/1675309372_1666953365_BC_SOAT_XET_9_T_2022_HOP_NHAT_VN_8192d60e89.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [],
+     "downloaded": false,
+     "title": "BCTC hợp nhất 9 tháng đầu năm (đã soát xét) 2022",
+     "audited": true
+    },
+    {
+     "year": 2022,
+     "period": "Q3SX",
+     "scope": "R",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/1675308849_1666953343_BC_SOAT_XET_9_T_2022_RIENG_VN_2d86db3161.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [],
+     "downloaded": false,
+     "title": "BCTC riêng 9 tháng đầu năm (đã soát xét) 2022",
+     "audited": true
+    },
+    {
+     "year": 2022,
+     "period": "Q3",
+     "scope": "HN",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/1666953415_BCTC_VNM_QUY_3_2022_HOP_NHAT_226612fada.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://static2.vietstock.vn/data/HOSE/2022/BCTC/VN/QUY%203/VNM_Baocaotaichinh_Q3_2022_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/VNM_22Q3_BCTC_HN.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC hợp nhất quý 3 2022"
+    },
+    {
+     "year": 2022,
+     "period": "Q3",
+     "scope": "R",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/1666953399_BCTC_VNM_QUY_3_2022_RIENG_d0012bec29.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2022/BCTC/VN/QUY%203/VNM_Baocaotaichinh_Q3_2022_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/BCTC/VNM_22Q3_BCTC_M.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC riêng quý 3 2022"
+    },
+    {
+     "year": 2022,
+     "period": "Q2",
+     "scope": "HN",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/1659109415_2_BCTC_VNM_Q2_2022_HOP_NHAT_VN_73cc104742.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2022/BCTC/VN/QUY%202/VNM_Baocaotaichinh_Q2_2022_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/2022/VNM_22Q2_BCTC_HN.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC hợp nhất quý 2 2022"
+    },
+    {
+     "year": 2022,
+     "period": "Q2",
+     "scope": "R",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/1659109394_4_BCTC_VNM_Q2_2022_RIENG_VN_f50899dcff.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2022/BCTC/VN/QUY%202/VNM_Baocaotaichinh_Q2_2022_Congtyme.rar",
+       "source": "vietstock",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC riêng quý 2 2022"
+    },
+    {
+     "year": 2022,
+     "period": "Q1SX",
+     "scope": "HN",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/1675309370_1651228669_CONSOL_VN_31_03_22_354bdc3053.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2022/BCTC/VN/QUY%201/VNM_Baocaotaichinh_Q1_2022_Soatxet_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/2022/VNM_22Q1_BCTC_HN.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC hợp nhất quý 1 (đã soát xét) 2022",
+     "audited": true
+    },
+    {
+     "year": 2022,
+     "period": "Q1SX",
+     "scope": "R",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/1675308848_1651228361_SINGLE_VN_31_03_22_5d77e3bfb8.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2022/BCTC/VN/QUY%201/VNM_Baocaotaichinh_Q1_2022_Soatxet_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafefnew.mediacdn.vn/Images/Uploaded/DuLieuDownload/2022/VNM_22Q1_BCTC_M.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC riêng quý 1 (đã soát xét) 2022",
+     "audited": true
+    },
+    {
+     "year": 2021,
+     "period": "CN",
+     "scope": "HN",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/1646046854_Consol_31_12_2021_VN_db8e96a042.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2021/BCTC/VN/NAM/VNM_Baocaotaichinh_2021_Kiemtoan_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafef1.mediacdn.vn/Images/Uploaded/DuLieuDownload/2021/VNM_21CN_BCTC_HNKT.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC hợp nhất cả năm (đã kiểm toán) 2021",
+     "audited": true
+    },
+    {
+     "year": 2021,
+     "period": "CN",
+     "scope": "R",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/1646045902_Seperate_31_12_2021_VN_862b865733.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2021/BCTC/VN/NAM/VNM_Baocaotaichinh_2021_Kiemtoan_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafef1.mediacdn.vn/Images/Uploaded/DuLieuDownload/2021/VNM_21CN_BCTC_MKT.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC riêng cả năm (đã kiểm toán) 2021",
+     "audited": true
+    },
+    {
+     "year": 2021,
+     "period": "Q4",
+     "scope": "HN",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/1643362543_1_1_BC_Hop_nhat_31_12_2021_VN_f7ec8e84db.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2021/BCTC/VN/QUY%204/VNM_Baocaotaichinh_Q4_2021_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafef1.mediacdn.vn/Images/Uploaded/DuLieuDownload/2021/VNM_21Q4_BCTC_HN.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC hợp nhất quý 4 2021"
+    },
+    {
+     "year": 2021,
+     "period": "Q4",
+     "scope": "R",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/1643363106_1_2_BC_rieng_31_12_2021_VN_9262e3e489.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2021/BCTC/VN/QUY%204/VNM_Baocaotaichinh_Q4_2021_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafef1.mediacdn.vn/Images/Uploaded/DuLieuDownload/2021/VNM_21Q4_BCTC_M.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC riêng quý 4 2021"
+    },
+    {
+     "year": 2021,
+     "period": "Q3SX",
+     "scope": "HN",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/1635496713_KPMG_BCTC_HOP_NHAT_30_09_2021_VN_434a14e75f.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2021/BCTC/VN/QUY%203/VNM_Baocaotaichinh_Q3_2021_Soatxet_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafef1.mediacdn.vn/Images/Uploaded/DuLieuDownload/2021/VNM_21Q3_BCTC_HN.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC hợp nhất 9 tháng đầu năm (đã soát xét) 2021",
+     "audited": true
+    },
+    {
+     "year": 2021,
+     "period": "Q3SX",
+     "scope": "R",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/1635496687_KPMG_BCTC_RIENG_30_09_2021_VN_1f45597569.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2021/BCTC/VN/QUY%203/VNM_Baocaotaichinh_Q3_2021_Soatxet_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafef1.mediacdn.vn/Images/Uploaded/DuLieuDownload/2021/VNM_21Q3_BCTC_M.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC riêng 9 tháng đầu năm (đã soát xét) 2021",
+     "audited": true
+    },
+    {
+     "year": 2021,
+     "period": "Q3",
+     "scope": "HN",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/1635496954_VNM_BCTC_HOP_NHAT_30_09_2021_VN_010d1bb56f.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [],
+     "downloaded": false,
+     "title": "BCTC hợp nhất quý 3 2021"
+    },
+    {
+     "year": 2021,
+     "period": "Q3",
+     "scope": "R",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/1635496923_VNM_BCTC_RIENG_30_09_2021_VN_dc1bdaaeea.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [],
+     "downloaded": false,
+     "title": "BCTC riêng quý 3 2021"
+    },
+    {
+     "year": 2021,
+     "period": "Q2",
+     "scope": "HN",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/1627633959_Consol_FS_300621_VN_Q2_4334c53c96.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2021/BCTC/VN/QUY%202/VNM_Baocaotaichinh_Q2_2021_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafef1.mediacdn.vn/Images/Uploaded/DuLieuDownload/2021/VNM_21Q2_BCTC_HN.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC hợp nhất quý 2 2021"
+    },
+    {
+     "year": 2021,
+     "period": "Q2",
+     "scope": "R",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/1627633915_Separate_FS_300621_VN_Q2_6ee1a808f7.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2021/BCTC/VN/QUY%202/VNM_Baocaotaichinh_Q2_2021_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafef1.mediacdn.vn/Images/Uploaded/DuLieuDownload/2021/VNM_21Q2_BCTC_M.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC riêng quý 2 2021"
+    },
+    {
+     "year": 2021,
+     "period": "Q1SX",
+     "scope": "HN",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/1619682284_FS_31032021_Consol_VN_20871e0b0d.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2021/BCTC/VN/QUY%201/VNM_Baocaotaichinh_Q1_2021_Soatxet_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafef1.mediacdn.vn/Images/Uploaded/DuLieuDownload/2021/VNM_21Q1_BCTC_HN.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC hợp nhất quý 1 (đã soát xét) 2021",
+     "audited": true
+    },
+    {
+     "year": 2021,
+     "period": "Q1SX",
+     "scope": "R",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/1619682244_FS_31032021_Separate_VN_572c13fe5c.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2021/BCTC/VN/QUY%201/VNM_Baocaotaichinh_Q1_2021_Soatxet_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafef1.mediacdn.vn/Images/Uploaded/DuLieuDownload/2021/VNM_21Q1_BCTC_M.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC riêng quý 1 (đã soát xét) 2021",
+     "audited": true
+    },
+    {
+     "year": 2020,
+     "period": "CN",
+     "scope": "HN",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/1614600464_BCTC_Hop_Nhat_31_12_20_VN_FN_e0fe384d44.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2020/BCTC/VN/NAM/VNM_Baocaotaichinh_2020_Kiemtoan_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafef1.mediacdn.vn/Images/Uploaded/DuLieuDownload/2020/VNM_20CN_BCTC_HNKT.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC hợp nhất cả năm (đã kiểm toán) 2020",
+     "audited": true
+    },
+    {
+     "year": 2020,
+     "period": "CN",
+     "scope": "R",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/1614600482_BCTC_rieng_31_12_20_VN_FN_79205345b8.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2020/BCTC/VN/NAM/VNM_Baocaotaichinh_2020_Kiemtoan_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafef1.mediacdn.vn/Images/Uploaded/DuLieuDownload/2020/VNM_20CN_BCTC_MKT.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC riêng cả năm (đã kiểm toán) 2020",
+     "audited": true
+    },
+    {
+     "year": 2020,
+     "period": "Q4",
+     "scope": "HN",
+     "url": "http://static2.vietstock.vn/data/HOSE/2020/BCTC/VN/QUY%204/VNM_Baocaotaichinh_Q4_2020_Hopnhat.pdf",
+     "source": "vietstock",
+     "official": false,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://cafef1.mediacdn.vn/Images/Uploaded/DuLieuDownload/2020/VNM_20Q4_BCTC_HN.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính Hợp nhất quý 4 năm 2020"
+    },
+    {
+     "year": 2020,
+     "period": "Q4",
+     "scope": "R",
+     "url": "http://static2.vietstock.vn/data/HOSE/2020/BCTC/VN/QUY%204/VNM_Baocaotaichinh_Q4_2020_Congtyme.pdf",
+     "source": "vietstock",
+     "official": false,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "https://cafef1.mediacdn.vn/Images/Uploaded/DuLieuDownload/2020/VNM_20Q4_BCTC_M.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "Báo cáo tài chính Công ty mẹ quý 4 năm 2020"
+    },
+    {
+     "year": 2020,
+     "period": "Q3SX",
+     "scope": "HN",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/1604047232_BCTC_Hop_nhat_30_09_2020_VN_0ef50591e3.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2020/BCTC/VN/QUY%203/VNM_Baocaotaichinh_Q3_2020_Soatxet_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafef1.mediacdn.vn/Images/Uploaded/DuLieuDownload/2020/VNM_20Q3_BCTC_HN.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC hợp nhất 9 tháng đầu năm (đã soát xét) 2020",
+     "audited": true
+    },
+    {
+     "year": 2020,
+     "period": "Q3SX",
+     "scope": "R",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/1604047209_BCTC_Rieng_30_09_2020_VN_8f6bc1582b.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2020/BCTC/VN/QUY%203/VNM_Baocaotaichinh_Q3_2020_Kiemtoan_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC riêng 9 tháng đầu năm (đã soát xét) 2020",
+     "audited": true
+    },
+    {
+     "year": 2020,
+     "period": "Q1SX",
+     "scope": "HN",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/1588398516_Consol_31_3_2020_VN_b63cb5f728.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2020/BCTC/VN/QUY%201/VNM_Baocaotaichinh_Q1_2020_Soatxet_Hopnhat.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafef1.mediacdn.vn/Images/Uploaded/DuLieuDownload/2020/VNM_20Q1_BCTC_HN.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC hợp nhất quý 1 (đã soát xét) 2020",
+     "audited": true
+    },
+    {
+     "year": 2020,
+     "period": "Q1SX",
+     "scope": "R",
+     "url": "https://d8um25gjecm9v.cloudfront.net/cms/1588398458_Single_31_3_2020_VN_6284a3093e.pdf",
+     "source": "web công ty",
+     "official": true,
+     "link_ok": true,
+     "checked_at": "2026-12-25",
+     "alt_urls": [
+      {
+       "url": "http://static2.vietstock.vn/data/HOSE/2020/BCTC/VN/QUY%201/VNM_Baocaotaichinh_Q1_2020_Soatxet_Congtyme.pdf",
+       "source": "vietstock",
+       "official": false
+      },
+      {
+       "url": "https://cafef1.mediacdn.vn/Images/Uploaded/DuLieuDownload/2020/VNM_20Q1_BCTC_M.pdf",
+       "source": "cafef",
+       "official": false
+      }
+     ],
+     "downloaded": false,
+     "title": "BCTC riêng quý 1 (đã soát xét) 2020",
+     "audited": true
+    }
+   ],
+   "name": "Công ty Cổ phần Sữa Việt Nam",
+   "exchange": "HOSE",
+   "listed_date": "2006-01-19",
+   "website": "https://www.vinamilk.com.vn",
+   "ir_url": "https://www.vinamilk.com.vn/investor/reports/financial",
+   "market_cap_vnd": 112648598485500,
+   "avg_volume": 2473180,
+   "as_of": "2026-12-24",
+   "note": "BCTC quý 1 và quý 3 thường được soát xét (Q1SX, Q3SX). Q3SX gồm cả các bản ghi là \"9 tháng đã soát xét\".",
+   "meets_criteria": true
+  }
+ ]
+}

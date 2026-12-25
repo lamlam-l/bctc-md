@@ -1,0 +1,277 @@
+{
+ "symbol": "HSG",
+ "ir_url": "https://hoasengroup.vn/vi/quan-he-co-dong/bao-cao-tai-chinh/29/",
+ "note": "Niên độ ghi NDTC Y1-Y2 trên báo cáo: gán năm = Y2 (theo cách company_list đang dùng). Bán niên soát xét NDTC 2025-2026 không lấy (6T).",
+ "links": [
+  {
+   "title": "20251229 - HSG - BCTC hop nhat NDTC 2024-2025 da kiem toan",
+   "url": "https://hoasengroup.vn/wp-content/uploads/2025/12/20251229-hsg-bctc-hop-nhat-ndtc-2024-2025-da-kiem-toan.pdf",
+   "year": 2025,
+   "period": "CN",
+   "scope": "HN",
+   "page": "https://hoasengroup.vn/vi/bai-viet/hsg-bao-cao-tai-chinh-va-giai-trinh-kqkd-hop-nhat-ndtc-2024-2025-da-kiem-toan/",
+   "verified": true
+  },
+  {
+   "title": "20261223 - HSG - BCTC rieng cong ty me NDTC 2025-2026 da kiem toan",
+   "url": "https://hoasengroup.vn/wp-content/uploads/2026/12/20261223-hsg-bctc-rieng-cong-ty-me-ndtc-2025-2026-da-kiem-toan.pdf",
+   "year": 2026,
+   "period": "CN",
+   "scope": "R",
+   "page": "https://hoasengroup.vn/vi/quan-he-co-dong/bao-cao-tai-chinh/29/",
+   "verified": true
+  },
+  {
+   "title": "20261223 - HSG - BCTC rieng cong ty me NDTC 2025-2026 da kiem toan",
+   "url": "https://hoasengroup.vn/wp-content/uploads/2026/12/20261223-hsg-bctc-rieng-cong-ty-me-ndtc-2025-2026-da-kiem-toan.pdf",
+   "year": 2026,
+   "period": "CN",
+   "scope": "R",
+   "page": "https://hoasengroup.vn/vi/bai-viet/hsg-bao-cao-tai-chinh-rieng-va-giai-trinh-kqkd-rieng-cong-ty-me-ndtc-2025-2026-da-kiem-toan/",
+   "verified": true
+  },
+  {
+   "title": "20261223 - HSG - BCTC Hop nhat NDTC 2025-2026 da kiem toan",
+   "url": "https://hoasengroup.vn/wp-content/uploads/2026/12/20261223-hsg-bctc-hop-nhat-ndtc-2025-2026-da-kiem-toan.pdf",
+   "year": 2026,
+   "period": "CN",
+   "scope": "HN",
+   "page": "https://hoasengroup.vn/vi/quan-he-co-dong/bao-cao-tai-chinh/29/",
+   "verified": true
+  },
+  {
+   "title": "20261223 - HSG - BCTC Hop nhat NDTC 2025-2026 da kiem toan",
+   "url": "https://hoasengroup.vn/wp-content/uploads/2026/12/20261223-hsg-bctc-hop-nhat-ndtc-2025-2026-da-kiem-toan.pdf",
+   "year": 2026,
+   "period": "CN",
+   "scope": "HN",
+   "page": "https://hoasengroup.vn/vi/bai-viet/hsg-bao-cao-tai-chinh-va-giai-trinh-kqkd-hop-nhat-ndtc-2025-2026-da-kiem-toan/",
+   "verified": true
+  },
+  {
+   "title": "20261030 - HSG - BCTC hop nhat Quy IV NDTC 2025-2026",
+   "url": "https://hoasengroup.vn/wp-content/uploads/2026/10/20261030-hsg-bctc-hop-nhat-quy-iv-ndtc-2025-2026-1.pdf",
+   "year": 2026,
+   "period": "Q4",
+   "scope": "HN",
+   "page": "https://hoasengroup.vn/vi/quan-he-co-dong/bao-cao-tai-chinh/29/",
+   "verified": true
+  },
+  {
+   "title": "20261030 - HSG - BCTC hop nhat Quy IV NDTC 2025-2026",
+   "url": "https://hoasengroup.vn/wp-content/uploads/2026/10/20261030-hsg-bctc-hop-nhat-quy-iv-ndtc-2025-2026-1.pdf",
+   "year": 2026,
+   "period": "Q4",
+   "scope": "HN",
+   "page": "https://hoasengroup.vn/vi/bai-viet/hsg-bao-cao-tai-chinh-hop-nhat-va-giai-trinh-kqkd-hop-nhat-quy-iv-ndtc-2025-2026/",
+   "verified": true
+  },
+  {
+   "title": "20261030 - HSG - BCTC rieng Cty me Quy IV NDTC 2025-2026",
+   "url": "https://hoasengroup.vn/wp-content/uploads/2026/10/20261030-hsg-bctc-rieng-cty-me-quy-iv-ndtc-2025-2026.pdf",
+   "year": 2026,
+   "period": "Q4",
+   "scope": "R",
+   "page": "https://hoasengroup.vn/vi/quan-he-co-dong/bao-cao-tai-chinh/29/",
+   "verified": true
+  },
+  {
+   "title": "20261030 - HSG - BCTC rieng Cty me Quy IV NDTC 2025-2026",
+   "url": "https://hoasengroup.vn/wp-content/uploads/2026/10/20261030-hsg-bctc-rieng-cty-me-quy-iv-ndtc-2025-2026.pdf",
+   "year": 2026,
+   "period": "Q4",
+   "scope": "R",
+   "page": "https://hoasengroup.vn/vi/bai-viet/hsg-bao-cao-tai-chinh-rieng-va-giai-trinh-kqkd-rieng-cong-ty-me-quy-iv-ndtc-2025-2026/",
+   "verified": true
+  },
+  {
+   "title": "20260729 - HSG - BCTC HN Quy III NDTC 2025-2026",
+   "url": "https://hoasengroup.vn/wp-content/uploads/2026/07/20260729-hsg-bctc-hn-quy-iii-ndtc-2025-2026.pdf",
+   "year": 2026,
+   "period": "Q3",
+   "scope": "HN",
+   "page": "https://hoasengroup.vn/vi/quan-he-co-dong/bao-cao-tai-chinh/29/",
+   "verified": true
+  },
+  {
+   "title": "20260729 - HSG - BCTC HN Quy III NDTC 2025-2026",
+   "url": "https://hoasengroup.vn/wp-content/uploads/2026/07/20260729-hsg-bctc-hn-quy-iii-ndtc-2025-2026.pdf",
+   "year": 2026,
+   "period": "Q3",
+   "scope": "HN",
+   "page": "https://hoasengroup.vn/vi/bai-viet/hsg-bao-cao-tai-chinh-hop-nhat-va-giai-trinh-kqkd-hop-nhat-quy-iii-ndtc-2025-2026/",
+   "verified": true
+  },
+  {
+   "title": "20260729 - HSG - BCTC rieng cty me Quy III NDTC 2025-2026",
+   "url": "https://hoasengroup.vn/wp-content/uploads/2026/07/20260729-hsg-bctc-rieng-cty-me-quy-iii-ndtc-2025-2026.pdf",
+   "year": 2026,
+   "period": "Q3",
+   "scope": "R",
+   "page": "https://hoasengroup.vn/vi/quan-he-co-dong/bao-cao-tai-chinh/29/",
+   "verified": true
+  },
+  {
+   "title": "20260729 - HSG - BCTC rieng cty me Quy III NDTC 2025-2026",
+   "url": "https://hoasengroup.vn/wp-content/uploads/2026/07/20260729-hsg-bctc-rieng-cty-me-quy-iii-ndtc-2025-2026.pdf",
+   "year": 2026,
+   "period": "Q3",
+   "scope": "R",
+   "page": "https://hoasengroup.vn/vi/bai-viet/hsg-bao-cao-tai-chinh-rieng-va-giai-trinh-kqkd-rieng-cong-ty-me-quy-iii-ndtc-2025-2026/",
+   "verified": true
+  },
+  {
+   "title": "20260429 - HSG - BCTC rieng cty me Quy II NDTC 2025-2026",
+   "url": "https://hoasengroup.vn/wp-content/uploads/2026/04/20260429-hsg-bctc-rieng-cty-me-quy-ii-ndtc-2025-2026.pdf",
+   "year": 2026,
+   "period": "Q2",
+   "scope": "R",
+   "page": "https://hoasengroup.vn/vi/quan-he-co-dong/bao-cao-tai-chinh/29/?pg=2",
+   "verified": true
+  },
+  {
+   "title": "20260429 - HSG - BCTC rieng cty me Quy II NDTC 2025-2026",
+   "url": "https://hoasengroup.vn/wp-content/uploads/2026/04/20260429-hsg-bctc-rieng-cty-me-quy-ii-ndtc-2025-2026.pdf",
+   "year": 2026,
+   "period": "Q2",
+   "scope": "R",
+   "page": "https://hoasengroup.vn/vi/bai-viet/20260429-hsg-bctc-rieng-cty-me-quy-ii-ndtc-2025-2026/",
+   "verified": true
+  },
+  {
+   "title": "20260429 - HSG - BCTC HN Quy II NDTC 2025-2026",
+   "url": "https://hoasengroup.vn/wp-content/uploads/2026/04/20260429-hsg-bctc-hn-quy-ii-ndtc-2025-2026.pdf",
+   "year": 2026,
+   "period": "Q2",
+   "scope": "HN",
+   "page": "https://hoasengroup.vn/vi/quan-he-co-dong/bao-cao-tai-chinh/29/?pg=2",
+   "verified": true
+  },
+  {
+   "title": "20260429 - HSG - BCTC HN Quy II NDTC 2025-2026",
+   "url": "https://hoasengroup.vn/wp-content/uploads/2026/04/20260429-hsg-bctc-hn-quy-ii-ndtc-2025-2026.pdf",
+   "year": 2026,
+   "period": "Q2",
+   "scope": "HN",
+   "page": "https://hoasengroup.vn/vi/bai-viet/hsg-bao-cao-tai-chinh-hop-nhat-va-giai-trinh-kqkd-hop-nhat-quy-ii-ndtc-2025-2026/",
+   "verified": true
+  },
+  {
+   "title": "20260130 - HSG - BCTC rieng Cong ty me Quy I NDTC 2025-2026",
+   "url": "https://hoasengroup.vn/wp-content/uploads/2026/01/20260130-hsg-bctc-rieng-cong-ty-me-quy-i-ndtc-2025-2026.pdf",
+   "year": 2026,
+   "period": "Q1",
+   "scope": "R",
+   "page": "https://hoasengroup.vn/vi/quan-he-co-dong/bao-cao-tai-chinh/29/?pg=2",
+   "verified": true
+  },
+  {
+   "title": "20260130 - HSG - BCTC rieng Cong ty me Quy I NDTC 2025-2026",
+   "url": "https://hoasengroup.vn/wp-content/uploads/2026/01/20260130-hsg-bctc-rieng-cong-ty-me-quy-i-ndtc-2025-2026.pdf",
+   "year": 2026,
+   "period": "Q1",
+   "scope": "R",
+   "page": "https://hoasengroup.vn/vi/bai-viet/hsg-bao-cao-tai-chinh-cong-ty-me-va-giai-trinh-kqkd-rieng-cong-ty-me-quy-i-ndtc-2025-2026/",
+   "verified": true
+  },
+  {
+   "title": "20260130 - HSG - BCTC HN Quy 1 NDTC 2025-2026",
+   "url": "https://hoasengroup.vn/wp-content/uploads/2026/01/20260130-hsg-bctc-hn-quy-1-ndtc-2025-2026.pdf",
+   "year": 2026,
+   "period": "Q1",
+   "scope": "HN",
+   "page": "https://hoasengroup.vn/vi/quan-he-co-dong/bao-cao-tai-chinh/29/?pg=2",
+   "verified": true
+  },
+  {
+   "title": "20260130 - HSG - BCTC HN Quy 1 NDTC 2025-2026",
+   "url": "https://hoasengroup.vn/wp-content/uploads/2026/01/20260130-hsg-bctc-hn-quy-1-ndtc-2025-2026.pdf",
+   "year": 2026,
+   "period": "Q1",
+   "scope": "HN",
+   "page": "https://hoasengroup.vn/vi/bai-viet/hsg-bao-cao-tai-chinh-hop-nhat-va-giai-trinh-kqkd-hop-nhat-quy-i-ndtc-2025-2026/",
+   "verified": true
+  },
+  {
+   "title": "20251229 - HSG - BCTC rieng cong ty me NDTC 2024-2025 da kiem toan",
+   "url": "https://hoasengroup.vn/wp-content/uploads/2025/12/20251229-hsg-bctc-rieng-cong-ty-me-ndtc-2024-2025-da-kiem-toan.pdf",
+   "year": 2025,
+   "period": "CN",
+   "scope": "R",
+   "page": "https://hoasengroup.vn/vi/quan-he-co-dong/bao-cao-tai-chinh/29/?pg=3",
+   "verified": true
+  },
+  {
+   "title": "20251229 - HSG - BCTC rieng cong ty me NDTC 2024-2025 da kiem toan",
+   "url": "https://hoasengroup.vn/wp-content/uploads/2025/12/20251229-hsg-bctc-rieng-cong-ty-me-ndtc-2024-2025-da-kiem-toan.pdf",
+   "year": 2025,
+   "period": "CN",
+   "scope": "R",
+   "page": "https://hoasengroup.vn/vi/bai-viet/hsg-bao-cao-tai-chinh-rieng-va-giai-trinh-kqkd-rieng-cong-ty-me-ndtc-2024-2025-da-kiem-toan/",
+   "verified": true
+  },
+  {
+   "title": "20251229 - HSG - BCTC hop nhat NDTC 2024-2025 da kiem toan",
+   "url": "https://hoasengroup.vn/wp-content/uploads/2025/12/20251229-hsg-bctc-hop-nhat-ndtc-2024-2025-da-kiem-toan.pdf",
+   "year": 2025,
+   "period": "CN",
+   "scope": "HN",
+   "page": "https://hoasengroup.vn/vi/quan-he-co-dong/bao-cao-tai-chinh/29/?pg=3",
+   "verified": true
+  },
+  {
+   "title": "20251030 - HSG - BCTC rieng cty me Quy 4 NDTC 2024-2025",
+   "url": "https://hoasengroup.vn/wp-content/uploads/2025/10/20251030-hsg-bctc-rieng-cty-me-quy-4-ndtc-2024-2025.pdf",
+   "year": 2025,
+   "period": "Q4",
+   "scope": "R",
+   "page": "https://hoasengroup.vn/vi/quan-he-co-dong/bao-cao-tai-chinh/29/?pg=3",
+   "verified": true
+  },
+  {
+   "title": "20251030 - HSG - BCTC rieng cty me Quy 4 NDTC 2024-2025",
+   "url": "https://hoasengroup.vn/wp-content/uploads/2025/10/20251030-hsg-bctc-rieng-cty-me-quy-4-ndtc-2024-2025.pdf",
+   "year": 2025,
+   "period": "Q4",
+   "scope": "R",
+   "page": "https://hoasengroup.vn/vi/bai-viet/hsg-bao-cao-tai-chinh-va-giai-trinh-kqkd-rieng-cong-ty-me-quy-iv-ndtc-2024-2025/",
+   "verified": true
+  },
+  {
+   "title": "20251030 - HSG - BCTC hop nhat Quy 4 NDTC 2024-2025",
+   "url": "https://hoasengroup.vn/wp-content/uploads/2025/10/20251030-hsg-bctc-hop-nhat-quy-4-ndtc-2024-2025.pdf",
+   "year": 2025,
+   "period": "Q4",
+   "scope": "HN",
+   "page": "https://hoasengroup.vn/vi/quan-he-co-dong/bao-cao-tai-chinh/29/?pg=3",
+   "verified": true
+  },
+  {
+   "title": "20251030 - HSG - BCTC hop nhat Quy 4 NDTC 2024-2025",
+   "url": "https://hoasengroup.vn/wp-content/uploads/2025/10/20251030-hsg-bctc-hop-nhat-quy-4-ndtc-2024-2025.pdf",
+   "year": 2025,
+   "period": "Q4",
+   "scope": "HN",
+   "page": "https://hoasengroup.vn/vi/bai-viet/hsg-bao-cao-tai-chinh-va-giai-trinh-kqkd-hop-nhat-quy-iv-ndtc-2024-2025/",
+   "verified": true
+  },
+  {
+   "title": "20250730 - HSG - BCTC rieng cty me Quy III NDTC 2024-2025",
+   "url": "https://hoasengroup.vn/wp-content/uploads/2025/07/20250730-hsg-bctc-rieng-cty-me-quy-iii-ndtc-2024-2025.pdf",
+   "year": 2025,
+   "period": "Q3",
+   "scope": "R",
+   "page": "https://hoasengroup.vn/vi/quan-he-co-dong/bao-cao-tai-chinh/29/?pg=3",
+   "verified": true
+  },
+  {
+   "title": "20250730 - HSG - BCTC rieng cty me Quy III NDTC 2024-2025",
+   "url": "https://hoasengroup.vn/wp-content/uploads/2025/07/20250730-hsg-bctc-rieng-cty-me-quy-iii-ndtc-2024-2025.pdf",
+   "year": 2025,
+   "period": "Q3",
+   "scope": "R",
+   "page": "https://hoasengroup.vn/vi/bai-viet/hsg-bao-cao-tai-chinh-va-giai-trinh-kqkd-rieng-cong-ty-me-quy-iii-ndtc-2024-2025/",
+   "verified": true
+  }
+ ]
+}

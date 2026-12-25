@@ -1,0 +1,28 @@
+hãy viết 1 vài skill trong project này: guide AI lấy thông tin files về các công ty trên sàn chứng khoán việt nam
+
+1. Lấy thông tin công ty và các file tương ứng.
+- đầu tiền, phải tìm nguồn uy tín (nhiều nguồn), để tạo file: company_list.json liệt kê tất cả các công ty trên sàn chứng khoán việt nam. Điều kiện: vốn hóa từ mức trung bình trở lên (lớn hơn khoảng 1000 tỷ), và có thanh khoản (lớn hơn khoảng 1000 cổ/ngày)
+- sau đó, với mỗi công ty, ai tìm báo cáo tài chính của công ty, cả mẹ và hơp nhất, qua tất cả các năm (từ lúc niêm yết), và lưu lại hết links vào file company_list.json. lưu ý với AI: link phải hoạt động. Ưu tiên link từ chính trang web công ty đó. Nếu bị chặn: tìm link khác từ các trang khác.
+- bảo ai lưu lại các nguồn mà nó tìm vào luôn file company_list.json, bao gồm các nguồn để lấy thông tin các công ty, và các nguồn để lấy thông tin files
+- bảo ai rằng nó có thể dùng subagent để hỗ trợ tìm kiếm. batch khoảng vài ~ vài chục công ty 1 lần. hoặc dùng cách khác tùy nó
+
+
+
+2. cập nhật file
+- đọc file company_list.json, cập nhật mới nhất về các công ty đáp ứng tiêu chuẩn trên dựa vào các link. link hỏng thì tìm link khác. cập nhật lại vào company_list.json. bổ sung thêm công ty, không xóa.
+- với mỗi công ty, xem rằng đã có thêm bctc cho quý mới hay chưa? nếu có thì thêm. cập nhật file tương ứng.
+- báo cáo về các thay đổi.
+
+
+
+
+
+cho bạn: viết 1 script nodejs để đọc file json:
+- tạo folder bctc nếu chưa có
+- trong folder đó, tạo n folder ứng với mỗi công ty. chưa có thì tạo, có rồi thì thôi
+- với mỗi công ty, mỗi bctc check xem công ty đó trong company_list.json đã được tải hay chưa (có trường downloaded: true). có rồi thì thôi, chưa thì tải, sửa tên cho chuẩn: <Tên công ty>_<khoảng thời gian (quý nào, nửa năm, ...)_<HN (hợp nhật) hoặc R (riêng)>.<đuôi file>. rồi update
+Ex: TCB_Q3_HN.pdf
+- hiện tiến trình cụ thể ở terminal
+
+
+đàu tiên, trả lời tôi: liệu quy trình trên có hợp lý không? có vấn đề gì không? rồi bạn sẽ bắt đầu viết
