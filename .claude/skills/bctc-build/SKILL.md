@@ -31,6 +31,8 @@ File cố ý chỉ giữ thông tin cần thiết. Không thêm trường khác;
 - Báo cáo: `year`, `period`, `scope`, `url`, `backup_url` (tối đa một link, nên ở website khác), `official` (link từ web công ty), `downloaded`; `note` nếu cần, `link_error` chỉ khi link hỏng.
 - `meta.as_of`: ngày của số liệu vốn hóa và KLGD.
 
+`downloaded: true` nghĩa là **đã từng tải**, không phải file còn trong `bctc/`. Người dùng chủ động xóa bớt file vì quá nặng, nên `downloaded: true` mà không thấy file là **bình thường**: không báo lỗi, không đổi thành `false`, không tải lại, trừ khi người dùng yêu cầu.
+
 `note` viết ngắn, chỉ dùng khi có điều bất thường.
 
 ## Chọn nguồn

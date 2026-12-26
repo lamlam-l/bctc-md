@@ -49,7 +49,7 @@ Lệnh này kiểm tra mọi link, tự đổi sang link dự phòng còn sống
 
 Với link còn hỏng, tìm theo thứ tự: web công ty, các nguồn trong `sources.files`, trang công bố thông tin của sở giao dịch và cơ quan quản lý, tìm kiếm web. Ghi patch cùng `year`/`period`/`scope` rồi merge; link mới sẽ thay link hỏng. Nếu rất nhiều link của cùng một website hỏng cùng lúc, có thể web chỉ lỗi tạm hoặc đang chặn: chờ rồi kiểm tra lại.
 
-Báo cáo có `downloaded: true` vẫn giữ nguyên trạng thái khi đổi link, không cần tải lại.
+Báo cáo có `downloaded: true` vẫn giữ nguyên trạng thái khi đổi link, không cần tải lại. Không thấy file trong `bctc/` cũng là bình thường, vì người dùng chủ động xóa bớt file cho nhẹ: không coi là lỗi, không đổi thành `false`.
 
 ## 5. Báo cáo thay đổi
 

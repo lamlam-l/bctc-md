@@ -1,0 +1,658 @@
+[
+ {
+  "s": "AAS",
+  "id": "2026_Q1_R",
+  "bad": "https://aas.com.vn/wp-content/uploads/2026/04/CV-CBTT-BCTC-Q1.2026.pdf",
+  "why": "công văn 1 trang",
+  "to": "https://aas.com.vn/wp-content/uploads/2026/04/VI_BaoCaoTaiChinh_Q1_2026.pdf",
+  "official": true
+ },
+ {
+  "s": "AAS",
+  "id": "2025_CN_R",
+  "bad": "https://aas.com.vn/wp-content/uploads/2026/03/VI_BaoCaoTyLeAnToanTaiChinh_KiemToan_2025.pdf",
+  "why": "báo cáo tỷ lệ an toàn tài chính",
+  "to": "https://static2.vietstock.vn/data/UPCOM/2025/BCTC/VN/NAM/AAS_Baocaotaichinh_2025_Kiemtoan.pdf",
+  "official": false
+ },
+ {
+  "s": "AAS",
+  "id": "2025_Q3_R",
+  "bad": "https://aas.com.vn/wp-content/uploads/2025/10/CV-CBTT-BCTC-Q3.2025.pdf",
+  "why": "công văn 1 trang",
+  "to": "https://aas.com.vn/wp-content/uploads/2025/10/VI_BaoCaoTaiChinh_Q3_2025.pdf",
+  "official": true
+ },
+ {
+  "s": "ABW",
+  "id": "2026_Q3_R",
+  "bad": "https://www.abs.vn/wp-content/uploads/2026/10/Bao-cao-tai-chinh-Quy-3.2026-TA.pdf",
+  "why": "bản tiếng Anh",
+  "to": "https://www.abs.vn/wp-content/uploads/2026/10/Bao-cao-tai-chinh-Quy-3.2026-TV.pdf",
+  "official": true
+ },
+ {
+  "s": "ABW",
+  "id": "2026_Q2_R",
+  "bad": "https://www.abs.vn/wp-content/uploads/2026/07/Bao-cao-tai-chinh-Quy-2.2026-TA.pdf",
+  "why": "bản tiếng Anh",
+  "to": "https://www.abs.vn/wp-content/uploads/2026/07/Bao-cao-tai-chinh-Quy-2.2026-TV.pdf",
+  "official": true
+ },
+ {
+  "s": "ABW",
+  "id": "2025_Q2_R",
+  "bad": "https://www.abs.vn/wp-content/uploads/2025/07/VI_CV_BaoCaoTaiChinh_Q2_2025.pdf",
+  "why": "công văn 2 trang",
+  "to": "https://www.abs.vn/wp-content/uploads/2025/07/VI_BaoCaoTaiChinh_Q2_2025.pdf",
+  "official": true
+ },
+ {
+  "s": "ABW",
+  "id": "2025_Q1_R",
+  "bad": "https://www.abs.vn/wp-content/uploads/2025/04/VI_CV_BaoCaoTaiChinh_Q1_2025.pdf",
+  "why": "công văn 2 trang",
+  "to": "https://www.abs.vn/wp-content/uploads/2025/04/VI_BaoCaoTaiChinh_Q1_2025.pdf",
+  "official": true
+ },
+ {
+  "s": "BCM",
+  "id": "2025_CN_HN",
+  "bad": "https://becamex.com.vn/wp-content/uploads/2026/06/20260605-BCM-DINH-CHINH-BAO-CAO-TAI-CHINH-HOP-NHAT-KIEM-TOAN-2025.pdf",
+  "why": "công văn 3 trang",
+  "to": "https://becamex.com.vn/wp-content/uploads/2026/03/BAO-CAO-TAI-CHINH-HOP-NHAT-KIEM-TOAN-2025.pdf",
+  "official": true
+ },
+ {
+  "s": "C4G",
+  "id": "2026_Q3_R",
+  "bad": "https://cienco4.vn/wp-content/uploads/2026/10/1304.-CBTT-BCTC-Rieng-Q3.2026.pdf",
+  "why": "công văn 2 trang",
+  "to": "https://cienco4.vn/wp-content/uploads/2026/10/VI_BaoCaoTaiChinh_Q3_2026-1.pdf",
+  "official": true
+ },
+ {
+  "s": "CC1",
+  "id": "2026_Q3_HN",
+  "bad": "https://www.cc1.vn/wp-content/uploads/2026/10/VI_Mau01_BCTC_Hopnhat_Q3_2026-daky.pdf",
+  "why": "công văn 2 trang",
+  "to": "https://www.cc1.vn/wp-content/uploads/2026/10/VI-BaoCaoTaiChinh_Hopnhat_Q3_2026-daky-1.pdf",
+  "official": true
+ },
+ {
+  "s": "CC1",
+  "id": "2026_Q3_R",
+  "bad": "https://www.cc1.vn/wp-content/uploads/2026/10/VI_Mau01_BCTC_Rieng_Q3_2026-daky.pdf",
+  "why": "công văn 2 trang",
+  "to": "https://www.cc1.vn/wp-content/uploads/2026/10/VI-BaoCaoTaiChinh_Rieng_Q3_2026-daky-1.pdf",
+  "official": true
+ },
+ {
+  "s": "CC1",
+  "id": "2026_Q2_HN",
+  "bad": "https://www.cc1.vn/wp-content/uploads/2026/07/VI_Mau01_BCTC_Hopnhat_Q2_2026.pdf",
+  "why": "công văn 2 trang",
+  "to": "https://www.cc1.vn/wp-content/uploads/2026/07/VI-BaoCaoTaiChinh_Hopnhat_Q2_2026.pdf",
+  "official": true
+ },
+ {
+  "s": "CC1",
+  "id": "2026_Q2_R",
+  "bad": "https://www.cc1.vn/wp-content/uploads/2026/07/VI_Mau01_BCTC_Rieng_Q2_2026-daky.pdf",
+  "why": "công văn 2 trang",
+  "to": "https://www.cc1.vn/wp-content/uploads/2026/07/VI-BaoCaoTaiChinh_Rieng_Q2_2026-daky.pdf",
+  "official": true
+ },
+ {
+  "s": "CC1",
+  "id": "2026_Q1_HN",
+  "bad": "https://www.cc1.vn/wp-content/uploads/2026/04/VI_Mau01_BCTC_Hopnhat_Q1_2026-daky.pdf",
+  "why": "công văn 2 trang",
+  "to": "https://www.cc1.vn/wp-content/uploads/2026/04/VI-BaoCaoTaiChinh_Hopnhat_Q1_2026-daky.pdf",
+  "official": true
+ },
+ {
+  "s": "CC1",
+  "id": "2026_Q1_R",
+  "bad": "https://www.cc1.vn/wp-content/uploads/2026/04/VI_Mau01_BCTC_Rieng_Q1_2026-daky.pdf",
+  "why": "công văn 2 trang",
+  "to": "https://www.cc1.vn/wp-content/uploads/2026/04/VI-BaoCaoTaiChinh_Rieng_Q1_2026-daky.pdf",
+  "official": true
+ },
+ {
+  "s": "CC1",
+  "id": "2025_CN_HN",
+  "bad": "https://www.cc1.vn/wp-content/uploads/2026/06/VI_Mau01_BCTC_Hopnhat_KiemToan_2025_new.pdf",
+  "why": "công văn 2 trang",
+  "to": "https://www.cc1.vn/wp-content/uploads/2026/06/VI_BaoCaoTaiChinh_Hopnhat_KiemToan_2025_-da-ky.pdf",
+  "official": true
+ },
+ {
+  "s": "CC1",
+  "id": "2025_CN_R",
+  "bad": "https://www.cc1.vn/wp-content/uploads/2026/06/VI_Mau01_BCTC_Rieng_KiemToan_2025-new.pdf",
+  "why": "công văn 2 trang",
+  "to": "https://www.cc1.vn/wp-content/uploads/2026/06/VI_BaoCaoTaiChinh_Rieng_KiemToan_2025_-da-ky.pdf",
+  "official": true
+ },
+ {
+  "s": "CC1",
+  "id": "2025_Q4_HN",
+  "bad": "https://www.cc1.vn/wp-content/uploads/2026/01/VI_Mau01_BCTC_Hopnhat_Q4_2025.pdf",
+  "why": "công văn 2 trang",
+  "to": "https://www.cc1.vn/wp-content/uploads/2026/01/VI-BaoCaoTaiChinh_Hopnhat_Q4_2025.pdf",
+  "official": true
+ },
+ {
+  "s": "CC1",
+  "id": "2025_Q4_R",
+  "bad": "https://www.cc1.vn/wp-content/uploads/2026/01/VI_Mau01_BCTC_Rieng_Q4_2025.pdf",
+  "why": "công văn 2 trang",
+  "to": "https://www.cc1.vn/wp-content/uploads/2026/01/VI-BaoCaoTaiChinh_Rieng_Q4_2025.pdf",
+  "official": true
+ },
+ {
+  "s": "CC1",
+  "id": "2025_Q2_HN",
+  "bad": "https://www.cc1.vn/wp-content/uploads/2025/07/VI_Mau01_BCTC_Hopnhat_Q2_2025.pdf",
+  "why": "công văn 2 trang",
+  "to": "https://www.cc1.vn/wp-content/uploads/2025/07/VI-BaoCaoTaiChinh_Hopnhat_Q2_2025.pdf",
+  "official": true
+ },
+ {
+  "s": "CC1",
+  "id": "2025_Q2_R",
+  "bad": "https://www.cc1.vn/wp-content/uploads/2025/07/VI_Mau01_BCTC_Rieng_Q2_2025.pdf",
+  "why": "công văn 2 trang",
+  "to": "https://www.cc1.vn/wp-content/uploads/2025/07/VI-BaoCaoTaiChinh_Rieng_Q2_2025.pdf",
+  "official": true
+ },
+ {
+  "s": "CC1",
+  "id": "2025_Q1_HN",
+  "bad": "https://www.cc1.vn/wp-content/uploads/2025/04/VI_Mau01_BCTC_Hopnhat_Q1_2025.pdf",
+  "why": "công văn 2 trang",
+  "to": "https://www.cc1.vn/wp-content/uploads/2025/04/VI-BaoCaoTaiChinh_Hopnhat_Q1_2025-sign.pdf",
+  "official": true
+ },
+ {
+  "s": "CC1",
+  "id": "2025_Q1_R",
+  "bad": "https://www.cc1.vn/wp-content/uploads/2025/04/VI_Mau01_BCTC_Rieng_Q1_2025-daky.pdf",
+  "why": "công văn 2 trang",
+  "to": "https://www.cc1.vn/wp-content/uploads/2025/04/VI-BaoCaoTaiChinh_Rieng_Q1_2025-daky.pdf",
+  "official": true
+ },
+ {
+  "s": "DCF",
+  "id": "2026_Q3_HN",
+  "bad": "https://decofi.vn/uploads/download/files/3bcv-dinh-chinh-bctc-hn-quy-3.2026.pdf",
+  "why": "công văn 4 trang",
+  "to": "https://decofi.vn/uploads/download/files/bao-cao-tai-chinh/SN.%20BCTC%20HOP%20NHAT%20QUY%203.2026%20(1).pdf",
+  "official": true
+ },
+ {
+  "s": "DCF",
+  "id": "2026_Q3_R",
+  "bad": "https://decofi.vn/uploads/download/files/3acv-dinh-chinh-bctc-rieng-quy-3.2026.pdf",
+  "why": "công văn 4 trang",
+  "to": "https://decofi.vn/uploads/download/files/bao-cao-tai-chinh/SN.%20BCTC%20HOP%20RIENG%20QUY%203.2026%20(2).pdf",
+  "official": true
+ },
+ {
+  "s": "DDV",
+  "id": "2026_Q2_R",
+  "bad": "https://www.dap-vinachem.com.vn/upload/cdn/files/VI_Baocaotaichinh_Q2_2026%201(P1).pdf",
+  "why": "chỉ là phần 1",
+  "to": "https://static2.vietstock.vn/data/HNX/2026/BCTC/VN/QUY%202/DDV_Baocaotaichinh_Q2_2026.zip",
+  "official": false
+ },
+ {
+  "s": "DP3",
+  "id": "2026_Q3_R",
+  "bad": "https://s3.hn-2.cloud.cmctelecom.vn/dptw3/files/2026/10/20/1792479578915.pdf",
+  "why": "công văn 2 trang",
+  "to": "https://s3.hn-2.cloud.cmctelecom.vn/dptw3/files/2026/10/20/1792480770391.pdf",
+  "official": true
+ },
+ {
+  "s": "DP3",
+  "id": "2026_Q2_R",
+  "bad": "https://s3.hn-2.cloud.cmctelecom.vn/dptw3/files/2026/07/20/1784536332521.pdf",
+  "why": "công văn 2 trang",
+  "to": "https://s3.hn-2.cloud.cmctelecom.vn/dptw3/files/2026/07/20/1784536354928.pdf",
+  "official": true
+ },
+ {
+  "s": "DP3",
+  "id": "2026_Q1_R",
+  "bad": "https://old.duocphamtw3.com/wp-content/uploads/2026/04/VI_GiaiTrinhLienQuanDenBCTC_Q1_2026.pdf",
+  "why": "công văn 2 trang",
+  "to": "https://old.duocphamtw3.com/wp-content/uploads/2026/04/VI_BaoCaoTaiChinh_Q1_2026.pdf",
+  "official": true
+ },
+ {
+  "s": "DP3",
+  "id": "2025_Q4_R",
+  "bad": "https://old.duocphamtw3.com/wp-content/uploads/2026/01/VI_GiaiTrinhLienQuanDenBCTC_Q4_2025.pdf",
+  "why": "công văn 2 trang",
+  "to": "https://old.duocphamtw3.com/wp-content/uploads/2026/01/VI_BaoCaoTaiChinh_Q4_2025.pdf",
+  "official": true
+ },
+ {
+  "s": "DSE",
+  "id": "2026_Q2_R",
+  "bad": "https://cdn.dnse.com.vn/dnse-assets/CBTT/20260720%20-%20DSE%20-%20CV%20CBTT%20BCTC%20Q2.2026.pdf",
+  "why": "công văn 2 trang",
+  "to": "https://cdn.dnse.com.vn/dnse-assets/CBTT/VI_BaoCaoTaiChinh_Q2_2026.pdf",
+  "official": true
+ },
+ {
+  "s": "DSE",
+  "id": "2026_Q1_R",
+  "bad": "https://cdn.dnse.com.vn/dnse-assets/CBTT/20260417%20-%20DSE%20-%20CV%20CBTT%20BCTC%20Q1.2026.pdf",
+  "why": "công văn 2 trang",
+  "to": "https://cdn.dnse.com.vn/dnse-assets/CBTT/VI_BaoCaoTaiChinh_Q1_2026.pdf",
+  "official": true
+ },
+ {
+  "s": "DSE",
+  "id": "2025_Q4_R",
+  "bad": "https://cdn.dnse.com.vn/dnse-assets/CBTT/20260115%20-%20DSE%20-%20CV%20CBTT%20BCTC%20Q4.2025.pdf",
+  "why": "công văn 2 trang",
+  "to": "https://cdn.dnse.com.vn/dnse-assets/CBTT/VI_BaoCaoTaiChinh_Q4_2025.pdf",
+  "official": true
+ },
+ {
+  "s": "DSP",
+  "id": "2025_CN_R",
+  "bad": "http://phuthotourist.vn/wp-content/uploads/2026/06/8.-TT-Thong-qua-BCTC-2025.pdf",
+  "why": "công văn 1 trang",
+  "to": "http://phuthotourist.vn/wp-content/uploads/2026/03/BCTC-kiem-toan-2025.pdf",
+  "official": true
+ },
+ {
+  "s": "DXG",
+  "id": "2026_Q2_HN",
+  "bad": "https://ir.bluemarq.com/uploads/topics/20260807-dxg-cbtt-dinh-chinh-so-lieu-bctc-hn-q22026-20260810-083629.pdf",
+  "why": "công văn 2 trang",
+  "to": "https://ir.bluemarq.com/uploads/topics/20260730-dxg-bctc-hop-nhat-q22026-20260731-092306.pdf",
+  "official": true
+ },
+ {
+  "s": "FCN",
+  "id": "2025_Q4_HN",
+  "bad": "https://fecon.com.vn/public/media/2026/20260212_-_fcn_-_dinh_chinh_bctc_hn_quy_iv_2025_vie_signed.pdf",
+  "why": "công văn 3 trang",
+  "to": "https://fecon.com.vn/public/media/2026/website/hntv1.pdf",
+  "official": true
+ },
+ {
+  "s": "FTS",
+  "id": "2026_Q3_R",
+  "bad": "https://www.fpts.com.vn/media/12171/danh-muc-ky-quy-03092026.pdf",
+  "why": "danh mục ký quỹ",
+  "to": "https://static2.vietstock.vn/data/HOSE/2026/BCTC/VN/QUY%203/FTS_Baocaotaichinh_Q3_2026.zip?ver=b0223d52",
+  "official": false
+ },
+ {
+  "s": "FTS",
+  "id": "2026_Q2_R",
+  "bad": "https://www.fpts.com.vn/media/12337/danh-muc-ky-quy-02102026.pdf",
+  "why": "danh mục ký quỹ",
+  "to": "https://static2.vietstock.vn/data/HOSE/2026/BCTC/VN/QUY%202/FTS_Baocaotaichinh_Q2_2026.zip",
+  "official": false
+ },
+ {
+  "s": "FTS",
+  "id": "2026_Q1_R",
+  "bad": "https://www.fpts.com.vn/media/12094/danh-muc-ky-quy-12082026.pdf",
+  "why": "danh mục ký quỹ",
+  "to": "https://static2.vietstock.vn/data/HOSE/2026/BCTC/VN/QUY%201/FTS_Baocaotaichinh_Q1_2026.zip",
+  "official": false
+ },
+ {
+  "s": "FTS",
+  "id": "2025_CN_R",
+  "bad": "https://www.fpts.com.vn/media/11471/fpts_bc_gdkq_31122025_vnx.pdf",
+  "why": "danh mục ký quỹ",
+  "to": "https://static2.vietstock.vn/data/HOSE/2025/BCTC/VN/NAM/FTS_Baocaotaichinh_2025_Kiemtoan.zip",
+  "official": false
+ },
+ {
+  "s": "FTS",
+  "id": "2025_Q4_R",
+  "bad": "https://www.fpts.com.vn/media/11422/danh-muc-ky-quy-04122025.pdf",
+  "why": "danh mục ký quỹ",
+  "to": "https://static2.vietstock.vn/data/HOSE/2025/BCTC/VN/QUY%204/FTS_Baocaotaichinh_Q4_2025.zip",
+  "official": false
+ },
+ {
+  "s": "FTS",
+  "id": "2025_Q3_R",
+  "bad": "https://www.fpts.com.vn/media/11355/danh-muc-ky-quy-03112025.pdf",
+  "why": "danh mục ký quỹ",
+  "to": "https://static2.vietstock.vn/data/HOSE/2025/BCTC/VN/QUY%203/FTS_Baocaotaichinh_Q3_2025.zip",
+  "official": false
+ },
+ {
+  "s": "FTS",
+  "id": "2025_Q2_R",
+  "bad": "https://www.fpts.com.vn/media/10247/danh-muc-fpts_vnx-quy22025.pdf",
+  "why": "danh mục ký quỹ",
+  "to": "https://static2.vietstock.vn/data/HOSE/2025/BCTC/VN/QUY%202/FTS_Baocaotaichinh_Q2_2025.pdf",
+  "official": false
+ },
+ {
+  "s": "FTS",
+  "id": "2025_Q1_R",
+  "bad": "https://www.fpts.com.vn/media/11144/danh-muc-ky-quy-12082025.pdf",
+  "why": "danh mục ký quỹ",
+  "to": "https://static2.vietstock.vn/data/HOSE/2025/BCTC/VN/QUY%201/FTS_Baocaotaichinh_Q1_2025.pdf",
+  "official": false
+ },
+ {
+  "s": "HHC",
+  "id": "2025_CN_R",
+  "bad": "https://portal.rezolabs.com/assets/58611e7c-9f3b-4eff-8a53-5df1b9e2b8cc.pdf?download",
+  "why": "công văn 4 trang",
+  "to": "https://portal.rezolabs.com/assets/1331dce1-cb1a-4562-90fe-3bf81aafd038.pdf?download",
+  "official": true
+ },
+ {
+  "s": "HTM",
+  "id": "2025_Q3_HN",
+  "bad": "https://www.haprogroup.vn/wp-content/uploads/C%C3%B4ng-V%C4%83n-412-CBTT-BCTC-VN.pdf",
+  "why": "công văn 1 trang",
+  "to": "https://www.haprogroup.vn/wp-content/uploads/B%C3%A1o-c%C3%A1o-t%C3%A0i-ch%C3%ADnh-H%E1%BB%A3p-nh%E1%BA%A5t-TCT-VN.pdf",
+  "official": true
+ },
+ {
+  "s": "HTM",
+  "id": "2025_Q2_R",
+  "bad": "https://www.haprogroup.vn/wp-content/uploads/CV-CBTT-BCTC-VN.pdf",
+  "why": "công văn 1 trang",
+  "to": "https://www.haprogroup.vn/wp-content/uploads/BCTC-R-VN.pdf",
+  "official": true
+ },
+ {
+  "s": "LLM",
+  "id": "2026_Q3_R",
+  "bad": "https://lilama.com.vn/sites/default/files/cong_bo_thong_tin_bctc_rieng_q3.2026.pdf",
+  "why": "công văn 2 trang",
+  "to": "https://lilama.com.vn/sites/default/files/bao_cao_tai_chinh_rieng_q3.2026_vie-da_nen.pdf",
+  "official": true
+ },
+ {
+  "s": "LLM",
+  "id": "2026_Q2_R",
+  "bad": "https://lilama.com.vn/sites/default/files/cong_bo_thong_tin_bctc_rieng_q2.2026.pdf",
+  "why": "công văn 2 trang",
+  "to": "https://static2.vietstock.vn/data/HNX/2026/BCTC/VN/QUY%202/LLM_Baocaotaichinh_Q2_2026_Congtyme.zip",
+  "official": false
+ },
+ {
+  "s": "MBS",
+  "id": "2025_Q1_R",
+  "bad": "https://mbs.com.vn/files/uploads/2025/06/CV-CBTT_-Tieng-viet-Q1.25.pdf",
+  "why": "công văn 2 trang",
+  "to": "https://mbs.com.vn/files/uploads/2025/05/MBS-BCTC-Tieng-Viet-Q1.2025.pdf",
+  "official": true
+ },
+ {
+  "s": "MVC",
+  "id": "2025_Q4_HN",
+  "bad": "http://vlxdbd.com.vn/upload/files/VI_GiaiTrinhLienQuanDenBCTC_Q4_2025(1).pdf",
+  "why": "công văn 1 trang",
+  "to": "http://vlxdbd.com.vn/upload/files/VI_BaoCaoTaiChinhHopNhat_Q4_2025.pdf",
+  "official": true
+ },
+ {
+  "s": "PTI",
+  "id": "2026_Q2_HN",
+  "bad": "https://new.pti.com.vn/wp-content/uploads/2026/07/VI_GiaiTrinhLienQuanDenBCTCHopnhat_Q2_2026.pdf",
+  "why": "công văn 1 trang",
+  "to": "https://new.pti.com.vn/wp-content/uploads/2026/07/VI_BaoCaoTaiChinhHopNhat_Q2_2026.pdf",
+  "official": true
+ },
+ {
+  "s": "PTI",
+  "id": "2026_Q2_R",
+  "bad": "https://new.pti.com.vn/wp-content/uploads/2026/07/VI_GiaiTrinhLienQuanDenBCTCRiengle_Q2_2026.pdf",
+  "why": "công văn 1 trang",
+  "to": "https://new.pti.com.vn/wp-content/uploads/2026/07/VI_BaoCaoTaiChinhRiengLe_Q2_2026.pdf",
+  "official": true
+ },
+ {
+  "s": "PTI",
+  "id": "2025_Q4_HN",
+  "bad": "https://new.pti.com.vn/wp-content/uploads/2026/01/VI_GiaiTrinhLienQuanDenBCTCHopnhat_Q4_2025.pdf",
+  "why": "công văn 1 trang",
+  "to": "https://new.pti.com.vn/wp-content/uploads/2026/01/VI_BaoCaoTaiChinhHopNhat_Q4_2025.pdf",
+  "official": true
+ },
+ {
+  "s": "PTI",
+  "id": "2025_Q3_HN",
+  "bad": "https://new.pti.com.vn/wp-content/uploads/2025/10/VI_GiaiTrinhLienQuanDenBCTCHopnhat_Q3_2025.pdf",
+  "why": "công văn 1 trang",
+  "to": "https://new.pti.com.vn/wp-content/uploads/2025/10/VI_BaoCaoTaiChinhHopNhat_Q3_2025.pdf",
+  "official": true
+ },
+ {
+  "s": "PTI",
+  "id": "2025_Q3_R",
+  "bad": "https://new.pti.com.vn/wp-content/uploads/2025/10/VI_GiaiTrinhLienQuanDenBCTCRiengle_Q3_2025.pdf",
+  "why": "công văn 1 trang",
+  "to": "https://new.pti.com.vn/wp-content/uploads/2025/10/VI_BaoCaoTaiChinhRiengLe_Q3_2025.pdf",
+  "official": true
+ },
+ {
+  "s": "PTI",
+  "id": "2025_Q2_HN",
+  "bad": "https://new.pti.com.vn/wp-content/uploads/2025/07/VI_GiaiTrinhLienQuanDenBCTCHopnhat_Q2_2025.pdf",
+  "why": "công văn 1 trang",
+  "to": "https://new.pti.com.vn/wp-content/uploads/2025/07/VI_BaoCaoTaiChinhHopNhat_Q2_2025.pdf",
+  "official": true
+ },
+ {
+  "s": "PTI",
+  "id": "2025_Q2_R",
+  "bad": "https://new.pti.com.vn/wp-content/uploads/2025/07/VI_GiaiTrinhLienQuanDenBCTCRiengle_Q2_2025.pdf",
+  "why": "công văn 1 trang",
+  "to": "https://new.pti.com.vn/wp-content/uploads/2025/07/VI_BaoCaoTaiChinhRiengLe_Q2_2025.pdf",
+  "official": true
+ },
+ {
+  "s": "PVT",
+  "id": "2025_Q2_HN",
+  "bad": "https://pvtrans.com/web/content/document/download?filename=20250729-PVT-CBTT+Consolidated+Financial+Statements+Quarter+2.2025.pdf",
+  "why": "bản tiếng Anh",
+  "to": "https://static2.vietstock.vn/data/HOSE/2025/BCTC/VN/QUY%202/PVT_Baocaotaichinh_Q2_2025_Hopnhat.pdf",
+  "official": false
+ },
+ {
+  "s": "SEA",
+  "id": "2026_Q3_HN",
+  "bad": "https://seaprodex.vn/wp-content/uploads/2026/10/01.-CBTT-BCTC-HN-Q3.2026-UB-So-VN.EN_.pdf",
+  "why": "công văn 2 trang",
+  "to": "https://seaprodex.vn/wp-content/uploads/2026/12/15.-SEA_BCTC-hop-nhat-Q3.2026.pdf",
+  "official": true
+ },
+ {
+  "s": "SEA",
+  "id": "2026_Q2_HN",
+  "bad": "https://seaprodex.vn/wp-content/uploads/2026/07/01.-CBTT-BCTC-HN-Q2.2026-UB-So-VN.EN_.pdf",
+  "why": "công văn 2 trang",
+  "to": "https://seaprodex.vn/wp-content/uploads/2026/09/15.-SEA_BCTC-hop-nhat-Quy-2.2026.pdf",
+  "official": true
+ },
+ {
+  "s": "SEA",
+  "id": "2026_Q1_HN",
+  "bad": "https://seaprodex.vn/wp-content/uploads/2026/04/01.-CBTT-BCTC-HN-Q1.2026-UB-So-VN.EN_.pdf",
+  "why": "công văn 2 trang",
+  "to": "https://static2.vietstock.vn/data/UPCOM/2026/BCTC/VN/QUY%201/SEA_Baocaotaichinh_Q1_2026_Hopnhat.zip",
+  "official": false
+ },
+ {
+  "s": "SEA",
+  "id": "2025_Q4_HN",
+  "bad": "https://seaprodex.vn/wp-content/uploads/2026/01/02.-CBTT-BCTC-HN-Q4.2025-So.pdf",
+  "why": "công văn 2 trang",
+  "to": "https://seaprodex.vn/wp-content/uploads/2026/01/04.-VI_BaoCaoTaiChinh_Q4_2025.pdf",
+  "official": true
+ },
+ {
+  "s": "SEA",
+  "id": "2025_Q3_HN",
+  "bad": "https://seaprodex.vn/wp-content/uploads/2025/10/01.-CBTT-BCTC-HN-Q3.2025-UB-So-VN.EN_.pdf",
+  "why": "công văn 2 trang",
+  "to": "https://seaprodex.vn/wp-content/uploads/2025/10/04.-VI_BaoCaoTaiChinh_Q3_2025-1.pdf",
+  "official": true
+ },
+ {
+  "s": "SEA",
+  "id": "2025_Q2_HN",
+  "bad": "https://seaprodex.vn/wp-content/uploads/2025/07/01.-CBTT-BCTC-HN-Q2.2025-UB-So-VN.EN_.pdf",
+  "why": "công văn 2 trang",
+  "to": "https://seaprodex.vn/wp-content/uploads/2025/07/04.-VI_BaoCaoTaiChinh_Q2_2025-1.pdf",
+  "official": true
+ },
+ {
+  "s": "SEA",
+  "id": "2025_Q1_HN",
+  "bad": "https://seaprodex.vn/wp-content/uploads/2025/04/02.-CBTT-BCTC-HN-Q1.2025-So.pdf",
+  "why": "công văn 2 trang",
+  "to": "https://seaprodex.vn/wp-content/uploads/2025/04/04.-VI_BaoCaoTaiChinh_Q1_2025-1.pdf",
+  "official": true
+ },
+ {
+  "s": "SHP",
+  "id": "2026_Q2_R",
+  "bad": "https://file.fpts.com.vn/FileStore2/File/EzIR/UploadFile/News/2026/07/20/File_1_9665_20260720_-_SHP_-_Bao_cao_tai_chinh_quy_2-2026_Signed.pdf",
+  "why": "công văn 2 trang",
+  "to": "https://static2.vietstock.vn/data/HOSE/2026/BCTC/VN/QUY%202/SHP_Baocaotaichinh_Q2_2026.pdf",
+  "official": false
+ },
+ {
+  "s": "SZC",
+  "id": "2026_Q1_HN",
+  "bad": "https://sonadezichauduc.com.vn/modules/download/downloadzip.php?id=1382",
+  "why": "công văn 2 trang",
+  "to": "https://sonadezichauduc.com.vn/vnt_upload/download/05_2026/BCTC_Hop_Nhat_Q1.2026.pdf",
+  "official": true
+ },
+ {
+  "s": "SZC",
+  "id": "2026_Q1_R",
+  "bad": "https://sonadezichauduc.com.vn/modules/download/downloadzip.php?id=1379",
+  "why": "công văn 2 trang",
+  "to": "https://sonadezichauduc.com.vn/vnt_upload/download/04_2026/20260420_-_SZC_-_BCTC_Tong_hop_Quy_I.2026.pdf",
+  "official": true
+ },
+ {
+  "s": "SZC",
+  "id": "2025_Q4_HN",
+  "bad": "https://sonadezichauduc.com.vn/modules/download/downloadzip.php?id=1321",
+  "why": "công văn 2 trang",
+  "to": "https://sonadezichauduc.com.vn/vnt_upload/download/01_2026/20260116_-_SZC_-_Bao_cao_tai_chinh_Hop_nhat_Quy_IV.2025.pdf",
+  "official": true
+ },
+ {
+  "s": "TIN",
+  "id": "2026_Q3_R",
+  "bad": "https://www.vietcredit.com.vn/wp-content/uploads/2026/04/1.-C%C3%B4ng-b%E1%BB%91-th%C3%B4ng-tin-%C4%91%E1%BB%8Bnh-k%E1%BB%B3-BCTC-Q3_2026.pdf",
+  "why": "công văn 3 trang",
+  "to": "https://www.vietcredit.com.vn/wp-content/uploads/2026/04/2.-BCTC-Q3_2026-Ti%E1%BA%BFng-Vi%E1%BB%87t.pdf",
+  "official": true
+ },
+ {
+  "s": "TIN",
+  "id": "2026_Q2_R",
+  "bad": "https://www.vietcredit.com.vn/wp-content/uploads/2026/07/1.-VI_CongvanCBTT_BCTC_Q2_2026-1.pdf",
+  "why": "công văn 3 trang",
+  "to": "https://www.vietcredit.com.vn/wp-content/uploads/2026/07/3.-VI_Baocaotaichinh_Q2_2026.pdf",
+  "official": true
+ },
+ {
+  "s": "TIX",
+  "id": "2026_CN_R",
+  "bad": "https://www.tanimex.com.vn/images/quan_he_co_dong/2026/thang12/ngay16/20261216%20-%20TIX%20-%20BC%20Tinh%20hinh%20Su%20dung%20Von%20T12%20nam%202026%20cks.pdf",
+  "why": "báo cáo sử dụng vốn",
+  "to": "https://www.tanimex.com.vn/images/quan_he_co_dong/2026/thang12/ngay8/20261208%20-%20TIX%20-%20BCTC%20NAM%202026%20cks.pdf",
+  "official": true
+ },
+ {
+  "s": "TIX",
+  "id": "2025_CN_R",
+  "bad": "https://www.tanimex.com.vn/images/quan_he_co_dong/2025/thang12/ngay18/20251218%20-%20TIX%20-%20BC%20TIEN%20DO%20SU%20DUNG%20VON%20T12%20NAM%202025%20-%20cks.pdf",
+  "why": "báo cáo sử dụng vốn",
+  "to": "https://www.tanimex.com.vn/images/quan_he_co_dong/2025/thang12/ngay2/20251202%20-%20TIX%20-%20BCTC%20NAM%202025%20NDTC%2001%2010%202024%20-%2030%2009%202025%20cksTV.pdf",
+  "official": true
+ },
+ {
+  "s": "TOS",
+  "id": "2026_Q2_R",
+  "bad": "https://tancangoffshore.com/wp-content/uploads/2026/07/VI_CVGT_BCTCrieng-Quy2.2026.pdf",
+  "why": "công văn 1 trang",
+  "to": "https://tancangoffshore.com/wp-content/uploads/2026/07/CBTTBCTC-R-Quy-2.2026_Vie.pdf",
+  "official": true
+ },
+ {
+  "s": "TOS",
+  "id": "2025_Q2_HN",
+  "bad": "https://tancangoffshore.com/wp-content/uploads/2025/07/CVGT_BCTC-HN_Q2.2025_Vie.pdf",
+  "why": "công văn 1 trang",
+  "to": "https://tancangoffshore.com/wp-content/uploads/2025/07/CBTTBCTC-HN_Q2.2025_Vie.pdf",
+  "official": true
+ },
+ {
+  "s": "VCP",
+  "id": "2026_Q1_HN",
+  "bad": "https://vcpholdings.com.vn/Pic/files/CV%2059%20Vn.pdf",
+  "why": "công văn 1 trang",
+  "to": "https://vcpholdings.com.vn/Pic/files/BCTC%20HN%20Q1%202026%20Vn_.pdf",
+  "official": true
+ },
+ {
+  "s": "VEF",
+  "id": "2025_CN_R",
+  "bad": "https://static.vec.global/vefac/140334cf-9af7-40e4-8e41-d3408ac37ce8_view.pdf",
+  "why": "công văn 2 trang",
+  "to": "https://static.vec.global/vefac/385b9fbd-a6ba-4bc5-adc8-723ded0356d3_view.pdf",
+  "official": true
+ },
+ {
+  "s": "VJC",
+  "id": "2026_Q3_HN",
+  "bad": "https://ir.vietjetair.com/File_Upload/thong-tin-tai-chinh/bao-cao-tai-chinh-quy/2026/C%C3%B4ng%20v%C4%83n%20CBTT%20B%C3%A1o%20c%C3%A1o%20t%C3%A0i%20ch%C3%ADnh%20Q3-2026_001.pdf",
+  "why": "công văn 1 trang",
+  "to": "https://static2.vietstock.vn/data/HOSE/2026/BCTC/VN/QUY%203/VJC_Baocaotaichinh_Q3_2026_Hopnhat.zip",
+  "official": false
+ },
+ {
+  "s": "VPX",
+  "id": "2025_Q4_R",
+  "bad": "https://s3.vpbanks.com.vn/vpbanks/post/media/CBTT%20BCTC%20Qu%CC%81y%204.2025.pdf",
+  "why": "công văn 2 trang",
+  "to": "https://static2.vietstock.vn/data/HOSE/2025/BCTC/VN/QUY%204/VPX_Baocaotaichinh_Q4_2025.zip",
+  "official": false
+ },
+ {
+  "s": "VPX",
+  "id": "2025_Q3_R",
+  "bad": "https://s3.vpbanks.com.vn/vpbanks/post/attachments/CBTT%20BTCT%20Q3.2025-UBCKNN.pdf",
+  "why": "công văn 1 trang",
+  "to": "https://static2.vietstock.vn/data/OTC/2025/BCTC/VN/QUY%203/VPBankS_Baocaotaichinh_Q3_2025.zip",
+  "official": false
+ },
+ {
+  "s": "VVS",
+  "id": "2025_Q3_R",
+  "bad": "https://vimid.vn/wp-content/uploads/uploads/tai-chinh/bao-cao-tai-chinh/vvs-cong-van-dinh-chinh-bctc-quy-3-2025-11-11-vi-en-dks.pdf",
+  "why": "công văn 6 trang",
+  "to": "https://vimid.vn/wp-content/uploads/uploads/tai-chinh/bao-cao-tai-chinh/vvs-vi-baocaotaichinh-q3-2025-dks-1.pdf",
+  "official": true
+ }
+]

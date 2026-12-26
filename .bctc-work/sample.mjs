@@ -1,0 +1,6 @@
+// mẫu ngẫu nhiên link web không trùng dung lượng file nền
+import fs from 'node:fs';import{execFile}from'node:child_process';import{HEADERS,pool}from'../scripts/lib.mjs';const rd=f=>JSON.parse(fs.readFileSync(f));const S=rd('.bctc-work/sizes.json');const base=new Set();
+for(const f of fs.readdirSync('.bctc-work').filter(f=>/^base-\d+\.json$/.test(f)))for(const c of rd('.bctc-work/'+f).companies)for(const r of c.reports)if(S[r.url]>20000)base.add(c.symbol+S[r.url]);
+let L=[];for(const c of rd('company_list.json').companies)for(const r of c.reports)if(r.official&&!base.has(c.symbol+S[r.url]))L.push([c.symbol,r]);console.log('không có file nền trùng',L.length);
+let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;L=L.map(x=>[rnd(),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]).filter(([,r])=>!(S[r.url]>2.5e7));const seen=new Set();L=L.filter(([s])=>!seen.has(s)&&seen.add(s)).slice(0,48);const t0=Date.now();
+await pool(L,12,async([s,r])=>{if(Date.now()-t0>55e3)return;const f=`${process.argv[2]}/${s}_${r.year}_${r.period}_${r.scope}.pdf`;try{const x=await fetch(r.url,{headers:HEADERS,signal:AbortSignal.timeout(45000)});const b=Buffer.from(await x.arrayBuffer());if(b.subarray(0,1024).includes('%PDF'))fs.writeFileSync(f,b)}catch{}});

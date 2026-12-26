@@ -39,6 +39,6 @@ node scripts/merge.mjs --recheck     # kiểm tra lại link, tự đổi sang l
 ## Lưu ý
 
 - Không nên sửa tay `company_list.json` khi script đang chạy.
-- File có `downloaded: true` sẽ được bỏ qua, kể cả khi đã bị xóa khỏi ổ đĩa. Muốn tải lại, đổi thành `false`.
+- `downloaded: true` nghĩa là **đã từng tải**, không phải file còn trong `bctc/`. Báo cáo của tất cả công ty quá nặng nên file có thể đã được chủ động xóa; thiếu file là bình thường, không phải lỗi. Script sẽ bỏ qua các file này. Chỉ khi thật sự muốn tải lại mới đổi thành `false`.
 - Báo "Không khóa được": nếu không còn script nào chạy, xóa `company_list.json.lock`.
 - `.bctc-work/` chứa file tạm, bản sao lưu và báo cáo thay đổi.
