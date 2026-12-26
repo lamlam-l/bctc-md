@@ -54,7 +54,10 @@ if (o.unpack) {
   for (const { symbol } of companies) {
     const dir = path.join(o.out, symbol);
     // Bỏ qua file có "__": đó là file đã giải nén ra.
-    for (const f of fs.existsSync(dir) ? fs.readdirSync(dir).filter((n) => isArchive(n) && !n.includes('__')) : []) {
+    const names = fs.existsSync(dir) ? fs.readdirSync(dir) : [];
+    // Đã giải nén rồi thì thôi: file có thể đã được đổi tên (scripts/rename.mjs), giải nén lại sẽ bị trùng.
+    const unpacked = (n) => names.some((x) => x.startsWith(`${path.basename(n, path.extname(n))}__`));
+    for (const f of names.filter((n) => isArchive(n) && !n.includes('__') && !unpacked(n))) {
       if (o['dry-run']) { console.log(`${symbol}/${f}`); continue; }
       try { console.log(`✓ ${symbol}/${f}: ${(await unpack(path.join(dir, f))).length} file`); ok++; }
       catch (e) { console.log(`✗ ${symbol}/${f}: ${errText(e)}`); bad++; }
