@@ -1,11 +1,11 @@
 # Cách truy cập báo cáo tài chính (BCTC)
 
-Đường dẫn: `bctc-md/<MÃ>/<tên file>.md`. PDF gốc: `bctc/<MÃ>/`, cùng tên. Chưa biết mã: tìm tên công ty trong `company_list.json` (file lớn, chỉ tìm kiếm, đừng đọc cả).
+Đường dẫn: `https://bctc.lamlam.io.vn/<MÃ>/<tên file>.md`, phân biệt chữ hoa/thường. Danh sách mọi file đang có: https://bctc.lamlam.io.vn/files.txt (mỗi dòng một URL). Trên web chỉ có file `.md`, không có PDF gốc.
 
 ## Tên file
 
-- Một PDF: `<MÃ>_<KỲ>-<NĂM>_<PHẠM VI>.md`, ví dụ `bctc-md/FPT/FPT_CN-2025_HN.md`
-- Nhiều PDF từ file nén: `<MÃ>_<KỲ>-<NĂM>_<PHẠM VI>__<LOẠI>_<NGÔN NGỮ>.md`, thêm `_2`, `_3` nếu trùng. Ví dụ `bctc-md/OIL/OIL_Q4-2025_R__BCTC_VI.md`
+- Một PDF: `<MÃ>_<KỲ>-<NĂM>_<PHẠM VI>.md`, ví dụ `https://bctc.lamlam.io.vn/VCB/VCB_CN-2025_HN.md`
+- Nhiều PDF từ file nén: `<MÃ>_<KỲ>-<NĂM>_<PHẠM VI>__<LOẠI>_<NGÔN NGỮ>.md`, thêm `_2`, `_3` nếu trùng. Ví dụ `https://bctc.lamlam.io.vn/OIL/OIL_Q4-2025_R__BCTC_VI.md`
 
 | Phần | Giá trị |
 |---|---|
@@ -18,12 +18,12 @@
 
 ## Tìm file
 
-Dùng mẫu có `*` để bắt cả hai dạng tên:
+URL không hỗ trợ `*` và không liệt kê được thư mục. Tải `files.txt` rồi lọc theo mẫu (`*` là chuỗi bất kỳ) để bắt cả hai dạng tên:
 
 ```
-bctc-md/FPT/FPT_CN-2025_HN*.md     một báo cáo
-bctc-md/FPT/FPT_Q*-2026_*.md       mọi quý 2026
-bctc-md/*/*_CN-2025_HN*.md         mọi công ty
+/VCB/VCB_CN-2025_HN*.md     một báo cáo
+/VCB/VCB_Q*-2026_*.md       mọi quý 2026
+/*/*_CN-2025_HN*.md         mọi công ty
 ```
 
 Ra nhiều file có `__` thì chọn theo LOẠI và NGÔN NGỮ; thường cần `__BCTC_VI`, không có thì `__BCTC_EN`. Có thêm `_2`, `_3`: xem **nội dung trang** ở đầu từng file để chọn. Tên chưa theo chuẩn này: cũng xem nội dung trang.
@@ -33,8 +33,8 @@ Ra nhiều file có `__` thì chọn theo LOẠI và NGÔN NGỮ; thường cầ
 - Đầu file là **nội dung trang**, mô tả từng trang. Đọc phần này trước, rồi chỉ đọc trang cần.
 - Dòng `Trang N` nằm ở **cuối** trang N (tìm bằng `^Trang N$`). N là thứ tự trang trong PDF, có thể khác số in trên giấy.
 - Xem đơn vị tính ở từng bảng. Số trong ngoặc đơn là số âm.
-- File tạo bằng OCR, có thể sai: số quan trọng thì đối chiếu PDF gốc. `[không đọc được]` là chỗ mờ, đừng đoán.
+- File tạo bằng OCR, có thể sai: số quan trọng thì đối chiếu PDF gốc do công ty công bố. `[không đọc được]` là chỗ mờ, đừng đoán.
 
 ## Không thấy file
 
-Thử phạm vi khác, rồi liệt kê `bctc-md/<MÃ>/`. Có PDF mà chưa có `.md`: đề nghị chạy `/bctc-pdf-to-md <MÃ>`. Không có PDF: xem link trong `company_list.json`. Không lấy kỳ hoặc phạm vi khác thay thế mà không báo người dùng.
+Thử phạm vi khác, rồi tìm `/<MÃ>/` trong `files.txt`. Không có dòng nào: công ty đó chưa được chuyển sang `.md`, hãy báo người dùng. Không lấy kỳ hoặc phạm vi khác thay thế mà không báo người dùng.

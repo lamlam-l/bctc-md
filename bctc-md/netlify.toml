@@ -1,0 +1,19 @@
+# Chỉ đưa file .md lên web, kèm files.txt liệt kê URL của mọi file.
+[build]
+  command = "mkdir -p dist && find . -name '*.md' -not -path './dist/*' -not -path './node_modules/*' -exec cp --parents -t dist {} + && (cd dist && find . -name '*.md' | sed 's|^\\.|https://bctc.lamlam.io.vn|' | LC_ALL=C sort > files.txt)"
+  publish = "dist"
+
+[[headers]]
+  for = "/*.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+
+[[headers]]
+  for = "/*.txt"
+  [headers.values]
+    Content-Type = "text/plain; charset=utf-8"
+
+[[redirects]]
+  from = "/"
+  to = "/overall.md"
+  status = 302

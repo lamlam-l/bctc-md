@@ -1,20 +1,23 @@
 #!/usr/bin/env node
-// Hỗ trợ skill bctc-pdf-to-md: liệt kê PDF chưa chuyển và ghép các trang đã OCR thành file .md.
+// Hỗ trợ skill bctc-pdf-to-md: liệt kê PDF chưa chuyển, quét OCR tự động và ghép các trang đã OCR thành file .md.
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
 import { ROOT, isSymbol, pool } from './lib.mjs';
 import { isArchive } from './unpack.mjs';
+import { openOcr, fingerprint, isSame, difference } from './ocr.mjs';
 
 const HELP = `
 node scripts/pdf-md.mjs todo <MÃ> [MÃ...]   liệt kê PDF chưa có .md, số trang và thư mục tạm
+node scripts/pdf-md.mjs scan <MÃ> [MÃ...]   OCR tự động mọi PDF, tìm trang giống nhau, đặt trang mẫu vào thư mục tạm
 node scripts/pdf-md.mjs join <file.pdf>     kiểm tra đủ trang rồi ghép thành bctc-md/<MÃ>/<tên>.md
 Mỗi trang nằm ở <thư mục tạm>/pNNN.md; dòng đầu là <!-- mô tả trang -->, phần sau là nội dung.`;
 
 const run = promisify(execFile);
-const SRC = path.join(ROOT, 'bctc'), OUT = path.join(ROOT, 'bctc-md'), WORK = path.join(ROOT, '.bctc-work', 'ocr');
-const MAX_WORDS = 30; // mô tả trang phải dưới số từ này
+const SRC = path.join(ROOT, 'bctc'), OUT = path.join(ROOT, 'bctc-md'), WORK = path.join(ROOT, '.bctc-work', 'ocr'), SCAN = path.join(ROOT, '.bctc-work', 'scan');
+const MAX_WORDS = 40; // mô tả trang phải dưới số từ này
 const die = (m) => { console.error(`LỖI: ${m}`); process.exit(1); };
 const rel = (p) => path.relative(ROOT, p).replaceAll('\\', '/');
 const pageFile = (n) => `p${String(n).padStart(3, '0')}.md`;
@@ -55,9 +58,14 @@ function checkPages(work, total) {
   return { pages, bad };
 }
 
-async function todo(args) {
+function parseSymbols(args) {
   const symbols = [...new Set(args.flatMap((a) => a.split(',')).map((s) => s.trim().toUpperCase()).filter(Boolean))];
   if (!symbols.length) die('phải có ít nhất một mã công ty, ví dụ: /bctc-pdf-to-md FPT VCB');
+  return symbols;
+}
+
+async function todo(args) {
+  const symbols = parseSymbols(args);
   const items = [];
   for (const symbol of symbols) {
     const dir = path.join(SRC, symbol);
@@ -79,6 +87,79 @@ async function todo(args) {
     if (it.error) { console.log(`\n✗ ${rel(it.pdf)}\n  không đọc được PDF: ${it.error}`); process.exitCode = 1; continue; }
     fs.mkdirSync(it.work, { recursive: true });
     console.log(`\n- ${rel(it.pdf)}\n  số trang: ${it.total}, còn phải OCR: ${it.left}\n  thư mục tạm: ${rel(it.work)}`);
+  }
+}
+
+/** Các trang đã xong của một PDF, lấy từ .md đã ghép hoặc từ thư mục tạm. */
+function donePages({ md, work }, total) {
+  const pages = new Map();
+  if (fs.existsSync(md)) {
+    const [toc, ...rest] = fs.readFileSync(md, 'utf8').replace(/\r\n/g, '\n').split('\n___\n');
+    const summary = new Map([...toc.matchAll(/^- Trang (\d+): (.+)$/gm)].map((m) => [Number(m[1]), m[2]]));
+    for (const part of rest) {
+      const m = /^([\s\S]*)\n\nTrang (\d+)\s*$/.exec(part);
+      if (m) pages.set(Number(m[2]), { summary: summary.get(Number(m[2])) ?? '', body: m[1].trim() });
+    }
+    return pages;
+  }
+  for (let n = 1; n <= total; n++) try { pages.set(n, readPage(work, n)); } catch { /* chưa xong */ }
+  return pages;
+}
+
+async function scan(args) {
+  const symbols = parseSymbols(args);
+  const ocr = await openOcr().catch((e) => die(e.message));
+  for (const symbol of symbols) {
+    const dir = path.join(SRC, symbol);
+    if (!isSymbol(symbol) || !fs.existsSync(dir)) { console.log(`✗ ${symbol}: không có thư mục bctc/${symbol}`); process.exitCode = 1; continue; }
+    const docs = [], pages = [];
+    for (const f of fs.readdirSync(dir).filter((x) => /\.pdf$/i.test(x)).sort()) {
+      const doc = { file: f, ...paths(symbol, f), scan: path.join(SCAN, symbol, path.basename(f, path.extname(f))) };
+      try { doc.total = await countPages(doc.pdf); } catch (e) { console.log(`✗ ${rel(doc.pdf)}: ${e.message.split('\n')[0]}`); process.exitCode = 1; continue; }
+      docs.push(doc);
+      fs.mkdirSync(doc.scan, { recursive: true });
+      doc.done = donePages(doc, doc.total);
+      for (let n = 1; n <= doc.total; n++) pages.push({ doc, n, txt: path.join(doc.scan, pageFile(n).replace('.md', '.txt')) });
+    }
+    const left = pages.filter((p) => !fs.existsSync(p.txt));
+    console.log(`${symbol}: ${docs.length} PDF, ${pages.length} trang, cần quét ${left.length}`);
+    let n = 0;
+    await pool(left, Math.max(1, Math.floor(os.cpus().length * 0.6)), async (p) => {
+      try {
+        const text = await ocr(p.doc.pdf, p.n);
+        fs.writeFileSync(`${p.txt}.tmp`, text);
+        fs.renameSync(`${p.txt}.tmp`, p.txt);
+      } catch (e) { console.log(`  ✗ ${p.doc.file} trang ${p.n}: ${e.message.split('\n')[0]}`); process.exitCode = 1; }
+      if (++n % 100 === 0) console.log(`  đã quét ${n}/${left.length}`);
+    });
+
+    // Gom trang giống nhau; trang đã OCR xong được chọn làm mẫu trước.
+    const groups = [];
+    const ready = pages.filter((p) => fs.existsSync(p.txt)).map((p) => ({ ...p, fp: fingerprint(fs.readFileSync(p.txt, 'utf8')) }));
+    ready.sort((a, b) => b.doc.done.has(b.n) - a.doc.done.has(a.n));
+    for (const p of ready) {
+      const g = groups.find((x) => isSame(x[0].fp, p.fp));
+      if (g) g.push(p); else groups.push([p]);
+    }
+    const first = new Map(), reuse = new Map();
+    for (const [head, ...others] of groups) {
+      const need = others.filter((p) => !p.doc.done.has(p.n));
+      if (!need.length) continue;
+      const src = head.doc.done.get(head.n);
+      if (!src) { first.set(head.doc, [...(first.get(head.doc) ?? []), head.n]); continue; }
+      for (const p of need) {
+        const d = difference(p.fp, head.fp);
+        const show = (w) => w.join(' ') || '(không)';
+        fs.mkdirSync(p.doc.work, { recursive: true });
+        fs.writeFileSync(path.join(p.doc.work, pageFile(p.n).replace('.md', '.mau.md')),
+          `<!-- MẪU: ${head.doc.file} trang ${head.n}. Bản quét trang này có thêm: ${show(d.here)} | trang mẫu có thêm: ${show(d.there)} -->\n<!-- ${src.summary} -->\n\n${src.body}\n`);
+        reuse.set(p.doc, [...(reuse.get(p.doc) ?? []), p.n]);
+      }
+    }
+    const list = (m) => docs.filter((d) => m.has(d)).map((d) => `  - ${rel(d.pdf)}: trang ${m.get(d).sort((a, b) => a - b).join(', ')}`).join('\n') || '  (không có)';
+    console.log(`Bản quét: ${rel(path.join(SCAN, symbol))}/<tên>/pNNN.txt`);
+    console.log(`Trang mẫu cần OCR trước:\n${list(first)}`);
+    console.log(`Trang đã có mẫu pNNN.mau.md để tái sử dụng:\n${list(reuse)}`);
   }
 }
 
@@ -104,5 +185,6 @@ async function join(arg) {
 
 const [cmd, ...args] = process.argv.slice(2);
 if (cmd === 'todo') await todo(args);
+else if (cmd === 'scan') await scan(args);
 else if (cmd === 'join') await join(args[0]);
 else { console.log(HELP); if (cmd && !/^(-h|--help)$/.test(cmd)) process.exitCode = 1; }

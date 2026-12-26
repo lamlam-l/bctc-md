@@ -1,28 +1,31 @@
-hãy viết 1 vài skill trong project này: guide AI lấy thông tin files về các công ty trên sàn chứng khoán việt nam
+Hãy viết 1 skill trong .claude để convert hết số bctc dạng pdf ở folder bctc sang bctc-md dạng md.
 
-1. Lấy thông tin công ty và các file tương ứng.
-- đầu tiền, phải tìm nguồn uy tín (nhiều nguồn), để tạo file: company_list.json liệt kê tất cả các công ty trên sàn chứng khoán việt nam. Điều kiện: vốn hóa từ mức trung bình trở lên (lớn hơn khoảng 1000 tỷ), và có thanh khoản (lớn hơn khoảng 1000 cổ/ngày)
-- sau đó, với mỗi công ty, ai tìm báo cáo tài chính của công ty, cả mẹ và hơp nhất, qua tất cả các năm (từ lúc niêm yết), và lưu lại hết links vào file company_list.json. lưu ý với AI: link phải hoạt động. Ưu tiên link từ chính trang web công ty đó. Nếu bị chặn: tìm link khác từ các trang khác.
-- bảo ai lưu lại các nguồn mà nó tìm vào luôn file company_list.json, bao gồm các nguồn để lấy thông tin các công ty, và các nguồn để lấy thông tin files
-- bảo ai rằng nó có thể dùng subagent để hỗ trợ tìm kiếm. batch khoảng vài ~ vài chục công ty 1 lần. hoặc dùng cách khác tùy nó
+folder này sẽ có rất nhiều folder con, tên là công ty đó, tương tự như bctc.
+Bắt đầu folder là 1 file overall.md hướng dẫn cách truy cập từng file báo cáo cho ai. nó giải thích cấu trúc, quy tắc tên file, đường dẫn phải như thế nào để truy cập được. Cover hết tất cả các case tên file để ai có thể truy cập được đúng file nó muốn. Bạn làm phần này.
 
+Sau đó, viết file skill convert từ pdf sang dạng md. tên file giữ nguyên. định dạng là md.
+trong file skill đó. agent sẽ nhận vào n tham số, là tên các công ty sẽ chuyển đổi. Vd:
+/bctc-pdf-to-md AAA
+/bctc-pdf-to-md FPT VCB VNM
+/bctc-pdf-to-md -> lỗi. phải có tên công ty
 
+trong file skill, bảo ai rằng hãy ocr toàn bộ các fiel pdf trong folder bctc, sang bctc-md, cho công ty đó. nếu file pdf đã được ocr rồi -> giữ nguyên. Nếu chưa -> bắt đầu ocr để chuyển sang dạng md.
 
-2. cập nhật file
-- đọc file company_list.json, cập nhật mới nhất về các công ty đáp ứng tiêu chuẩn trên dựa vào các link. link hỏng thì tìm link khác. cập nhật lại vào company_list.json. bổ sung thêm công ty, không xóa.
-- với mỗi công ty, xem rằng đã có thêm bctc cho quý mới hay chưa? nếu có thì thêm. cập nhật file tương ứng.
-- báo cáo về các thay đổi.
+với mỗi file pdf, ai phải tạo ra 1 subagent với model haiku để ocr. định dạng file md như sau:
 
+1. báo cáo tài chính dạng md phải giữ nguyên y như bản gốc từng chữ, KHÔNG đổi nội dung chính. sử dụng text style, bảng, heading, các element trong markdown cho hợp lý để reflect chuẩn nhất bctc. text thì phải giữ nguyên
+2. có thể bỏ phần header và phần footer vì lặp lại. tuy nhiên, kết thúc mỗi trang là số trang và 1 hr line để báo hiệu đã hết trang.
+3. không cần những thứ như chữ ký, dấu đỏ
+4. nếu file có cả tiếng việt và tiếng anh gộp chung -> chỉ ocr tiếng việt. bỏ phần tiếng anh
 
+sau khi đã đọc xong mỗi trang, lưu lại 1 câu ngắn gọn (dưới 30 từ)
+tổng hợp hết tất cả chỗ đó thành nội dung trang. ghi lên đầu file md. Tất cả file md phải bắt đầu bằng nội dung trang này.
 
+## **nội dung trang**
 
+- Trang 1: mô tả trang 1
+- Trang 2: mô tả trang 2
+- ...
+___
 
-cho bạn: viết 1 script nodejs để đọc file json:
-- tạo folder bctc nếu chưa có
-- trong folder đó, tạo n folder ứng với mỗi công ty. chưa có thì tạo, có rồi thì thôi
-- với mỗi công ty, mỗi bctc check xem công ty đó trong company_list.json đã được tải hay chưa (có trường downloaded: true). có rồi thì thôi, chưa thì tải, sửa tên cho chuẩn: <Tên công ty>_<khoảng thời gian (quý nào, nửa năm, ...)_<HN (hợp nhật) hoặc R (riêng)>.<đuôi file>. rồi update
-Ex: TCB_Q3_HN.pdf
-- hiện tiến trình cụ thể ở terminal
-
-
-đàu tiên, trả lời tôi: liệu quy trình trên có hợp lý không? có vấn đề gì không? rồi bạn sẽ bắt đầu viết
+cứ viết đi, chưa chạy luôn
