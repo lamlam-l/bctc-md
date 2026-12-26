@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
-import { ROOT, isSymbol, pool } from './lib.mjs';
+import { ROOT, isSymbol, pool, writeFileList } from './lib.mjs';
 import { isArchive } from './unpack.mjs';
 
 const HELP = `
@@ -120,6 +120,7 @@ function move(symbol, from, to) {
     for (const [a, b] of moved.reverse()) fs.renameSync(b, a);
     throw e;
   }
+  if (todo.some(([a]) => a.startsWith(OUT + path.sep))) writeFileList(symbol);
 }
 
 function apply() {

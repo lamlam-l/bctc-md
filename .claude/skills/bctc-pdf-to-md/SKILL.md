@@ -10,7 +10,7 @@ Các mã cần chuyển: `$ARGUMENTS`
 
 **Không có mã nào thì dừng ngay**, trả lời: `Lỗi: phải có tên công ty. Ví dụ: /bctc-pdf-to-md FPT VCB VNM`. Không tự đoán mã.
 
-Mỗi `bctc/<MÃ>/<tên>.pdf` thành một `bctc-md/<MÃ>/<tên>.md` cùng tên.
+Mỗi `bctc/<MÃ>/<tên>.pdf` thành một `bctc-md/<MÃ>/<tên>.md` cùng tên. Mỗi thư mục `bctc-md/<MÃ>/` có `files.txt` liệt kê tên mọi file `.md` trong đó, mỗi dòng một tên, không ghi gì thêm. AI đọc báo cáo dựa vào danh sách này để tìm file, nên nó phải luôn đủ và đúng.
 
 ## Bước 1: Liệt kê file cần làm
 
@@ -59,11 +59,17 @@ Cuối cùng chỉ trả lời ngắn: số trang đã xong, các trang có ch�
 node scripts/pdf-md.mjs join "bctc/FPT/FPT_CN-2025_HN.pdf"
 ```
 
-Lệnh này kiểm tra đủ trang, thêm **nội dung trang** ở đầu file và số trang, đường kẻ cuối mỗi trang, rồi xóa thư mục tạm. Báo lỗi trang nào thì giao subagent mới làm lại trang đó.
+Lệnh này kiểm tra đủ trang, thêm **nội dung trang** ở đầu file và số trang, đường kẻ cuối mỗi trang, cập nhật `files.txt`, rồi xóa thư mục tạm. Báo lỗi trang nào thì giao subagent mới làm lại trang đó.
 
 Thử lại 2 lần vẫn không được thì chuyển sang file khác và báo ở cuối. Không tự tạo `.md` bằng tay. Bị ngắt giữa chừng thì chạy lại từ Bước 1, các trang đã OCR vẫn còn.
 
-## Bước 5: Dọn thư mục tạm và báo cáo
+## Bước 5: Cập nhật files.txt, dọn thư mục tạm và báo cáo
+
+Ghi lại `files.txt` cho mọi công ty vừa làm, kể cả khi không có file nào mới. Không sửa `files.txt` bằng tay:
+
+```
+node scripts/pdf-md.mjs list FPT VCB VNM
+```
 
 Chạy lại `todo`. Công ty nào `cần làm 0` thì xóa thư mục tạm của công ty đó, không cần hỏi (gồm cả ảnh subagent để lại như `_tmp`):
 

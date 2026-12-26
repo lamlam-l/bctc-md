@@ -18,6 +18,17 @@ export const baseName = (symbol, r) => `${symbol}_${r.period}-${r.year}_${r.scop
 export const hostOf = (url) => new URL(url).hostname;
 export const isSymbol = (s) => typeof s === 'string' && /^[A-Z0-9]{2,10}$/.test(s);
 
+/** Ghi bctc-md/<MÃ>/files.txt: tên mọi file .md trong thư mục, mỗi dòng một tên. Trả về số file. */
+export function writeFileList(symbol) {
+  const dir = path.join(ROOT, 'bctc-md', symbol), list = path.join(dir, 'files.txt');
+  if (!fs.existsSync(dir)) return 0;
+  const names = fs.readdirSync(dir).filter((f) => /\.md$/i.test(f)).sort();
+  const text = names.map((f) => `${f}\n`).join('');
+  const old = fs.existsSync(list) ? fs.readFileSync(list, 'utf8').replace(/\r\n/g, '\n') : null;
+  if (text !== old) fs.writeFileSync(list, text);
+  return names.length;
+}
+
 export function emptyData() {
   return {
     meta: { created_at: new Date().toISOString(), criteria: { min_market_cap_vnd: 1e12, min_avg_volume: 1000, min_year: 2025 } },

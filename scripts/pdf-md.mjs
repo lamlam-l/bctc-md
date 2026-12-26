@@ -5,14 +5,15 @@ import os from 'node:os';
 import path from 'node:path';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
-import { ROOT, isSymbol, pool } from './lib.mjs';
+import { ROOT, isSymbol, pool, writeFileList } from './lib.mjs';
 import { isArchive } from './unpack.mjs';
 import { openOcr, fingerprint, isSame, difference } from './ocr.mjs';
 
 const HELP = `
 node scripts/pdf-md.mjs todo <MÃ> [MÃ...]   liệt kê PDF chưa có .md, số trang và thư mục tạm
 node scripts/pdf-md.mjs scan <MÃ> [MÃ...]   OCR tự động mọi PDF, tìm trang giống nhau, đặt trang mẫu vào thư mục tạm
-node scripts/pdf-md.mjs join <file.pdf>     kiểm tra đủ trang rồi ghép thành bctc-md/<MÃ>/<tên>.md
+node scripts/pdf-md.mjs join <file.pdf>     kiểm tra đủ trang rồi ghép thành bctc-md/<MÃ>/<tên>.md, cập nhật files.txt
+node scripts/pdf-md.mjs list <MÃ> [MÃ...]   ghi lại bctc-md/<MÃ>/files.txt, liệt kê tên mọi file .md trong thư mục
 Mỗi trang nằm ở <thư mục tạm>/pNNN.md; dòng đầu là <!-- mô tả trang -->, phần sau là nội dung.`;
 
 const run = promisify(execFile);
@@ -169,7 +170,7 @@ async function join(arg) {
   const [symbol, file, ...rest] = path.relative(SRC, pdf).split(path.sep);
   if (!isSymbol(symbol) || !file || rest.length || !/\.pdf$/i.test(file) || !fs.existsSync(pdf)) die(`không phải file bctc/<MÃ>/<tên>.pdf: ${arg}`);
   const { md, work } = paths(symbol, file);
-  if (fs.existsSync(md)) { console.log(`Đã có ${rel(md)}, giữ nguyên`); return; }
+  if (fs.existsSync(md)) { writeFileList(symbol); console.log(`Đã có ${rel(md)}, giữ nguyên`); return; }
   const total = await countPages(pdf);
   const { pages, bad } = checkPages(work, total);
   if (bad.length) die(`chưa ghép được ${file} (${bad.length}/${total} trang lỗi):\n${bad.map((b) => `  - ${b}`).join('\n')}`);
@@ -179,12 +180,22 @@ async function join(arg) {
   const tmp = path.join(work, 'joined.tmp');
   fs.writeFileSync(tmp, `## **nội dung trang**\n\n${toc}\n\n___\n\n${body}`);
   fs.renameSync(tmp, md); // có .md nghĩa là đã xong trọn vẹn
+  writeFileList(symbol);
   fs.rmSync(work, { recursive: true, force: true, maxRetries: 5 });
   console.log(`✓ ${rel(md)} (${total} trang)`);
+}
+
+function list(args) {
+  for (const symbol of parseSymbols(args)) {
+    const n = isSymbol(symbol) ? writeFileList(symbol) : 0;
+    if (n) console.log(`✓ bctc-md/${symbol}/files.txt (${n} file)`);
+    else { console.log(`✗ ${symbol}: chưa có file .md nào`); process.exitCode = 1; }
+  }
 }
 
 const [cmd, ...args] = process.argv.slice(2);
 if (cmd === 'todo') await todo(args);
 else if (cmd === 'scan') await scan(args);
 else if (cmd === 'join') await join(args[0]);
+else if (cmd === 'list') list(args);
 else { console.log(HELP); if (cmd && !/^(-h|--help)$/.test(cmd)) process.exitCode = 1; }
