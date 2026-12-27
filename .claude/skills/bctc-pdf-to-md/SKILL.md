@@ -34,7 +34,7 @@ Script tự làm lần lượt cho từng công ty:
 2. Chia mỗi PDF thành các nhóm **tối đa 8 trang**, mỗi nhóm một agent `bctc-ocr` mới (Haiku), 6 agent cùng lúc.
 3. Trang thiếu, sai định dạng, hoặc agent khai có số không đọc trực tiếp từ ảnh thì giao agent mới làm lại, tối đa 3 lượt.
 4. PDF nào đủ trang thì ghép ngay thành `.md` và cập nhật `files.txt`. Mô tả trang dài quá 40 từ chỉ là cảnh báo, không cần sửa.
-5. In phần `=== TÓM TẮT ===`: file đã xong và các điều cần báo người dùng.
+5. In phần `=== TÓM TẮT ===`: file đã xong, token và chi phí ước tính (lần này và cộng dồn), các điều cần báo người dùng.
 
 Quy tắc OCR nằm trong `.claude/agents/bctc-ocr.md`; muốn đổi cách chép thì sửa ở đó.
 
@@ -96,4 +96,10 @@ rm -rf .bctc-work/ocr/FPT
 
 Còn file chưa xong thì giữ lại để làm tiếp. Không xóa `.bctc-work/scan` (bản quét, dùng lại được), `.bctc-work/tools` (Tesseract) và `.bctc-work/ocr-log` (nhật ký từng agent).
 
-Sau đó báo theo từng công ty: số file mới chuyển, file chưa xong và lý do, các điều script liệt kê ở mục `Cần báo người dùng`. Nêu kết quả kiểm tra ngẫu nhiên: đã xem những trang nào, sai và sửa số nào. Nói rõ các trang còn lại chưa được đối chiếu.
+Sau đó báo theo từng công ty: số file mới chuyển, file chưa xong và lý do, các điều script liệt kê ở mục `Cần báo người dùng`. Nêu kết quả kiểm tra ngẫu nhiên: đã xem những trang nào, sai và sửa số nào. Nói rõ các trang còn lại chưa được đối chiếu. Thêm một dòng token và chi phí OCR cộng dồn lấy từ tóm tắt; đây là ước tính theo giá API, chưa gồm agent chính.
+
+Người dùng hỏi chi phí hoặc cần dự toán cho công ty khác thì chạy lệnh sau (chỉ đọc, không OCR; không ghi mã thì tính mọi mã đã có nhật ký):
+
+```
+node scripts/pdf-md.mjs cost FPT VCB VNM
+```

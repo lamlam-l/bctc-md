@@ -51,6 +51,7 @@ export function runAgent(claude, { cwd, prompt }) {
         error: r && !r.is_error ? '' : (r?.result || err.trim() || extra || 'agent dừng không có kết quả').slice(0, 300),
         cost: r?.total_cost_usd ?? 0,
         tokens: (u.input_tokens ?? 0) + (u.cache_creation_input_tokens ?? 0) + (u.cache_read_input_tokens ?? 0) + (u.output_tokens ?? 0),
+        usage: { input: u.input_tokens ?? 0, cacheWrite: u.cache_creation_input_tokens ?? 0, cacheRead: u.cache_read_input_tokens ?? 0, output: u.output_tokens ?? 0 },
         turns: r?.num_turns ?? 0,
         denied: (r?.permission_denials ?? []).map((d) => `${d.tool_name}: ${JSON.stringify(d.tool_input).slice(0, 200)}`),
       });

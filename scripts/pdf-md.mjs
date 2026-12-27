@@ -15,6 +15,7 @@ node scripts/pdf-md.mjs todo <MÃ> [MÃ...]   liệt kê PDF chưa có .md, số
 node scripts/pdf-md.mjs scan <MÃ> [MÃ...]   OCR tự động mọi PDF, tìm trang giống nhau, đặt trang mẫu vào thư mục tạm
 node scripts/pdf-md.mjs ocr  <MÃ> [MÃ...]   làm trọn gói: scan, giao trang cho các agent bctc-ocr, ghép từng file, in tóm tắt
 node scripts/pdf-md.mjs join <file.pdf>     kiểm tra đủ trang rồi ghép thành bctc-md/<MÃ>/<tên>.md, cập nhật files.txt
+node scripts/pdf-md.mjs cost [MÃ...]        token, chi phí OCR đã dùng và dự toán cho các trang còn lại (không ghi mã: mọi mã đã có nhật ký)
 node scripts/pdf-md.mjs list <MÃ> [MÃ...]   ghi lại bctc-md/<MÃ>/files.txt, liệt kê tên mọi file .md trong thư mục
 Mỗi trang nằm ở <thư mục tạm>/pNNN.md; dòng đầu là <!-- mô tả trang -->, phần sau là nội dung.`;
 
@@ -216,8 +217,57 @@ function field(text, label) {
 }
 const pageList = (v) => [...new Set((v ?? '').replace(/\([^)]*\)/g, '').match(/\d+/g)?.map(Number) ?? [])];
 
+/** Cộng token và chi phí của các agent trong nhật ký, từ thời điểm since (mặc định: tất cả). */
+function spent(symbols, since = '') {
+  const s = { agents: 0, tokens: 0, cost: 0, pages: 0, unknown: 0 }, pages = new Set();
+  for (const symbol of symbols) {
+    const file = path.join(LOG, `${symbol}.jsonl`);
+    if (!fs.existsSync(file)) continue;
+    for (const line of fs.readFileSync(file, 'utf8').split('\n')) {
+      let e;
+      try { e = JSON.parse(line); } catch { continue; } // dòng trống hoặc ghi dở
+      if (e.time < since) continue;
+      s.agents++; s.tokens += e.tokens; s.cost += e.cost;
+      if (!e.tokens) s.unknown++;
+      if (e.done) for (const n of e.pages) pages.add(`${e.file}:${n}`); // trang làm lại chỉ tính một lần
+    }
+  }
+  s.pages = pages.size;
+  return s;
+}
+const usd = (v, d = 2) => `$${v.toFixed(d)}`;
+const million = (v) => `${(v / 1e6).toFixed(2)} triệu token`;
+const showSpent = (s) => `${s.agents} agent, ${s.pages} trang, ${million(s.tokens)}, ~${usd(s.cost)}`
+  + (s.pages ? ` (mỗi trang ~${Math.round(s.tokens / s.pages).toLocaleString('en-US')} token, ~${usd(s.cost / s.pages, 4)})` : '')
+  + (s.unknown ? `; ${s.unknown} agent bị ngắt, không rõ token` : '');
+
+async function cost(args) {
+  const logged = fs.existsSync(LOG) ? fs.readdirSync(LOG).filter((f) => f.endsWith('.jsonl')).map((f) => f.slice(0, -6)).sort() : [];
+  const symbols = args.length ? parseSymbols(args) : logged;
+  const all = spent(logged);
+  let left = 0;
+  for (const symbol of symbols) {
+    const dir = path.join(SRC, symbol);
+    if (!isSymbol(symbol) || !fs.existsSync(dir)) { console.log(`✗ ${symbol}: không có thư mục bctc/${symbol}`); process.exitCode = 1; continue; }
+    let n = 0;
+    const pdfs = fs.readdirSync(dir).filter((f, _, list) => /\.pdf$/i.test(f) && !isExtraEn(f, list) && !fs.existsSync(paths(symbol, f).md));
+    await pool(pdfs, 8, async (f) => {
+      const p = paths(symbol, f);
+      try { const total = await countPages(p.pdf); n += checkPages(p.work, total).bad.length; } catch (e) { console.log(`✗ ${rel(p.pdf)}: ${e.message.split('\n')[0]}`); process.exitCode = 1; }
+    });
+    left += n;
+    console.log(`${symbol}: đã dùng ${showSpent(spent([symbol]))}; còn ${n} trang`);
+  }
+  if (symbols.length > 1) console.log(`Tổng đã dùng: ${showSpent(spent(symbols))}`);
+  if (!all.pages) console.log('Chưa có nhật ký OCR nào để dự toán.');
+  else for (const [name, n] of [[`${left} trang còn lại`, left], ['mỗi 1.000 trang', 1000]]) {
+    if (n) console.log(`Dự toán ${name}: ~${million((n * all.tokens) / all.pages)}, ~${usd((n * all.cost) / all.pages)} (theo trung bình ${all.pages} trang đã làm)`);
+  }
+  console.log('Chi phí quy theo giá API, chỉ gồm các agent OCR, chưa gồm agent chính.');
+}
+
 async function ocr(args) {
-  const symbols = parseSymbols(args);
+  const symbols = parseSymbols(args), started = new Date().toISOString();
   let claude;
   try { claude = findClaude(); } catch (e) { die(e.message); }
   fs.mkdirSync(LOG, { recursive: true });
@@ -327,7 +377,10 @@ async function ocr(args) {
     const missing = pdfs.filter((f) => !fs.existsSync(paths(s, f).md));
     console.log(`${s}: đã có .md ${pdfs.length - missing.length}/${pdfs.length}${missing.length ? `, chưa xong: ${missing.join(', ')}` : ''}`);
     if (missing.length) process.exitCode = 1;
+    console.log(`  OCR lần này: ${showSpent(spent([s], started))}`);
+    console.log(`  OCR cộng dồn: ${showSpent(spent([s]))}`);
   }
+  console.log('Chi phí quy theo giá API, chỉ gồm các agent OCR, chưa gồm agent chính.');
   if (stop) { console.log(`DỪNG SỚM: ${stop}\nChạy lại cùng lệnh để làm tiếp, trang đã xong vẫn còn.`); process.exitCode = 1; }
   console.log(`Cần báo người dùng:\n${notes.map((n) => `- ${n}`).join('\n') || '  (không có)'}`);
 }
@@ -345,5 +398,6 @@ if (cmd === 'todo') await todo(args);
 else if (cmd === 'scan') await scan(args);
 else if (cmd === 'ocr') await ocr(args);
 else if (cmd === 'join') await join(args[0]);
+else if (cmd === 'cost') await cost(args);
 else if (cmd === 'list') list(args);
 else { console.log(HELP); if (cmd && !/^(-h|--help)$/.test(cmd)) process.exitCode = 1; }
