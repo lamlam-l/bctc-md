@@ -69,9 +69,10 @@ bc | grep -iE 'lưu chuyển tiền' | shuf -n 1
 **5 trang ở thuyết minh**: 2 trang nhiều chữ, 3 trang nhiều số. Lệnh sau in 15 trang mỗi loại, lấy lần lượt từ trên xuống 2 trang nhiều chữ và 3 trang nhiều số đầu tiên thuộc thuyết minh, bỏ qua trang bìa, công văn, báo cáo kiểm toán và 3 báo cáo chính:
 
 ```
-tm() { awk -v loai=$1 '/^\**Trang [0-9]+\**$/{if(loai=="chu"?(w>=300&&n<10):n>=30)print FILENAME, $0; n=w=0; next} !/^\|/{w+=NF} {n+=gsub(/[0-9]+([.,][0-9][0-9][0-9])+/,"")}' bctc-md/FPT/*.md | shuf -n 15; }
-tm chu; tm so
+for loai in chu so; do echo "== $loai"; awk -v loai=$loai '/^\**Trang [0-9]+\**$/{if(loai=="chu"?(w>=300&&n<10):n>=30)print FILENAME, $(0); n=w=0; next} !/^\|/{w+=NF} {n+=gsub(/[0-9]+([.,][0-9][0-9][0-9])+/,"")}' bctc-md/FPT/*.md | shuf -n 15; done
 ```
+
+Trong lệnh trên, giữ nguyên cách viết `$(0)` và không dùng tham số dạng dấu đô la kèm chữ số: khi nạp skill, dạng đó bị thay bằng mã công ty.
 
 Nên trải ra nhiều file. Loại nào không đủ trang thì lấy hết trang của loại đó rồi bù bằng trang nhiều số khác cho đủ 10.
 
