@@ -2,9 +2,9 @@
 
 Vốn hóa tại ngày 2026-12-24 (theo `company_list.json`), xếp từ lớn đến nhỏ. Lập ngày 2027-01-01.
 
-- Đã xong: 55 công ty.
-- Còn lại: 320 công ty, 4.249 file PDF, 177.823 trang.
-- Chi phí OCR dự toán: khoảng $898 (~$5,05 mỗi 1.000 trang, trung bình 29.671 trang đã làm; quy theo giá API, chưa gồm agent chính).
+- Đã xong: 58 công ty.
+- Còn lại: 317 công ty, 4.193 file PDF, 174.822 trang.
+- Chi phí OCR dự toán: khoảng $883 (~$5,05 mỗi 1.000 trang, trung bình 29.671 trang đã làm; quy theo giá API, chưa gồm agent chính).
 - Số trang chưa tính 19 file lỗi ở cuối.
 
 Mỗi đợt 10 công ty: chạy lệnh của đợt, xong thì đánh dấu `[x]`. ⚠ = có file lỗi, xem mục cuối.
@@ -24,9 +24,9 @@ done
 - [x] 13. **SSB** — Ngân hàng Thương mại Cổ phần Đông Nam Á (HOSE) · 49.777 tỷ · 16 file, 1.056 trang
 - [x] 14. **NVB** — Ngân hàng Thương mại Cổ phần Quốc Dân (HNX) · 46.502 tỷ · 16 file, 854 trang
 - [x] 15. **GEE** — Công ty cổ phần Điện lực Gelex (HOSE) · 39.903 tỷ · 16 file, 754 trang
-- [ ] 16. **POW** — Tổng Công ty Điện lực Dầu khí Việt Nam – Công ty cổ phần (HOSE) · 36.814 tỷ · 16 file, 566 trang
-- [ ] 17. **FOX** — Công ty Cổ phần Viễn thông FPT (UPCOM) · 36.657 tỷ · 16 file, 602 trang
-- [ ] 18. **BVH** — Tập đoàn Bảo Việt (HOSE) · 36.077 tỷ · 24 file, 1.833 trang
+- [x] 16. **POW** — Tổng Công ty Điện lực Dầu khí Việt Nam – Công ty cổ phần (HOSE) · 36.814 tỷ · 16 file, 566 trang
+- [x] 17. **FOX** — Công ty Cổ phần Viễn thông FPT (UPCOM) · 36.657 tỷ · 16 file, 602 trang
+- [x] 18. **BVH** — Tập đoàn Bảo Việt (HOSE) · 36.077 tỷ · 24 file, 1.833 trang
 - [ ] 19. **VPX** — Công ty cổ phần Chứng khoán VPBank (HOSE) · 35.616 tỷ · 8 file, 617 trang
 - [ ] 20. **THD** — CÔNG TY CỔ PHẦN THAIHOLDINGS (HNX) · 30.800 tỷ · 10 file, 377 trang
 
