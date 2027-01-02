@@ -34,7 +34,10 @@ Lệnh này bổ sung công ty và BCTC mới, thay link hỏng, rồi báo cáo
 ```
 node scripts/merge.mjs --status      # số báo cáo, link hỏng, kỳ còn thiếu
 node scripts/merge.mjs --recheck     # kiểm tra lại link, tự đổi sang link dự phòng
+node scripts/agent-view.mjs          # xem trực tiếp các agent OCR tại http://127.0.0.1:4777
 ```
+
+Trang xem agent liệt kê mọi agent do `node scripts/pdf-md.mjs ocr` chạy (đang chạy và đã xong), kèm prompt, từng lệnh, kết quả, token và chi phí. Có thể đổi cổng, ví dụ `node scripts/agent-view.mjs 5000`. Nhật ký nằm ở `.bctc-work/ocr-log/transcripts/` và không tự xóa.
 
 ## Lưu ý
 

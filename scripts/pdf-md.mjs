@@ -299,7 +299,7 @@ async function ocr(args) {
         ...(wrong.length ? [`Các trang sau đã có nhưng sai định dạng, chỉ sửa đúng lỗi này: ${wrong.map((b) => `trang ${b.n}: ${b.why}`).join('; ')}`] : []),
         ...(reread.length ? [`Chép mới hoàn toàn từ ảnh các trang ${reread.join(', ')}: bản trước có số suy ra, không đọc từ ảnh. Xuất ảnh 300 dpi và phóng to để đọc từng số. Không mở file .rejected, không dùng mẫu.`] : []),
       ].join('\n');
-      const r = await runAgent(claude, { cwd: dir, prompt });
+      const r = await runAgent(claude, { cwd: dir, prompt, meta: { symbol, file, pages: bad.map((b) => b.n), try: t } });
       const ok = bad.length - failed(pages).length;
       fs.appendFileSync(path.join(LOG, `${symbol}.jsonl`), `${JSON.stringify({ time: new Date().toISOString(), file, pages: bad.map((b) => b.n), try: t, done: ok, ...r })}\n`);
       console.log(`  ${file} trang ${bad.map((b) => b.n).join(',')}: xong ${ok}/${bad.length}${r.ok ? '' : ` - LỖI: ${r.error}`}`);
