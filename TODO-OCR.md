@@ -2,9 +2,9 @@
 
 Vốn hóa tại ngày 2026-12-24 (theo `company_list.json`), xếp từ lớn đến nhỏ. Lập ngày 2027-01-01.
 
-- Đã xong: 48 công ty.
-- Còn lại: 327 công ty, 4.361 file PDF, 183.649 trang.
-- Chi phí OCR dự toán: khoảng $927 (~$5,05 mỗi 1.000 trang, trung bình 29.671 trang đã làm; quy theo giá API, chưa gồm agent chính).
+- Đã xong: 50 công ty.
+- Còn lại: 325 công ty, 4.329 file PDF, 182.319 trang.
+- Chi phí OCR dự toán: khoảng $921 (~$5,05 mỗi 1.000 trang, trung bình 29.671 trang đã làm; quy theo giá API, chưa gồm agent chính).
 - Số trang chưa tính 19 file lỗi ở cuối.
 
 Mỗi đợt 10 công ty: chạy lệnh của đợt, xong thì đánh dấu `[x]`. ⚠ = có file lỗi, xem mục cuối.
@@ -23,8 +23,8 @@ Mỗi đợt 10 công ty: chạy lệnh của đợt, xong thì đánh dấu `[x
 - [x] 6. **MSB** — Ngân hàng Thương mại Cổ phần Hàng Hải Việt Nam (HOSE) · 74.178 tỷ · 16 file, 647 trang
 - [x] 7. **VCK** — Công ty Cổ phần Chứng khoán VPS (HOSE) · 61.116 tỷ · 8 file, 412 trang
 - [x] 8. **KSF** — Công ty cổ phần Tập đoàn Sunshine (HNX) · 59.386 tỷ · 16 file, 712 trang
-- [ ] 9. **SAB** — Tổng Công ty Cổ phần Bia - Rượu - Nước giải khát Sài Gòn (HOSE) · 56.818 tỷ · 16 file, 731 trang
-- [ ] 10. **MVN** — Tổng Công ty Hàng hải Việt Nam – Công ty cổ phần (UPCOM) · 56.008 tỷ · 16 file, 599 trang
+- [x] 9. **SAB** — Tổng Công ty Cổ phần Bia - Rượu - Nước giải khát Sài Gòn (HOSE) · 56.818 tỷ · 16 file, 731 trang
+- [x] 10. **MVN** — Tổng Công ty Hàng hải Việt Nam – Công ty cổ phần (UPCOM) · 56.008 tỷ · 16 file, 599 trang
 
 ## Đợt 2 (hạng 11–20, 8.491 trang)
 
