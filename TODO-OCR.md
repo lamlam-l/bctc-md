@@ -2,29 +2,16 @@
 
 Vốn hóa tại ngày 2026-12-24 (theo `company_list.json`), xếp từ lớn đến nhỏ. Lập ngày 2027-01-01.
 
-- Đã xong: 50 công ty.
-- Còn lại: 325 công ty, 4.329 file PDF, 182.319 trang.
-- Chi phí OCR dự toán: khoảng $921 (~$5,05 mỗi 1.000 trang, trung bình 29.671 trang đã làm; quy theo giá API, chưa gồm agent chính).
+- Đã xong: 55 công ty.
+- Còn lại: 320 công ty, 4.249 file PDF, 177.823 trang.
+- Chi phí OCR dự toán: khoảng $898 (~$5,05 mỗi 1.000 trang, trung bình 29.671 trang đã làm; quy theo giá API, chưa gồm agent chính).
 - Số trang chưa tính 19 file lỗi ở cuối.
 
 Mỗi đợt 10 công ty: chạy lệnh của đợt, xong thì đánh dấu `[x]`. ⚠ = có file lỗi, xem mục cuối.
 
 ## Đợt 1 (hạng 1–10, 6.983 trang)
 
-```
-/bctc-pdf-to-md VGI ACB GVR LPB DMX MSB VCK KSF SAB MVN
-```
-
-- [x] 1. **VGI** — Tổng Công ty cổ phần Đầu tư Quốc tế Viettel (UPCOM) · 193.440 tỷ · 16 file, 693 trang
-- [x] 2. **ACB** — Ngân hàng Thương mại Cổ phần Á Châu (HOSE) · 106.511 tỷ · 16 file, 642 trang
-- [x] 3. **GVR** — Tập đoàn Công nghiệp Cao su Việt Nam - Công ty cổ phần (HOSE) · 100.600 tỷ · 16 file, 1.469 trang
-- [x] 4. **LPB** — Ngân hàng Thương mại cổ phần Lộc Phát Việt Nam (HOSE) · 94.398 tỷ · 8 file, 721 trang
-- [x] 5. **DMX** — Công ty cổ phần Đầu tư Điện Máy Xanh (HOSE) · 93.178 tỷ · 8 file, 357 trang
-- [x] 6. **MSB** — Ngân hàng Thương mại Cổ phần Hàng Hải Việt Nam (HOSE) · 74.178 tỷ · 16 file, 647 trang
-- [x] 7. **VCK** — Công ty Cổ phần Chứng khoán VPS (HOSE) · 61.116 tỷ · 8 file, 412 trang
-- [x] 8. **KSF** — Công ty cổ phần Tập đoàn Sunshine (HNX) · 59.386 tỷ · 16 file, 712 trang
-- [x] 9. **SAB** — Tổng Công ty Cổ phần Bia - Rượu - Nước giải khát Sài Gòn (HOSE) · 56.818 tỷ · 16 file, 731 trang
-- [x] 10. **MVN** — Tổng Công ty Hàng hải Việt Nam – Công ty cổ phần (UPCOM) · 56.008 tỷ · 16 file, 599 trang
+done
 
 ## Đợt 2 (hạng 11–20, 8.491 trang)
 
@@ -32,11 +19,11 @@ Mỗi đợt 10 công ty: chạy lệnh của đợt, xong thì đánh dấu `[x
 /bctc-pdf-to-md SHB MSR SSB NVB GEE POW FOX BVH VPX THD
 ```
 
-- [ ] 11. **SHB** — Ngân hàng Thương mại Cổ phần Sài Gòn - Hà Nội (HOSE) · 55.040 tỷ · 16 file, 706 trang
-- [ ] 12. **MSR** — CÔNG TY CỔ PHẦN MASAN HIGH-TECH MATERIALS (UPCOM) · 54.713 tỷ · 16 file, 1.126 trang
-- [ ] 13. **SSB** — Ngân hàng Thương mại Cổ phần Đông Nam Á (HOSE) · 49.777 tỷ · 16 file, 1.056 trang
-- [ ] 14. **NVB** — Ngân hàng Thương mại Cổ phần Quốc Dân (HNX) · 46.502 tỷ · 16 file, 854 trang
-- [ ] 15. **GEE** — Công ty cổ phần Điện lực Gelex (HOSE) · 39.903 tỷ · 16 file, 754 trang
+- [x] 11. **SHB** — Ngân hàng Thương mại Cổ phần Sài Gòn - Hà Nội (HOSE) · 55.040 tỷ · 16 file, 706 trang
+- [x] 12. **MSR** — CÔNG TY CỔ PHẦN MASAN HIGH-TECH MATERIALS (UPCOM) · 54.713 tỷ · 16 file, 1.126 trang
+- [x] 13. **SSB** — Ngân hàng Thương mại Cổ phần Đông Nam Á (HOSE) · 49.777 tỷ · 16 file, 1.056 trang
+- [x] 14. **NVB** — Ngân hàng Thương mại Cổ phần Quốc Dân (HNX) · 46.502 tỷ · 16 file, 854 trang
+- [x] 15. **GEE** — Công ty cổ phần Điện lực Gelex (HOSE) · 39.903 tỷ · 16 file, 754 trang
 - [ ] 16. **POW** — Tổng Công ty Điện lực Dầu khí Việt Nam – Công ty cổ phần (HOSE) · 36.814 tỷ · 16 file, 566 trang
 - [ ] 17. **FOX** — Công ty Cổ phần Viễn thông FPT (UPCOM) · 36.657 tỷ · 16 file, 602 trang
 - [ ] 18. **BVH** — Tập đoàn Bảo Việt (HOSE) · 36.077 tỷ · 24 file, 1.833 trang
