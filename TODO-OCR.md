@@ -2,10 +2,10 @@
 
 Vốn hóa tại ngày 2026-12-24 (theo `company_list.json`), xếp từ lớn đến nhỏ. Lập ngày 2027-01-01.
 
-- Đã xong: 42 công ty.
-- Còn lại: 333 công ty, 4.433 file PDF, 187.967 trang.
-- Chi phí OCR dự toán: khoảng $956 (~$5,05 mỗi 1.000 trang, trung bình 29.671 trang đã làm; quy theo giá API, chưa gồm agent chính).
-- Số trang chưa tính 24 file lỗi ở cuối.
+- Đã xong: 46 công ty.
+- Còn lại: 329 công ty, 4.385 file PDF, 184.773 trang.
+- Chi phí OCR dự toán: khoảng $933 (~$5,05 mỗi 1.000 trang, trung bình 29.671 trang đã làm; quy theo giá API, chưa gồm agent chính).
+- Số trang chưa tính 19 file lỗi ở cuối.
 
 Mỗi đợt 10 công ty: chạy lệnh của đợt, xong thì đánh dấu `[x]`. ⚠ = có file lỗi, xem mục cuối.
 
@@ -17,10 +17,10 @@ Mỗi đợt 10 công ty: chạy lệnh của đợt, xong thì đánh dấu `[x
 
 - [x] 1. **VGI** — Tổng Công ty cổ phần Đầu tư Quốc tế Viettel (UPCOM) · 193.440 tỷ · 16 file, 693 trang
 - [x] 2. **ACB** — Ngân hàng Thương mại Cổ phần Á Châu (HOSE) · 106.511 tỷ · 16 file, 642 trang
-- [ ] 3. **GVR** — Tập đoàn Công nghiệp Cao su Việt Nam - Công ty cổ phần (HOSE) · 100.600 tỷ · 16 file, 1.469 trang
-- [ ] 4. **LPB** — Ngân hàng Thương mại cổ phần Lộc Phát Việt Nam (HOSE) · 94.398 tỷ · 8 file, 721 trang
-- [ ] 5. **DMX** — Công ty cổ phần Đầu tư Điện Máy Xanh (HOSE) · 93.178 tỷ · 8 file, 357 trang
-- [ ] 6. **MSB** ⚠ — Ngân hàng Thương mại Cổ phần Hàng Hải Việt Nam (HOSE) · 74.178 tỷ · 16 file, 647 trang
+- [x] 3. **GVR** — Tập đoàn Công nghiệp Cao su Việt Nam - Công ty cổ phần (HOSE) · 100.600 tỷ · 16 file, 1.469 trang
+- [x] 4. **LPB** — Ngân hàng Thương mại cổ phần Lộc Phát Việt Nam (HOSE) · 94.398 tỷ · 8 file, 721 trang
+- [x] 5. **DMX** — Công ty cổ phần Đầu tư Điện Máy Xanh (HOSE) · 93.178 tỷ · 8 file, 357 trang
+- [x] 6. **MSB** — Ngân hàng Thương mại Cổ phần Hàng Hải Việt Nam (HOSE) · 74.178 tỷ · 16 file, 647 trang
 - [ ] 7. **VCK** — Công ty Cổ phần Chứng khoán VPS (HOSE) · 61.116 tỷ · 8 file, 412 trang
 - [ ] 8. **KSF** — Công ty cổ phần Tập đoàn Sunshine (HNX) · 59.386 tỷ · 16 file, 712 trang
 - [ ] 9. **SAB** — Tổng Công ty Cổ phần Bia - Rượu - Nước giải khát Sài Gòn (HOSE) · 56.818 tỷ · 16 file, 731 trang
@@ -589,11 +589,6 @@ Mỗi đợt 10 công ty: chạy lệnh của đợt, xong thì đánh dấu `[x
 - [ ] `bctc/BCF/BCF_Q2-2025_R.pdf`: thực ra là file ZIP đặt đuôi .pdf
 - [ ] `bctc/BMS/BMS_Q2-2026_R.pdf`: thực ra là file ZIP đặt đuôi .pdf
 - [ ] `bctc/LLM/LLM_Q2-2026_R.pdf`: thực ra là file ZIP đặt đuôi .pdf
-- [ ] `bctc/MSB/MSB_CN-2025_R.pdf`: PDF hỏng hoặc rỗng (1.024 byte)
-- [ ] `bctc/MSB/MSB_Q1-2025_HN.pdf`: PDF hỏng hoặc rỗng (1.024 byte)
-- [ ] `bctc/MSB/MSB_Q2-2025_HN.pdf`: PDF hỏng hoặc rỗng (1.024 byte)
-- [ ] `bctc/MSB/MSB_Q2-2026_R.pdf`: PDF hỏng hoặc rỗng (1.024 byte)
-- [ ] `bctc/MSB/MSB_Q4-2025_HN.pdf`: PDF hỏng hoặc rỗng (1.024 byte)
 - [ ] `bctc/PGI/PGI_Q2-2025_R.pdf`: thực ra là file ZIP đặt đuôi .pdf
 - [ ] `bctc/PPH/PPH_Q1-2025_R.pdf`: thực ra là file ZIP đặt đuôi .pdf
 - [ ] `bctc/PPH/PPH_Q1-2025_HN.pdf`: thực ra là file ZIP đặt đuôi .pdf
